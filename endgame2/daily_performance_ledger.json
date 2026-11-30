@@ -2,7 +2,7 @@
   "metadata": {
     "system_name": "GEMINI ENDGAME 2 Closing Performance Ledger",
     "strategy": "정규장 15:00~15:30 종가 매수 ➜ 당일 AM +3% / 익일 +5.5% 급등 모멘텀 엔진",
-    "last_updated": "2026-11-30 15:10:59",
+    "last_updated": "2026-11-30 20:11:37",
     "engine_version": "v2.9-ARGON"
   },
   "summary": {
@@ -12,7 +12,7 @@
     "hit_am_3pct_count": 24,
     "hit_am_3pct_rate": 24.2,
     "hit_next_5pct_rate": 37.4,
-    "avg_realized_profit_pct": 1.0,
+    "avg_realized_profit_pct": 0.98,
     "stop_loss_rate": 42.4
   },
   "days": {
@@ -2150,7 +2150,7 @@
           "is_win": false,
           "catalyst": "[ARGON v4 77.0점], 테마 '반도체 장비'(동조율 97%), 고가유지 99.8% 밀착마감, 정규장 대금 512억 집중, 정규장 +11.03% 돌파",
           "am_hold_passed": false,
-          "next_low_price": 28700
+          "next_low_price": 26550
         },
         {
           "rank": 6,
@@ -2390,16 +2390,16 @@
           "next_high_price": 170000,
           "next_max_gain_pct": 8.35,
           "next_low_price": 157800,
-          "next_close_price": 165500,
-          "next_close_gain_pct": 5.48,
+          "next_close_price": 166900,
+          "next_close_gain_pct": 6.37,
           "hit_am_3pct": false,
           "hit_next_5pct": true,
           "hit_stoploss": false,
-          "realized_return_pct": 2.38,
-          "trade_result": "⚠️ 09:15 1분봉미수신·시가보수추정 (+2.38%)",
+          "realized_return_pct": 2.7,
+          "trade_result": "⚡ 익일 09:15전 +3.0% 단기반등 청산",
           "is_win": true,
           "catalyst": "[v2.9-ARGON 98.2점], 👑 '반도체 장비' 대장주(동조율 100%), 고가유지 98.9%(usr 0.08), 정규대금 2,965억 · +13.63%, 외+기 +608.3억",
-          "settlement_tier": "UNVERIFIED_1M_FALLBACK_OPEN"
+          "settlement_tier": "VERIFIED_1M_CHRONO"
         },
         {
           "rank": 2,
@@ -2414,16 +2414,16 @@
           "next_high_price": 25650,
           "next_max_gain_pct": 10.8,
           "next_low_price": 23950,
-          "next_close_price": 24850,
-          "next_close_gain_pct": 7.34,
+          "next_close_price": 25300,
+          "next_close_gain_pct": 9.29,
           "hit_am_3pct": false,
           "hit_next_5pct": true,
           "hit_stoploss": false,
-          "realized_return_pct": 5.53,
-          "trade_result": "⚠️ 09:15 1분봉미수신·시가보수추정 (+5.53%)",
+          "realized_return_pct": 2.7,
+          "trade_result": "⚡ 익일 09:15전 +3.0% 단기반등 청산",
           "is_win": true,
           "catalyst": "[v2.9-ARGON 92.8점], 👑 '코리아 밸류업 지수(Korea Value-up Index)' 대장주(동조율 100%), 고가유지 99.6%(usr 0.03), 정규대금 568억 · +15.37%, 외+기 -99.0억",
-          "settlement_tier": "UNVERIFIED_1M_FALLBACK_OPEN"
+          "settlement_tier": "VERIFIED_1M_CHRONO"
         },
         {
           "rank": 3,
@@ -2438,16 +2438,16 @@
           "next_high_price": 35800,
           "next_max_gain_pct": 6.55,
           "next_low_price": 33900,
-          "next_close_price": 35400,
-          "next_close_gain_pct": 5.36,
+          "next_close_price": 35300,
+          "next_close_gain_pct": 5.06,
           "hit_am_3pct": false,
           "hit_next_5pct": true,
           "hit_stoploss": false,
-          "realized_return_pct": 2.38,
-          "trade_result": "⚠️ 09:15 1분봉미수신·시가보수추정 (+2.38%)",
+          "realized_return_pct": 2.7,
+          "trade_result": "⚡ 익일 09:15전 +3.0% 단기반등 청산",
           "is_win": true,
           "catalyst": "[v2.9-ARGON 92.2점], 👑 '통신장비' 대장주(동조율 100%), 고가유지 98.7%(usr 0.08), 정규대금 481억 · +20.72%, 외+기 +134.7억",
-          "settlement_tier": "UNVERIFIED_1M_FALLBACK_OPEN"
+          "settlement_tier": "VERIFIED_1M_CHRONO"
         }
       ]
     },
@@ -2540,23 +2540,23 @@
     "settled_forward_days": 4,
     "min_incubation_days": 30,
     "empirical_win_rate": 0.6667,
-    "empirical_payoff_ratio": 1.394,
-    "empirical_mean_ev_pct": 1.22,
+    "empirical_payoff_ratio": 1.378,
+    "empirical_mean_ev_pct": 1.198,
     "drawdown_state": {
       "evaluated_sessions": 33,
-      "simple_cum_return_pct": 40.25,
-      "sized_cum_return_pct": 8.32,
+      "simple_cum_return_pct": 39.52,
+      "sized_cum_return_pct": 8.16,
       "raw_100pct_mdd_pct": 8.64,
-      "raw_100pct_current_dd_pct": 5.51,
+      "raw_100pct_current_dd_pct": 6.18,
       "account_mdd_pct": 1.77,
-      "account_current_dd_pct": 1.1,
+      "account_current_dd_pct": 1.24,
       "current_underwater_days": 5,
       "max_underwater_days": 11,
       "max_loss_limit_pct": 20.0,
       "max_underwater_limit_days": 60,
       "circuit_breaker_tripped": false,
       "underwater_warning": false,
-      "circuit_status": "OK (DD -5.51% · 수중 5일)"
+      "circuit_status": "OK (DD -6.18% · 수중 5일)"
     }
   }
 }
