@@ -1,48 +1,48 @@
 {
-  "updated_at": "2026-11-29 23:10:49",
-  "evaluated_days": 38,
+  "updated_at": "2026-11-30 20:12:27",
+  "evaluated_days": 39,
   "four_version_scorecard": {
     "v1.2_Main (ARGON v4)": {
-      "rank1_win_rate_pct": 42.1,
-      "rank1_cum_return_pct": -41.9,
-      "top2_win_rate_pct": 42.1,
-      "top2_cum_return_pct": -35.71,
-      "top3_cum_return_pct": -36.29,
+      "rank1_win_rate_pct": 43.6,
+      "rank1_cum_return_pct": -37.25,
+      "top2_win_rate_pct": 43.6,
+      "top2_cum_return_pct": -31.06,
+      "top3_cum_return_pct": -32.3,
       "top2_stop_losses": 31
     },
     "v1.4_TA (TradingAgents Edition)": {
-      "rank1_win_rate_pct": 39.5,
-      "rank1_cum_return_pct": -51.31,
-      "top2_win_rate_pct": 39.5,
-      "top2_cum_return_pct": -45.03
+      "rank1_win_rate_pct": 41.0,
+      "rank1_cum_return_pct": -46.66,
+      "top2_win_rate_pct": 41.0,
+      "top2_cum_return_pct": -40.38
     },
     "v1.5_DT_MCv2 (TimeMachine + MC10K + ORB)": {
-      "rank1_win_rate_pct": 56.2,
-      "rank1_cum_return_pct": 45.82,
-      "top2_win_rate_pct": 49.2,
-      "top2_cum_return_pct": 29.42,
-      "top3_cum_return_pct": 30.39,
+      "rank1_win_rate_pct": 57.6,
+      "rank1_cum_return_pct": 53.32,
+      "top2_win_rate_pct": 50.8,
+      "top2_cum_return_pct": 35.22,
+      "top3_cum_return_pct": 34.97,
       "top2_stop_losses": 30,
       "expired_saved_stop_losses_count": 21,
       "expired_saved_loss_pct": 170.72
     },
     "v1.6_QFE_SelectionOnly (VolumeProfile VAH/VPIN + k-NN + Heston-Merton MC)": {
-      "rank1_win_rate_pct": 36.8,
-      "rank1_hit5_rate_pct": 57.9,
-      "rank1_cum_return_pct": -37.55,
-      "top2_win_rate_pct": 38.2,
-      "top2_cum_return_pct": -62.06,
-      "top3_cum_return_pct": -29.27,
+      "rank1_win_rate_pct": 38.5,
+      "rank1_hit5_rate_pct": 59.0,
+      "rank1_cum_return_pct": -32.9,
+      "top2_win_rate_pct": 39.7,
+      "top2_cum_return_pct": -57.41,
+      "top3_cum_return_pct": -25.27,
       "top2_stop_losses": 33
     },
     "v1.6_QFE_Full (VolumeProfile VAH/VPIN + k-NN + Heston-Merton MC + VAL/ORB Filter)": {
-      "rank1_win_rate_pct": 42.9,
-      "rank1_hit5_rate_pct": 62.9,
-      "rank1_triggered_days": 35,
-      "rank1_cum_return_pct": 22.88,
-      "top2_win_rate_pct": 50.0,
-      "top2_cum_return_pct": 27.94,
-      "top3_cum_return_pct": 44.8,
+      "rank1_win_rate_pct": 44.4,
+      "rank1_hit5_rate_pct": 63.9,
+      "rank1_triggered_days": 36,
+      "rank1_cum_return_pct": 30.38,
+      "top2_win_rate_pct": 51.7,
+      "top2_cum_return_pct": 33.89,
+      "top3_cum_return_pct": 49.57,
       "top2_stop_losses": 28,
       "filtered_saved_stop_losses_count": 18,
       "filtered_saved_loss_pct": 117.44
@@ -1018,6 +1018,33 @@
         "raw_realized_pct": 4.65,
         "exec_state": "TRIGGERED (VAL_RECOVERY_ORB +3.00% 돌파체결)",
         "exec_realized_pct": 6.75
+      }
+    },
+    "2026-11-30": {
+      "qfe_rank1": {
+        "name": "엘티씨",
+        "code": "170920",
+        "qfe_score": 97.2,
+        "v4_score": 88.0,
+        "notes": [
+          "📊VAH매물공백대장(+4.5)",
+          "🐂강세테마확산(100%,+4.5)"
+        ],
+        "p_target": 48.0,
+        "ev_pct": 2.2,
+        "knn_win_rate": 33.6,
+        "high_pct": 19.14,
+        "raw_realized_pct": 4.65,
+        "exec_state": "TRIGGERED (TICK_UP +0.25% 돌파체결)",
+        "exec_realized_pct": 7.5
+      },
+      "qfe_rank2": {
+        "name": "삼아알미늄",
+        "code": "006110",
+        "qfe_score": 92.1,
+        "raw_realized_pct": 4.65,
+        "exec_state": "TRIGGERED (ORB +1.25% 돌파체결)",
+        "exec_realized_pct": 4.4
       }
     }
   }
