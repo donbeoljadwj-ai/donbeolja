@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-11-30 09:21:33",
+  "updated_at": "2026-11-30 09:26:38",
   "cumulative_start_date": "2026-11-18",
   "latest_date": "2026-11-30",
   "cumulative": {
     "start_date": "2026-11-18",
     "trading_days": 8,
     "total_count": 35,
-    "success_count": 20,
+    "success_count": 21,
     "hit_5pct_count": 15,
-    "hit_3pct_count": 5,
-    "fail_count": 15,
-    "win_rate_pct": 57.1,
+    "hit_3pct_count": 6,
+    "fail_count": 14,
+    "win_rate_pct": 60.0,
     "hit_5pct_rate": 42.9,
     "algo5_count": 8,
     "algo5_hit5_count": 7,
@@ -100665,13 +100665,13 @@
     "2026-11-30": {
       "date": "2026-11-30",
       "total_count": 3,
-      "success_count": 0,
+      "success_count": 1,
       "hit_5pct_count": 0,
-      "hit_3pct_count": 0,
-      "fail_count": 3,
-      "win_rate_pct": 0.0,
+      "hit_3pct_count": 1,
+      "fail_count": 2,
+      "win_rate_pct": 33.3,
       "hit_5pct_rate": 0.0,
-      "avg_peak_ret_pct": 1.64,
+      "avg_peak_ret_pct": 1.77,
       "algo5_count": 1,
       "algo5_hit5_count": 0,
       "algo10_count": 0,
@@ -100688,21 +100688,21 @@
           "tp3_px": 5294,
           "tp5_px": 5397,
           "day_open": 5000,
-          "day_high": 5280,
+          "day_high": 5300,
           "day_low": 4915,
-          "close_px": 5270,
-          "post_high": 5280,
-          "peak_hm": "09:22",
+          "close_px": 5200,
+          "post_high": 5300,
+          "peak_hm": "09:24",
           "post_low": 5050,
           "low_hm": "09:08",
-          "max_ret_pct": 2.72,
+          "max_ret_pct": 3.11,
           "min_ret_pct": -1.75,
-          "close_ret_pct": 2.53,
-          "hit_3pct_hm": null,
+          "close_ret_pct": 1.17,
+          "hit_3pct_hm": "09:24",
           "hit_5pct_hm": null,
-          "status": "FAIL",
-          "status_label": "❌ 미달성(실패)",
-          "is_success": false,
+          "status": "HIT_3PCT",
+          "status_label": "✅ +3% 달성",
+          "is_success": true,
           "pass_5pct_filter": true,
           "pass_10pct_filter": false,
           "filter_tier": "TIER_5PCT",
@@ -100727,7 +100727,7 @@
             "v_pwr": 56.7,
             "est_strength": 131.1
           },
-          "bar_count": 23,
+          "bar_count": 28,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -100908,10 +100908,50 @@
             {
               "hm": "09:22",
               "o": 5200,
+              "h": 5290,
+              "l": 5200,
+              "c": 5290,
+              "v": 71759
+            },
+            {
+              "hm": "09:23",
+              "o": 5280,
+              "h": 5290,
+              "l": 5240,
+              "c": 5260,
+              "v": 62704
+            },
+            {
+              "hm": "09:24",
+              "o": 5260,
+              "h": 5300,
+              "l": 5180,
+              "c": 5210,
+              "v": 40033
+            },
+            {
+              "hm": "09:25",
+              "o": 5210,
               "h": 5280,
               "l": 5200,
-              "c": 5270,
-              "v": 36566
+              "c": 5250,
+              "v": 36920
+            },
+            {
+              "hm": "09:26",
+              "o": 5260,
+              "h": 5280,
+              "l": 5220,
+              "c": 5240,
+              "v": 41228
+            },
+            {
+              "hm": "09:27",
+              "o": 5220,
+              "h": 5240,
+              "l": 5200,
+              "c": 5200,
+              "v": 15395
             }
           ]
         },
@@ -100966,7 +101006,7 @@
             "v_pwr": 88.0,
             "est_strength": 350.0
           },
-          "bar_count": 23,
+          "bar_count": 28,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -101149,8 +101189,48 @@
               "o": 13720,
               "h": 13730,
               "l": 13650,
+              "c": 13690,
+              "v": 11685
+            },
+            {
+              "hm": "09:23",
+              "o": 13700,
+              "h": 13730,
+              "l": 13620,
+              "c": 13670,
+              "v": 9538
+            },
+            {
+              "hm": "09:24",
+              "o": 13670,
+              "h": 13670,
+              "l": 13570,
+              "c": 13590,
+              "v": 4540
+            },
+            {
+              "hm": "09:25",
+              "o": 13590,
+              "h": 13610,
+              "l": 13580,
+              "c": 13610,
+              "v": 2283
+            },
+            {
+              "hm": "09:26",
+              "o": 13600,
+              "h": 13650,
+              "l": 13590,
+              "c": 13650,
+              "v": 3111
+            },
+            {
+              "hm": "09:27",
+              "o": 13650,
+              "h": 13710,
+              "l": 13650,
               "c": 13710,
-              "v": 9618
+              "v": 1247
             }
           ]
         },
@@ -101166,15 +101246,15 @@
           "tp5_px": 18364,
           "day_open": 17830,
           "day_high": 17840,
-          "day_low": 17190,
-          "close_px": 17200,
+          "day_low": 17070,
+          "close_px": 17370,
           "post_high": 17550,
           "peak_hm": "09:12",
-          "post_low": 17190,
+          "post_low": 17070,
           "low_hm": "09:22",
           "max_ret_pct": 0.34,
-          "min_ret_pct": -1.72,
-          "close_ret_pct": -1.66,
+          "min_ret_pct": -2.4,
+          "close_ret_pct": -0.69,
           "hit_3pct_hm": null,
           "hit_5pct_hm": null,
           "status": "FAIL",
@@ -101211,7 +101291,7 @@
             "v_pwr": 29.4,
             "est_strength": 41.7
           },
-          "bar_count": 23,
+          "bar_count": 28,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -101393,9 +101473,49 @@
               "hm": "09:22",
               "o": 17370,
               "h": 17370,
-              "l": 17190,
-              "c": 17200,
-              "v": 45677
+              "l": 17070,
+              "c": 17170,
+              "v": 78548
+            },
+            {
+              "hm": "09:23",
+              "o": 17160,
+              "h": 17260,
+              "l": 17120,
+              "c": 17230,
+              "v": 19790
+            },
+            {
+              "hm": "09:24",
+              "o": 17220,
+              "h": 17360,
+              "l": 17200,
+              "c": 17330,
+              "v": 15006
+            },
+            {
+              "hm": "09:25",
+              "o": 17330,
+              "h": 17430,
+              "l": 17280,
+              "c": 17400,
+              "v": 18544
+            },
+            {
+              "hm": "09:26",
+              "o": 17400,
+              "h": 17430,
+              "l": 17390,
+              "c": 17410,
+              "v": 5377
+            },
+            {
+              "hm": "09:27",
+              "o": 17410,
+              "h": 17420,
+              "l": 17340,
+              "c": 17370,
+              "v": 4848
             }
           ]
         }
