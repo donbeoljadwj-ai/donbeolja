@@ -2,7 +2,7 @@
   "metadata": {
     "system_name": "GEMINI ENDGAME 2 Closing Performance Ledger",
     "strategy": "정규장 15:00~15:30 종가 매수 ➜ 당일 AM +3% / 익일 +5.5% 급등 모멘텀 엔진",
-    "last_updated": "2026-12-01 15:11:07",
+    "last_updated": "2026-12-01 20:11:36",
     "engine_version": "v2.9-ARGON"
   },
   "summary": {
@@ -12,7 +12,7 @@
     "hit_am_3pct_count": 24,
     "hit_am_3pct_rate": 23.5,
     "hit_next_5pct_rate": 37.3,
-    "avg_realized_profit_pct": 0.97,
+    "avg_realized_profit_pct": 0.95,
     "stop_loss_rate": 42.2
   },
   "days": {
@@ -2150,7 +2150,7 @@
           "is_win": false,
           "catalyst": "[ARGON v4 77.0점], 테마 '반도체 장비'(동조율 97%), 고가유지 99.8% 밀착마감, 정규장 대금 512억 집중, 정규장 +11.03% 돌파",
           "am_hold_passed": false,
-          "next_low_price": 28700
+          "next_low_price": 26550
         },
         {
           "rank": 6,
@@ -2385,13 +2385,13 @@
           "am_high_price": 157000,
           "am_high_gain_pct": 0.06,
           "am_hold_passed": false,
-          "next_open_price": 161100,
-          "next_open_gap_pct": 2.68,
-          "next_high_price": 170000,
-          "next_max_gain_pct": 8.35,
-          "next_low_price": 157800,
-          "next_close_price": 166700,
-          "next_close_gain_pct": 6.25,
+          "next_open_price": 167500,
+          "next_open_gap_pct": 6.76,
+          "next_high_price": 173400,
+          "next_max_gain_pct": 10.52,
+          "next_low_price": 163300,
+          "next_close_price": 167500,
+          "next_close_gain_pct": 6.76,
           "hit_am_3pct": false,
           "hit_next_5pct": true,
           "hit_stoploss": false,
@@ -2469,16 +2469,16 @@
           "next_high_price": 320500,
           "next_max_gain_pct": 0.31,
           "next_low_price": 306000,
-          "next_close_price": 309000,
-          "next_close_gain_pct": -3.29,
+          "next_close_price": 314500,
+          "next_close_gain_pct": -1.56,
           "hit_am_3pct": false,
           "hit_next_5pct": false,
           "hit_stoploss": true,
           "realized_return_pct": -2.49,
-          "trade_result": "🛡️ 시초 갭하락(-2.19%) 즉시 손절",
+          "trade_result": "🛡️ 익일 09:00 시초갭하락 실체결 손절 (-2.49%)",
           "is_win": false,
           "catalyst": "[v2.9-ARGON 94.4점], 👑 '스마트폰' 대장주(동조율 100%), 고가유지 99.2%(usr 0.07), 정규대금 877억 · +14.88%, 외+기 +62.2억",
-          "settlement_tier": "OPEN_GAP_STOPLOSS_VERIFIED"
+          "settlement_tier": "VERIFIED_1M_CHRONO"
         },
         {
           "rank": 2,
@@ -2493,8 +2493,8 @@
           "next_high_price": 3050,
           "next_max_gain_pct": 8.93,
           "next_low_price": 2670,
-          "next_close_price": 2920,
-          "next_close_gain_pct": 4.29,
+          "next_close_price": 2945,
+          "next_close_gain_pct": 5.18,
           "hit_am_3pct": false,
           "hit_next_5pct": true,
           "hit_stoploss": false,
@@ -2516,16 +2516,16 @@
           "next_high_price": 261500,
           "next_max_gain_pct": 7.17,
           "next_low_price": 244500,
-          "next_close_price": 246500,
-          "next_close_gain_pct": 1.02,
+          "next_close_price": 252000,
+          "next_close_gain_pct": 3.28,
           "hit_am_3pct": false,
           "hit_next_5pct": true,
           "hit_stoploss": false,
-          "realized_return_pct": 4.62,
-          "trade_result": "⚠️ 09:15 1분봉미수신·시가보수추정 (+4.62%)",
+          "realized_return_pct": 2.7,
+          "trade_result": "⚡ 익일 09:15전 +3.0% 단기반등 청산",
           "is_win": true,
           "catalyst": "[v2.9-ARGON 91.0점], 👑 '수급주도' 대장주(동조율 55%), 고가유지 99.4%(usr 0.04), 정규대금 455억 · +17.07%, 외+기 +193.0억",
-          "settlement_tier": "UNVERIFIED_1M_FALLBACK_OPEN"
+          "settlement_tier": "VERIFIED_1M_CHRONO"
         }
       ]
     },
@@ -2572,23 +2572,23 @@
     "settled_forward_days": 5,
     "min_incubation_days": 30,
     "empirical_win_rate": 0.6765,
-    "empirical_payoff_ratio": 1.263,
-    "empirical_mean_ev_pct": 1.086,
+    "empirical_payoff_ratio": 1.249,
+    "empirical_mean_ev_pct": 1.067,
     "drawdown_state": {
       "evaluated_sessions": 34,
-      "simple_cum_return_pct": 36.92,
-      "sized_cum_return_pct": 7.61,
+      "simple_cum_return_pct": 36.28,
+      "sized_cum_return_pct": 7.47,
       "raw_100pct_mdd_pct": 8.64,
-      "raw_100pct_current_dd_pct": 3.88,
+      "raw_100pct_current_dd_pct": 4.48,
       "account_mdd_pct": 1.77,
-      "account_current_dd_pct": 0.76,
+      "account_current_dd_pct": 0.88,
       "current_underwater_days": 6,
       "max_underwater_days": 11,
       "max_loss_limit_pct": 20.0,
       "max_underwater_limit_days": 60,
       "circuit_breaker_tripped": false,
       "underwater_warning": false,
-      "circuit_status": "OK (DD -3.88% · 수중 6일)"
+      "circuit_status": "OK (DD -4.48% · 수중 6일)"
     }
   }
 }
