@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 09:11:23",
+  "updated_at": "2026-12-02 09:12:19",
   "cumulative_start_date": "2026-11-11",
   "latest_date": "2026-12-02",
   "cumulative": {
@@ -13,7 +13,7 @@
     "fail_count": 23,
     "win_rate_pct": 75.3,
     "hit_5pct_rate": 36.6,
-    "strategy_net_sum_pct": 80.49,
+    "strategy_net_sum_pct": 80.82,
     "algo5_count": 64,
     "algo5_hit5_count": 41,
     "algo10_count": 79,
@@ -408443,8 +408443,8 @@
       "fail_count": 0,
       "win_rate_pct": 100.0,
       "hit_5pct_rate": 0.0,
-      "avg_peak_ret_pct": 0.99,
-      "strategy_net_sum_pct": 0.33,
+      "avg_peak_ret_pct": 1.64,
+      "strategy_net_sum_pct": 0.66,
       "algo5_count": 0,
       "algo5_hit5_count": 0,
       "algo10_count": 1,
@@ -408471,15 +408471,15 @@
           "day_open": 116700,
           "day_high": 123800,
           "day_low": 116500,
-          "close_px": 122700,
-          "post_high": 122800,
-          "peak_hm": "09:11",
+          "close_px": 123500,
+          "post_high": 123600,
+          "peak_hm": "09:12",
           "post_low": 121600,
           "low_hm": "09:11",
-          "max_ret_pct": 0.99,
+          "max_ret_pct": 1.64,
           "min_ret_pct": 0.0,
-          "close_ret_pct": 0.9,
-          "strategy_net_pct": 0.33,
+          "close_ret_pct": 1.56,
+          "strategy_net_pct": 0.66,
           "exit_time": "",
           "exit_label": "",
           "hit_3pct_hm": null,
@@ -408492,7 +408492,7 @@
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 S2 분할 · ★1점",
           "reason_line": "⚡ [강세 상승장] #1위 S2선발대(주황5선50%) · 기준선 통합손절 116,895원 · 1차목표 125,248원",
-          "bar_count": 13,
+          "bar_count": 14,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -408617,12 +408617,22 @@
             {
               "hm": "09:12",
               "o": 122500,
-              "h": 122800,
+              "h": 123600,
               "l": 122400,
-              "c": 122700,
-              "v": 5124,
+              "c": 123000,
+              "v": 29002,
               "kj": 120150,
-              "e5": 120937
+              "e5": 121037
+            },
+            {
+              "hm": "09:13",
+              "o": 122900,
+              "h": 123500,
+              "l": 122900,
+              "c": 123500,
+              "v": 3291,
+              "kj": 120150,
+              "e5": 121204
             }
           ]
         },
@@ -408647,14 +408657,14 @@
           "day_open": 28050,
           "day_high": 30650,
           "day_low": 27800,
-          "close_px": 30600,
+          "close_px": 30400,
           "post_high": 30650,
           "peak_hm": "09:12",
-          "post_low": 30600,
-          "low_hm": "09:12",
+          "post_low": 30150,
+          "low_hm": "09:13",
           "max_ret_pct": 0.0,
           "min_ret_pct": 0.0,
-          "close_ret_pct": 4.62,
+          "close_ret_pct": 3.93,
           "strategy_net_pct": null,
           "exit_time": "",
           "exit_label": "",
@@ -408667,8 +408677,8 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 대장주 ★4점",
-          "reason_line": "📡 [강세 상승장] 5분기준선26절벽 대기 · 지정가 29,250원 미도달 미체결 (종가 30,600원, +4.6%)",
-          "bar_count": 13,
+          "reason_line": "📡 [강세 상승장] 5분기준선26절벽 대기 · 지정가 29,250원 미도달 미체결 (종가 30,400원, +3.9%)",
+          "bar_count": 14,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -408794,11 +408804,21 @@
               "hm": "09:12",
               "o": 30600,
               "h": 30650,
-              "l": 30600,
-              "c": 30600,
-              "v": 3594,
+              "l": 30250,
+              "c": 30250,
+              "v": 9763,
               "kj": 29225,
-              "e5": 29619
+              "e5": 29502
+            },
+            {
+              "hm": "09:13",
+              "o": 30200,
+              "h": 30500,
+              "l": 30150,
+              "c": 30400,
+              "v": 1097,
+              "kj": 29225,
+              "e5": 29552
             }
           ]
         }
