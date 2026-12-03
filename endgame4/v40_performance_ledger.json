@@ -3,10 +3,10 @@
   "engine_version": "v4.3-FROZEN",
   "after_market_data_usage_pct": 0.0,
   "round_trip_cost_pct": 0.35,
-  "upcoming_target_date": "2026-12-03",
+  "upcoming_target_date": "2026-12-04",
   "audit_notice": "외부 리포트(dante/study/endgame_v40_backtest_report.json)에서 복사했던 기존 27일 원장(84%/96%)은 엔진 자체 필터와 불일치(25개 전수 탈락, 실가동 0일)하므로 data/quarantine/으로 격리 폐기함. 동결 엔진(v4.1-FROZEN) 개장 전 타임스탬프 로그 기준 30거래일 누적 전까지 실전 승률을 표시하지 않음.",
   "summary": {
-    "total_trading_days": 16,
+    "total_trading_days": 17,
     "active_entry_days": 15,
     "gap_skip_days": 0,
     "o2c_net_wins": 5,
@@ -303,9 +303,27 @@
       "v40_2stage_net_pct": -2.85,
       "v40_result": "🔴 LOSS (2단세후 -2.85% · 종가세후 -7.44% · 고가+2.84%)",
       "selection_note": "1분봉검증:STOP_LOSS_FIRST | 시초갭 +0.71% (GAP_FAVORABLE (+0.71%)) | ★20일 시가+5%슈팅빈도 40%(8/20일) · ★20일평균O2H +5.78% · 5일ATR 10.54% · ★연기금·보험·사모 순매수(+10.8억) · ★외인·기관 순매수(+15.5억) · ★건전윗꼬리 매물소화(usr 0.098)"
+    },
+    {
+      "day_idx": 17,
+      "date": "2026-12-03 현금관망",
+      "target_date": "2026-12-03",
+      "engine_version": "v4.3-FROZEN",
+      "v40_pick": "CASH_SKIP (통과 0종목)",
+      "v40_score": 0.0,
+      "stock_open_gap_pct": 0.0,
+      "gap_gate_passed": true,
+      "hit_stage1_35pct": false,
+      "hit_open_plus_5pct": false,
+      "v40_o2h_pct": 0.0,
+      "v40_o2c_gross_pct": 0.0,
+      "v40_o2c_pct": 0.0,
+      "v40_2stage_net_pct": 0.0,
+      "v40_result": "🛡️ CASH_SKIP (78점·실수급·윗꼬리 기준 미충족 현금보존 0.00%)",
+      "selection_note": "하드게이트 미통과 전액 현금 관망"
     }
   ],
-  "last_updated": "2026-12-02 23:10:18",
+  "last_updated": "2026-12-03 23:00:23",
   "backtest_discipline_guard": {
     "track": "V4",
     "engine_version": "v4.3-FROZEN",
