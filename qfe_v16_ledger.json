@@ -1,51 +1,51 @@
 {
-  "updated_at": "2026-12-02 23:12:53",
-  "evaluated_days": 41,
+  "updated_at": "2026-12-03 20:12:48",
+  "evaluated_days": 42,
   "four_version_scorecard": {
     "v1.2_Main (ARGON v4)": {
-      "rank1_win_rate_pct": 41.5,
-      "rank1_cum_return_pct": -42.95,
-      "top2_win_rate_pct": 41.5,
-      "top2_cum_return_pct": -36.76,
-      "top3_cum_return_pct": -38.0,
-      "top2_stop_losses": 35
+      "rank1_win_rate_pct": 40.5,
+      "rank1_cum_return_pct": -45.8,
+      "top2_win_rate_pct": 40.5,
+      "top2_cum_return_pct": -39.61,
+      "top3_cum_return_pct": -40.85,
+      "top2_stop_losses": 37
     },
     "v1.4_TA (TradingAgents Edition)": {
-      "rank1_win_rate_pct": 39.0,
-      "rank1_cum_return_pct": -52.36,
-      "top2_win_rate_pct": 39.0,
-      "top2_cum_return_pct": -46.08
+      "rank1_win_rate_pct": 38.1,
+      "rank1_cum_return_pct": -55.21,
+      "top2_win_rate_pct": 38.1,
+      "top2_cum_return_pct": -48.93
     },
     "v1.5_DT_MCv2 (TimeMachine + MC10K + ORB)": {
       "rank1_win_rate_pct": 54.3,
       "rank1_cum_return_pct": 48.32,
-      "top2_win_rate_pct": 47.8,
-      "top2_cum_return_pct": 30.22,
-      "top3_cum_return_pct": 29.97,
-      "top2_stop_losses": 34,
-      "expired_saved_stop_losses_count": 21,
-      "expired_saved_loss_pct": 170.72
+      "top2_win_rate_pct": 47.1,
+      "top2_cum_return_pct": 28.97,
+      "top3_cum_return_pct": 29.14,
+      "top2_stop_losses": 35,
+      "expired_saved_stop_losses_count": 23,
+      "expired_saved_loss_pct": 176.42
     },
     "v1.6_QFE_SelectionOnly (VolumeProfile VAH/VPIN + k-NN + Heston-Merton MC)": {
-      "rank1_win_rate_pct": 36.6,
-      "rank1_hit5_rate_pct": 56.1,
-      "rank1_cum_return_pct": -38.6,
-      "top2_win_rate_pct": 37.8,
-      "top2_cum_return_pct": -63.11,
-      "top3_cum_return_pct": -30.97,
-      "top2_stop_losses": 37
+      "rank1_win_rate_pct": 35.7,
+      "rank1_hit5_rate_pct": 54.8,
+      "rank1_cum_return_pct": -41.45,
+      "top2_win_rate_pct": 36.9,
+      "top2_cum_return_pct": -65.96,
+      "top3_cum_return_pct": -33.82,
+      "top2_stop_losses": 39
     },
     "v1.6_QFE_Full (VolumeProfile VAH/VPIN + k-NN + Heston-Merton MC + VAL/ORB Filter)": {
-      "rank1_win_rate_pct": 42.1,
-      "rank1_hit5_rate_pct": 60.5,
-      "rank1_triggered_days": 38,
-      "rank1_cum_return_pct": 25.38,
-      "top2_win_rate_pct": 48.4,
-      "top2_cum_return_pct": 28.89,
-      "top3_cum_return_pct": 44.57,
-      "top2_stop_losses": 32,
-      "filtered_saved_stop_losses_count": 18,
-      "filtered_saved_loss_pct": 117.44
+      "rank1_win_rate_pct": 41.0,
+      "rank1_hit5_rate_pct": 59.0,
+      "rank1_triggered_days": 39,
+      "rank1_cum_return_pct": 22.88,
+      "top2_win_rate_pct": 47.7,
+      "top2_cum_return_pct": 27.64,
+      "top3_cum_return_pct": 43.74,
+      "top2_stop_losses": 33,
+      "filtered_saved_stop_losses_count": 19,
+      "filtered_saved_loss_pct": 120.29
     }
   },
   "upcoming_target_date": "2026-12-03",
@@ -1097,6 +1097,33 @@
         "raw_realized_pct": -2.85,
         "exec_state": "TRIGGERED (ORB +1.25% 돌파체결)",
         "exec_realized_pct": -2.5
+      }
+    },
+    "2026-12-03": {
+      "qfe_rank1": {
+        "name": "노랑풍선",
+        "code": "104620",
+        "qfe_score": 78.8,
+        "v4_score": 69.8,
+        "notes": [
+          "💎AM대량수급윗꼬리흡수(48억,+3.0)",
+          "🐂강세테마확산(56%,+4.5)"
+        ],
+        "p_target": 50.0,
+        "ev_pct": 2.39,
+        "knn_win_rate": 50.2,
+        "high_pct": 2.85,
+        "raw_realized_pct": -2.85,
+        "exec_state": "TRIGGERED (TICK_UP +0.25% 돌파체결)",
+        "exec_realized_pct": -2.5
+      },
+      "qfe_rank2": {
+        "name": "본느",
+        "code": "226340",
+        "qfe_score": 75.0,
+        "raw_realized_pct": -2.85,
+        "exec_state": "EXPIRED (ORB +1.25% 미돌파 진입보류)",
+        "exec_realized_pct": 0.0
       }
     }
   }
