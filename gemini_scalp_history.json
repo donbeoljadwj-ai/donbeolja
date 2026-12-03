@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-03 09:12:44",
+  "updated_at": "2026-12-03 09:18:07",
   "cumulative_start_date": "2026-11-18",
   "latest_date": "2026-12-03",
   "cumulative": {
     "start_date": "2026-11-18",
     "trading_days": 11,
     "total_count": 43,
-    "success_count": 25,
-    "hit_5pct_count": 19,
+    "success_count": 26,
+    "hit_5pct_count": 20,
     "hit_3pct_count": 6,
-    "fail_count": 18,
-    "win_rate_pct": 58.1,
-    "hit_5pct_rate": 44.2,
+    "fail_count": 17,
+    "win_rate_pct": 60.5,
+    "hit_5pct_rate": 46.5,
     "algo5_count": 11,
     "algo5_hit5_count": 8,
     "algo10_count": 3,
@@ -129374,13 +129374,13 @@
     "2026-12-03": {
       "date": "2026-12-03",
       "total_count": 2,
-      "success_count": 0,
-      "hit_5pct_count": 0,
+      "success_count": 1,
+      "hit_5pct_count": 1,
       "hit_3pct_count": 0,
-      "fail_count": 2,
-      "win_rate_pct": 0.0,
-      "hit_5pct_rate": 0.0,
-      "avg_peak_ret_pct": 0.42,
+      "fail_count": 1,
+      "win_rate_pct": 50.0,
+      "hit_5pct_rate": 50.0,
+      "avg_peak_ret_pct": 3.72,
       "algo5_count": 1,
       "algo5_hit5_count": 0,
       "algo10_count": 0,
@@ -129397,21 +129397,21 @@
           "tp3_px": 2420,
           "tp5_px": 2468,
           "day_open": 2287,
-          "day_high": 2370,
+          "day_high": 2505,
           "day_low": 2220,
-          "close_px": 2355,
-          "post_high": 2360,
-          "peak_hm": "09:13",
+          "close_px": 2460,
+          "post_high": 2505,
+          "peak_hm": "09:18",
           "post_low": 2270,
           "low_hm": "09:11",
-          "max_ret_pct": 0.43,
+          "max_ret_pct": 6.6,
           "min_ret_pct": -3.4,
-          "close_ret_pct": 0.21,
-          "hit_3pct_hm": null,
-          "hit_5pct_hm": null,
-          "status": "FAIL",
-          "status_label": "❌ 미달성(실패)",
-          "is_success": false,
+          "close_ret_pct": 4.68,
+          "hit_3pct_hm": "09:16",
+          "hit_5pct_hm": "09:18",
+          "status": "HIT_5PCT",
+          "status_label": "🏆 +5% 달성",
+          "is_success": true,
           "pass_5pct_filter": false,
           "pass_10pct_filter": false,
           "filter_tier": "FILTERED_OUT",
@@ -129439,7 +129439,7 @@
             "v_pwr": 47.0,
             "est_strength": 88.8
           },
-          "bar_count": 14,
+          "bar_count": 20,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -129548,10 +129548,58 @@
             {
               "hm": "09:13",
               "o": 2300,
-              "h": 2360,
+              "h": 2380,
               "l": 2295,
-              "c": 2355,
-              "v": 15529
+              "c": 2375,
+              "v": 26014
+            },
+            {
+              "hm": "09:14",
+              "o": 2375,
+              "h": 2395,
+              "l": 2355,
+              "c": 2370,
+              "v": 33795
+            },
+            {
+              "hm": "09:15",
+              "o": 2370,
+              "h": 2375,
+              "l": 2355,
+              "c": 2370,
+              "v": 10684
+            },
+            {
+              "hm": "09:16",
+              "o": 2375,
+              "h": 2450,
+              "l": 2375,
+              "c": 2440,
+              "v": 56852
+            },
+            {
+              "hm": "09:17",
+              "o": 2440,
+              "h": 2450,
+              "l": 2400,
+              "c": 2450,
+              "v": 37040
+            },
+            {
+              "hm": "09:18",
+              "o": 2445,
+              "h": 2505,
+              "l": 2435,
+              "c": 2500,
+              "v": 86706
+            },
+            {
+              "hm": "09:19",
+              "o": 2490,
+              "h": 2500,
+              "l": 2455,
+              "c": 2460,
+              "v": 7585
             }
           ]
         },
@@ -129566,16 +129614,16 @@
           "tp3_px": 24566,
           "tp5_px": 25042,
           "day_open": 23000,
-          "day_high": 23950,
+          "day_high": 24050,
           "day_low": 22700,
-          "close_px": 23950,
-          "post_high": 23950,
-          "peak_hm": "09:13",
+          "close_px": 23750,
+          "post_high": 24050,
+          "peak_hm": "09:14",
           "post_low": 23650,
           "low_hm": "09:11",
-          "max_ret_pct": 0.42,
+          "max_ret_pct": 0.84,
           "min_ret_pct": -0.84,
-          "close_ret_pct": 0.42,
+          "close_ret_pct": -0.42,
           "hit_3pct_hm": null,
           "hit_5pct_hm": null,
           "status": "FAIL",
@@ -129606,7 +129654,7 @@
             "v_pwr": 79.2,
             "est_strength": 350.0
           },
-          "bar_count": 14,
+          "bar_count": 20,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -129718,7 +129766,55 @@
               "h": 23950,
               "l": 23800,
               "c": 23950,
-              "v": 2754
+              "v": 2891
+            },
+            {
+              "hm": "09:14",
+              "o": 23950,
+              "h": 24050,
+              "l": 23850,
+              "c": 24050,
+              "v": 7599
+            },
+            {
+              "hm": "09:15",
+              "o": 24050,
+              "h": 24050,
+              "l": 23950,
+              "c": 23950,
+              "v": 1960
+            },
+            {
+              "hm": "09:16",
+              "o": 23900,
+              "h": 24000,
+              "l": 23850,
+              "c": 23900,
+              "v": 889
+            },
+            {
+              "hm": "09:17",
+              "o": 23900,
+              "h": 23900,
+              "l": 23800,
+              "c": 23800,
+              "v": 317
+            },
+            {
+              "hm": "09:18",
+              "o": 23850,
+              "h": 23850,
+              "l": 23700,
+              "c": 23750,
+              "v": 494
+            },
+            {
+              "hm": "09:19",
+              "o": 23750,
+              "h": 23750,
+              "l": 23750,
+              "c": 23750,
+              "v": 0
             }
           ]
         }
