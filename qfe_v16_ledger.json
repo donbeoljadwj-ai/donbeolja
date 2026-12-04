@@ -1,49 +1,49 @@
 {
-  "updated_at": "2026-12-03 23:13:13",
-  "evaluated_days": 42,
+  "updated_at": "2026-12-04 20:30:12",
+  "evaluated_days": 43,
   "four_version_scorecard": {
     "v1.2_Main (ARGON v4)": {
-      "rank1_win_rate_pct": 40.5,
-      "rank1_cum_return_pct": -45.8,
-      "top2_win_rate_pct": 40.5,
-      "top2_cum_return_pct": -39.61,
-      "top3_cum_return_pct": -40.85,
-      "top2_stop_losses": 37
+      "rank1_win_rate_pct": 41.9,
+      "rank1_cum_return_pct": -44.2,
+      "top2_win_rate_pct": 40.7,
+      "top2_cum_return_pct": -40.23,
+      "top3_cum_return_pct": -42.22,
+      "top2_stop_losses": 38
     },
     "v1.4_TA (TradingAgents Edition)": {
-      "rank1_win_rate_pct": 38.1,
-      "rank1_cum_return_pct": -55.21,
-      "top2_win_rate_pct": 38.1,
-      "top2_cum_return_pct": -48.93
+      "rank1_win_rate_pct": 39.5,
+      "rank1_cum_return_pct": -53.61,
+      "top2_win_rate_pct": 38.4,
+      "top2_cum_return_pct": -49.56
     },
     "v1.5_DT_MCv2 (TimeMachine + MC10K + ORB)": {
-      "rank1_win_rate_pct": 54.3,
-      "rank1_cum_return_pct": 48.32,
+      "rank1_win_rate_pct": 55.6,
+      "rank1_cum_return_pct": 49.38,
       "top2_win_rate_pct": 47.1,
-      "top2_cum_return_pct": 28.97,
-      "top3_cum_return_pct": 29.14,
-      "top2_stop_losses": 35,
+      "top2_cum_return_pct": 28.25,
+      "top3_cum_return_pct": 28.66,
+      "top2_stop_losses": 36,
       "expired_saved_stop_losses_count": 23,
       "expired_saved_loss_pct": 176.42
     },
     "v1.6_QFE_SelectionOnly (VolumeProfile VAH/VPIN + k-NN + Heston-Merton MC)": {
-      "rank1_win_rate_pct": 35.7,
-      "rank1_hit5_rate_pct": 54.8,
-      "rank1_cum_return_pct": -41.45,
-      "top2_win_rate_pct": 36.9,
-      "top2_cum_return_pct": -65.96,
-      "top3_cum_return_pct": -33.82,
-      "top2_stop_losses": 39
+      "rank1_win_rate_pct": 37.2,
+      "rank1_hit5_rate_pct": 53.5,
+      "rank1_cum_return_pct": -39.85,
+      "top2_win_rate_pct": 37.2,
+      "top2_cum_return_pct": -66.58,
+      "top3_cum_return_pct": -35.19,
+      "top2_stop_losses": 40
     },
     "v1.6_QFE_Full (VolumeProfile VAH/VPIN + k-NN + Heston-Merton MC + VAL/ORB Filter)": {
-      "rank1_win_rate_pct": 41.0,
-      "rank1_hit5_rate_pct": 59.0,
-      "rank1_triggered_days": 39,
-      "rank1_cum_return_pct": 22.88,
-      "top2_win_rate_pct": 47.7,
-      "top2_cum_return_pct": 27.64,
-      "top3_cum_return_pct": 43.74,
-      "top2_stop_losses": 33,
+      "rank1_win_rate_pct": 42.5,
+      "rank1_hit5_rate_pct": 57.5,
+      "rank1_triggered_days": 40,
+      "rank1_cum_return_pct": 24.48,
+      "top2_win_rate_pct": 47.8,
+      "top2_cum_return_pct": 27.19,
+      "top3_cum_return_pct": 43.44,
+      "top2_stop_losses": 34,
       "filtered_saved_stop_losses_count": 19,
       "filtered_saved_loss_pct": 120.29
     }
@@ -1124,6 +1124,32 @@
         "raw_realized_pct": -2.85,
         "exec_state": "EXPIRED (ORB +1.25% 미돌파 진입보류)",
         "exec_realized_pct": 0.0
+      }
+    },
+    "2026-12-04": {
+      "qfe_rank1": {
+        "name": "앱클론",
+        "code": "174900",
+        "qfe_score": 100.1,
+        "v4_score": 95.2,
+        "notes": [
+          "🐂강세테마확산(89%,+4.5)"
+        ],
+        "p_target": 44.2,
+        "ev_pct": 1.81,
+        "knn_win_rate": 43.1,
+        "high_pct": 3.67,
+        "raw_realized_pct": 1.6,
+        "exec_state": "TRIGGERED (TICK_UP +0.25% 돌파체결)",
+        "exec_realized_pct": 1.6
+      },
+      "qfe_rank2": {
+        "name": "두산",
+        "code": "000150",
+        "qfe_score": 86.4,
+        "raw_realized_pct": -2.85,
+        "exec_state": "TRIGGERED (ORB +1.25% 돌파체결)",
+        "exec_realized_pct": -2.5
       }
     }
   }

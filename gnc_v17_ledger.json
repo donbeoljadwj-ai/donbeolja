@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 20:28:09",
+  "updated_at": "2026-12-04 20:30:30",
   "active_version": "v1.9-FROZEN",
   "frozen_winrate_gate": {
     "track": "v1",
@@ -23,12 +23,12 @@
     "settled_forward_days": 13,
     "min_incubation_days": 30,
     "empirical_win_rate": 0.4667,
-    "empirical_payoff_ratio": 1.229,
-    "empirical_mean_ev_pct": 0.208,
+    "empirical_payoff_ratio": 1.194,
+    "empirical_mean_ev_pct": 0.124,
     "drawdown_state": {
       "evaluated_sessions": 45,
-      "simple_cum_return_pct": 9.34,
-      "sized_cum_return_pct": 1.44,
+      "simple_cum_return_pct": 5.57,
+      "sized_cum_return_pct": 0.68,
       "raw_100pct_mdd_pct": 36.93,
       "raw_100pct_current_dd_pct": 36.8,
       "account_mdd_pct": 8.43,
@@ -62,27 +62,27 @@
       "all_recommended_days": 45,
       "active_traded_days": 45,
       "round_trip_cost_pct": 0.35,
-      "rank1_hit35_count": 31,
-      "rank1_hit35_rate_pct": 68.9,
-      "rank1_hit5_daily_count": 26,
-      "rank1_hit5_daily_rate_pct": 57.8,
+      "rank1_hit35_count": 30,
+      "rank1_hit35_rate_pct": 66.7,
+      "rank1_hit5_daily_count": 25,
+      "rank1_hit5_daily_rate_pct": 55.6,
       "rank1_net_wins": 21,
       "rank1_net_win_rate_pct": 46.7,
-      "rank1_mean_net_pct": 0.21,
-      "rank1_cum_net_pct": 9.34
+      "rank1_mean_net_pct": 0.12,
+      "rank1_cum_net_pct": 5.57
     },
     "v1_after_v20_gap_and_2stage_rank1": {
       "all_recommended_days": 45,
       "active_traded_days": 27,
       "round_trip_cost_pct": 0.35,
-      "rank1_hit35_count": 17,
-      "rank1_hit35_rate_pct": 63.0,
-      "rank1_hit5_daily_count": 13,
-      "rank1_hit5_daily_rate_pct": 48.1,
-      "rank1_net_wins": 9,
-      "rank1_net_win_rate_pct": 33.3,
-      "rank1_mean_net_pct": -0.3,
-      "rank1_cum_net_pct": -13.62
+      "rank1_hit35_count": 16,
+      "rank1_hit35_rate_pct": 59.3,
+      "rank1_hit5_daily_count": 12,
+      "rank1_hit5_daily_rate_pct": 44.4,
+      "rank1_net_wins": 8,
+      "rank1_net_win_rate_pct": 29.6,
+      "rank1_mean_net_pct": -0.46,
+      "rank1_cum_net_pct": -20.54
     },
     "v19_last10_summary": {
       "days": 10,
@@ -108,7 +108,7 @@
       "after_v19_rank1": {
         "name": "성호전자",
         "code": "043260",
-        "atr20_pct": 11.704,
+        "atr20_pct": 11.969,
         "score": 0.0,
         "open_gap_pct": -2.56,
         "o2h_pct": 6.94,
@@ -118,7 +118,7 @@
       "after_v20_rank1": {
         "name": "성호전자",
         "code": "043260",
-        "atr20_pct": 11.704,
+        "atr20_pct": 11.969,
         "score": 0.0,
         "gap_band_ok": false,
         "open_gap_pct": -2.56,
@@ -140,7 +140,7 @@
       "after_v19_rank1": {
         "name": "주성엔지니어링",
         "code": "036930",
-        "atr20_pct": 10.876,
+        "atr20_pct": 10.541,
         "score": 0.0,
         "open_gap_pct": 0.62,
         "o2h_pct": 4.96,
@@ -150,7 +150,7 @@
       "after_v20_rank1": {
         "name": "주성엔지니어링",
         "code": "036930",
-        "atr20_pct": 10.876,
+        "atr20_pct": 10.541,
         "score": 0.0,
         "gap_band_ok": true,
         "open_gap_pct": 0.62,
@@ -170,27 +170,27 @@
         "hit_5pct_daily": true
       },
       "after_v19_rank1": {
-        "name": "아이비젼웍스",
-        "code": "469750",
-        "atr20_pct": 13.702,
-        "score": 99.8,
-        "open_gap_pct": 1.93,
-        "o2h_pct": 5.86,
-        "o2c_net_pct": 4.99,
-        "hit_5pct_daily": true
+        "name": "성호전자",
+        "code": "043260",
+        "atr20_pct": 11.969,
+        "score": 96.64,
+        "open_gap_pct": 1.43,
+        "o2h_pct": 3.14,
+        "o2c_net_pct": 1.22,
+        "hit_5pct_daily": false
       },
       "after_v20_rank1": {
-        "name": "아이비젼웍스",
-        "code": "469750",
-        "atr20_pct": 13.702,
-        "score": 99.8,
+        "name": "성호전자",
+        "code": "043260",
+        "atr20_pct": 11.969,
+        "score": 96.64,
         "gap_band_ok": true,
-        "open_gap_pct": 1.93,
-        "o2h_pct": 5.86,
-        "o2c_net_pct": 4.99,
-        "two_stage_net_pct": 4.07,
-        "hit_35pct_daily": true,
-        "hit_5pct_daily": true
+        "open_gap_pct": 1.43,
+        "o2h_pct": 3.14,
+        "o2c_net_pct": 1.22,
+        "two_stage_net_pct": -2.85,
+        "hit_35pct_daily": false,
+        "hit_5pct_daily": false
       }
     },
     "2026-10-07": {
@@ -236,8 +236,8 @@
       "after_v19_rank1": {
         "name": "주성엔지니어링",
         "code": "036930",
-        "atr20_pct": 10.876,
-        "score": 90.57,
+        "atr20_pct": 10.541,
+        "score": 88.89,
         "open_gap_pct": 0.4,
         "o2h_pct": 10.3,
         "o2c_net_pct": 5.59,
@@ -246,8 +246,8 @@
       "after_v20_rank1": {
         "name": "주성엔지니어링",
         "code": "036930",
-        "atr20_pct": 10.876,
-        "score": 90.57,
+        "atr20_pct": 10.541,
+        "score": 88.89,
         "gap_band_ok": true,
         "open_gap_pct": 0.4,
         "o2h_pct": 10.3,
@@ -492,8 +492,8 @@
       "after_v19_rank1": {
         "name": "코리아써키트",
         "code": "007810",
-        "atr20_pct": 11.838,
-        "score": 97.46,
+        "atr20_pct": 11.364,
+        "score": 95.09,
         "open_gap_pct": 3.68,
         "o2h_pct": 0.41,
         "o2c_net_pct": -1.85,
@@ -502,8 +502,8 @@
       "after_v20_rank1": {
         "name": "코리아써키트",
         "code": "007810",
-        "atr20_pct": 11.838,
-        "score": 97.46,
+        "atr20_pct": 11.364,
+        "score": 95.09,
         "gap_band_ok": false,
         "open_gap_pct": 3.68,
         "o2h_pct": 0.41,
