@@ -3,17 +3,17 @@
   "engine_version": "v4.3-FROZEN",
   "after_market_data_usage_pct": 0.0,
   "round_trip_cost_pct": 0.35,
-  "upcoming_target_date": "2026-12-04",
+  "upcoming_target_date": "2026-12-07",
   "audit_notice": "외부 리포트(dante/study/endgame_v40_backtest_report.json)에서 복사했던 기존 27일 원장(84%/96%)은 엔진 자체 필터와 불일치(25개 전수 탈락, 실가동 0일)하므로 data/quarantine/으로 격리 폐기함. 동결 엔진(v4.1-FROZEN) 개장 전 타임스탬프 로그 기준 30거래일 누적 전까지 실전 승률을 표시하지 않음.",
   "summary": {
-    "total_trading_days": 17,
-    "active_entry_days": 15,
+    "total_trading_days": 18,
+    "active_entry_days": 16,
     "gap_skip_days": 0,
     "o2c_net_wins": 5,
     "round_trip_cost_pct": 0.35,
     "win_rate_display_allowed": false,
     "hit_open_plus_5pct_wins": 5,
-    "two_stage_net_wins": 3
+    "two_stage_net_wins": 4
   },
   "daily_ledger": [
     {
@@ -321,9 +321,27 @@
       "v40_2stage_net_pct": 0.0,
       "v40_result": "🛡️ CASH_SKIP (78점·실수급·윗꼬리 기준 미충족 현금보존 0.00%)",
       "selection_note": "하드게이트 미통과 전액 현금 관망"
+    },
+    {
+      "day_idx": 18,
+      "date": "2026-12-04 (v4.3-FROZEN)",
+      "target_date": "2026-12-04",
+      "engine_version": "v4.3-FROZEN",
+      "v40_pick": "진양화학 (051630)",
+      "v40_score": 95.0,
+      "stock_open_gap_pct": 2.6,
+      "gap_gate_passed": true,
+      "hit_stage1_35pct": true,
+      "hit_open_plus_5pct": false,
+      "v40_o2h_pct": 4.35,
+      "v40_o2c_gross_pct": -9.69,
+      "v40_o2c_pct": -10.04,
+      "v40_2stage_net_pct": 1.6,
+      "v40_result": "✅ STAGE1_LOCK (+3.5% 절반익절&본절락인 · 고가+4.35% · 2단세후 +1.60%)",
+      "selection_note": "1분봉검증:STAGE1_TP_AND_BE_LOCK | 시초갭 +2.60% (GAP_FAVORABLE (+2.60%)) | ★20일 시가+5%슈팅빈도 70%(14/20일) · ★20일평균O2H +8.50% · 5일ATR 12.47% · ★외인·기관 순매수(+18.1억) · ★건전윗꼬리 매물소화(usr 0.327) · ★60일매물대(A_VAH)"
     }
   ],
-  "last_updated": "2026-12-03 23:10:35",
+  "last_updated": "2026-12-04 23:00:19",
   "backtest_discipline_guard": {
     "track": "V4",
     "engine_version": "v4.3-FROZEN",
