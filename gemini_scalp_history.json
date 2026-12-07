@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 10:08:53",
+  "updated_at": "2026-12-07 10:13:55",
   "cumulative_start_date": "2026-11-18",
   "latest_date": "2026-12-07",
   "cumulative": {
@@ -7,11 +7,11 @@
     "trading_days": 13,
     "total_count": 47,
     "success_count": 29,
-    "hit_5pct_count": 22,
-    "hit_3pct_count": 7,
+    "hit_5pct_count": 23,
+    "hit_3pct_count": 6,
     "fail_count": 18,
     "win_rate_pct": 61.7,
-    "hit_5pct_rate": 46.8,
+    "hit_5pct_rate": 48.9,
     "algo5_count": 11,
     "algo5_hit5_count": 8,
     "algo10_count": 3,
@@ -145344,12 +145344,12 @@
       "date": "2026-12-07",
       "total_count": 1,
       "success_count": 1,
-      "hit_5pct_count": 0,
-      "hit_3pct_count": 1,
+      "hit_5pct_count": 1,
+      "hit_3pct_count": 0,
       "fail_count": 0,
       "win_rate_pct": 100.0,
-      "hit_5pct_rate": 0.0,
-      "avg_peak_ret_pct": 3.14,
+      "hit_5pct_rate": 100.0,
+      "avg_peak_ret_pct": 8.45,
       "algo5_count": 0,
       "algo5_hit5_count": 0,
       "algo10_count": 0,
@@ -145366,20 +145366,20 @@
           "tp3_px": 180353,
           "tp5_px": 183855,
           "day_open": 172100,
-          "day_high": 180600,
+          "day_high": 189900,
           "day_low": 170000,
-          "close_px": 180400,
-          "post_high": 180600,
-          "peak_hm": "10:09",
+          "close_px": 184000,
+          "post_high": 189900,
+          "peak_hm": "10:12",
           "post_low": 170000,
           "low_hm": "09:18",
-          "max_ret_pct": 3.14,
+          "max_ret_pct": 8.45,
           "min_ret_pct": -2.91,
-          "close_ret_pct": 3.03,
+          "close_ret_pct": 5.08,
           "hit_3pct_hm": "10:09",
-          "hit_5pct_hm": null,
-          "status": "HIT_3PCT",
-          "status_label": "✅ +3% 달성",
+          "hit_5pct_hm": "10:11",
+          "status": "HIT_5PCT",
+          "status_label": "🏆 +5% 달성",
           "is_success": true,
           "pass_5pct_filter": false,
           "pass_10pct_filter": false,
@@ -145408,7 +145408,7 @@
             "v_pwr": 64.0,
             "est_strength": 177.8
           },
-          "bar_count": 70,
+          "bar_count": 75,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -145965,10 +145965,50 @@
             {
               "hm": "10:09",
               "o": 177700,
-              "h": 180600,
+              "h": 181000,
               "l": 177600,
-              "c": 180400,
-              "v": 25925
+              "c": 181000,
+              "v": 31284
+            },
+            {
+              "hm": "10:10",
+              "o": 180800,
+              "h": 183500,
+              "l": 180800,
+              "c": 183200,
+              "v": 28555
+            },
+            {
+              "hm": "10:11",
+              "o": 183300,
+              "h": 186900,
+              "l": 183200,
+              "c": 186800,
+              "v": 31460
+            },
+            {
+              "hm": "10:12",
+              "o": 186800,
+              "h": 189900,
+              "l": 186700,
+              "c": 187200,
+              "v": 28366
+            },
+            {
+              "hm": "10:13",
+              "o": 187000,
+              "h": 187400,
+              "l": 181800,
+              "c": 184800,
+              "v": 27119
+            },
+            {
+              "hm": "10:14",
+              "o": 184700,
+              "h": 185400,
+              "l": 183100,
+              "c": 184000,
+              "v": 16552
             }
           ]
         }
