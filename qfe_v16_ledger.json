@@ -1,49 +1,49 @@
 {
-  "updated_at": "2026-12-06 23:10:54",
-  "evaluated_days": 43,
+  "updated_at": "2026-12-07 20:12:42",
+  "evaluated_days": 44,
   "four_version_scorecard": {
     "v1.2_Main (ARGON v4)": {
-      "rank1_win_rate_pct": 41.9,
-      "rank1_cum_return_pct": -44.2,
-      "top2_win_rate_pct": 40.7,
-      "top2_cum_return_pct": -40.23,
-      "top3_cum_return_pct": -42.22,
-      "top2_stop_losses": 38
+      "rank1_win_rate_pct": 40.9,
+      "rank1_cum_return_pct": -47.05,
+      "top2_win_rate_pct": 39.8,
+      "top2_cum_return_pct": -43.08,
+      "top3_cum_return_pct": -45.07,
+      "top2_stop_losses": 40
     },
     "v1.4_TA (TradingAgents Edition)": {
-      "rank1_win_rate_pct": 39.5,
-      "rank1_cum_return_pct": -53.61,
-      "top2_win_rate_pct": 38.4,
-      "top2_cum_return_pct": -49.56
+      "rank1_win_rate_pct": 38.6,
+      "rank1_cum_return_pct": -56.46,
+      "top2_win_rate_pct": 37.5,
+      "top2_cum_return_pct": -52.41
     },
     "v1.5_DT_MCv2 (TimeMachine + MC10K + ORB)": {
-      "rank1_win_rate_pct": 55.6,
-      "rank1_cum_return_pct": 49.38,
-      "top2_win_rate_pct": 47.1,
-      "top2_cum_return_pct": 28.25,
-      "top3_cum_return_pct": 28.66,
-      "top2_stop_losses": 36,
+      "rank1_win_rate_pct": 54.1,
+      "rank1_cum_return_pct": 46.88,
+      "top2_win_rate_pct": 45.8,
+      "top2_cum_return_pct": 25.75,
+      "top3_cum_return_pct": 26.16,
+      "top2_stop_losses": 38,
       "expired_saved_stop_losses_count": 23,
       "expired_saved_loss_pct": 176.42
     },
     "v1.6_QFE_SelectionOnly (VolumeProfile VAH/VPIN + k-NN + Heston-Merton MC)": {
-      "rank1_win_rate_pct": 37.2,
-      "rank1_hit5_rate_pct": 53.5,
-      "rank1_cum_return_pct": -39.85,
-      "top2_win_rate_pct": 37.2,
-      "top2_cum_return_pct": -66.58,
-      "top3_cum_return_pct": -35.19,
-      "top2_stop_losses": 40
+      "rank1_win_rate_pct": 36.4,
+      "rank1_hit5_rate_pct": 54.5,
+      "rank1_cum_return_pct": -42.7,
+      "top2_win_rate_pct": 36.4,
+      "top2_cum_return_pct": -69.43,
+      "top3_cum_return_pct": -38.04,
+      "top2_stop_losses": 42
     },
     "v1.6_QFE_Full (VolumeProfile VAH/VPIN + k-NN + Heston-Merton MC + VAL/ORB Filter)": {
-      "rank1_win_rate_pct": 42.5,
-      "rank1_hit5_rate_pct": 57.5,
-      "rank1_triggered_days": 40,
-      "rank1_cum_return_pct": 24.48,
-      "top2_win_rate_pct": 47.8,
-      "top2_cum_return_pct": 27.19,
-      "top3_cum_return_pct": 43.44,
-      "top2_stop_losses": 34,
+      "rank1_win_rate_pct": 41.5,
+      "rank1_hit5_rate_pct": 58.5,
+      "rank1_triggered_days": 41,
+      "rank1_cum_return_pct": 21.98,
+      "top2_win_rate_pct": 46.4,
+      "top2_cum_return_pct": 24.69,
+      "top3_cum_return_pct": 40.94,
+      "top2_stop_losses": 36,
       "filtered_saved_stop_losses_count": 19,
       "filtered_saved_loss_pct": 120.29
     }
@@ -1147,6 +1147,30 @@
         "name": "두산",
         "code": "000150",
         "qfe_score": 86.4,
+        "raw_realized_pct": -2.85,
+        "exec_state": "TRIGGERED (ORB +1.25% 돌파체결)",
+        "exec_realized_pct": -2.5
+      }
+    },
+    "2026-12-07": {
+      "qfe_rank1": {
+        "name": "코위버",
+        "code": "056360",
+        "qfe_score": 68.1,
+        "v4_score": 72.2,
+        "notes": [],
+        "p_target": 22.6,
+        "ev_pct": -0.33,
+        "knn_win_rate": 17.9,
+        "high_pct": 19.88,
+        "raw_realized_pct": -2.85,
+        "exec_state": "TRIGGERED (ORB +1.05% 돌파체결)",
+        "exec_realized_pct": -2.5
+      },
+      "qfe_rank2": {
+        "name": "엑스게이트",
+        "code": "356680",
+        "qfe_score": 40.2,
         "raw_realized_pct": -2.85,
         "exec_state": "TRIGGERED (ORB +1.25% 돌파체결)",
         "exec_realized_pct": -2.5
