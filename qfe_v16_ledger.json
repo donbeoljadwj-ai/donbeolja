@@ -1,48 +1,48 @@
 {
-  "updated_at": "2026-12-08 23:13:09",
-  "evaluated_days": 45,
+  "updated_at": "2026-12-09 20:12:42",
+  "evaluated_days": 46,
   "four_version_scorecard": {
     "v1.2_Main (ARGON v4)": {
-      "rank1_win_rate_pct": 40.0,
-      "rank1_cum_return_pct": -49.9,
-      "top2_win_rate_pct": 38.9,
-      "top2_cum_return_pct": -45.93,
-      "top3_cum_return_pct": -47.92,
+      "rank1_win_rate_pct": 41.3,
+      "rank1_cum_return_pct": -47.45,
+      "top2_win_rate_pct": 40.2,
+      "top2_cum_return_pct": -42.38,
+      "top3_cum_return_pct": -44.0,
       "top2_stop_losses": 42
     },
     "v1.4_TA (TradingAgents Edition)": {
-      "rank1_win_rate_pct": 37.8,
-      "rank1_cum_return_pct": -59.31,
-      "top2_win_rate_pct": 36.7,
-      "top2_cum_return_pct": -55.26
+      "rank1_win_rate_pct": 39.1,
+      "rank1_cum_return_pct": -56.86,
+      "top2_win_rate_pct": 38.0,
+      "top2_cum_return_pct": -51.71
     },
     "v1.5_DT_MCv2 (TimeMachine + MC10K + ORB)": {
-      "rank1_win_rate_pct": 52.6,
-      "rank1_cum_return_pct": 44.38,
-      "top2_win_rate_pct": 44.6,
-      "top2_cum_return_pct": 23.25,
-      "top3_cum_return_pct": 23.66,
+      "rank1_win_rate_pct": 53.8,
+      "rank1_cum_return_pct": 46.88,
+      "top2_win_rate_pct": 46.1,
+      "top2_cum_return_pct": 26.56,
+      "top3_cum_return_pct": 27.23,
       "top2_stop_losses": 40,
       "expired_saved_stop_losses_count": 23,
       "expired_saved_loss_pct": 176.42
     },
     "v1.6_QFE_SelectionOnly (VolumeProfile VAH/VPIN + k-NN + Heston-Merton MC)": {
-      "rank1_win_rate_pct": 35.6,
-      "rank1_hit5_rate_pct": 55.6,
-      "rank1_cum_return_pct": -45.55,
-      "top2_win_rate_pct": 35.6,
-      "top2_cum_return_pct": -72.28,
-      "top3_cum_return_pct": -40.89,
+      "rank1_win_rate_pct": 37.0,
+      "rank1_hit5_rate_pct": 56.5,
+      "rank1_cum_return_pct": -43.1,
+      "top2_win_rate_pct": 37.0,
+      "top2_cum_return_pct": -68.73,
+      "top3_cum_return_pct": -36.97,
       "top2_stop_losses": 44
     },
     "v1.6_QFE_Full (VolumeProfile VAH/VPIN + k-NN + Heston-Merton MC + VAL/ORB Filter)": {
-      "rank1_win_rate_pct": 40.5,
-      "rank1_hit5_rate_pct": 59.5,
-      "rank1_triggered_days": 42,
-      "rank1_cum_return_pct": 19.48,
-      "top2_win_rate_pct": 45.1,
-      "top2_cum_return_pct": 22.19,
-      "top3_cum_return_pct": 39.27,
+      "rank1_win_rate_pct": 41.9,
+      "rank1_hit5_rate_pct": 60.5,
+      "rank1_triggered_days": 43,
+      "rank1_cum_return_pct": 21.98,
+      "top2_win_rate_pct": 46.6,
+      "top2_cum_return_pct": 25.64,
+      "top3_cum_return_pct": 43.04,
       "top2_stop_losses": 38,
       "filtered_saved_stop_losses_count": 19,
       "filtered_saved_loss_pct": 120.29
@@ -1198,6 +1198,32 @@
         "raw_realized_pct": -2.85,
         "exec_state": "TRIGGERED (VAL_RECOVERY_ORB +3.00% 돌파체결)",
         "exec_realized_pct": -2.5
+      }
+    },
+    "2026-12-09": {
+      "qfe_rank1": {
+        "name": "이수스페셜티케미컬",
+        "code": "457190",
+        "qfe_score": 112.1,
+        "v4_score": 99.5,
+        "notes": [
+          "🐂강세테마확산(100%,+4.5)"
+        ],
+        "p_target": 52.8,
+        "ev_pct": 2.64,
+        "knn_win_rate": 55.6,
+        "high_pct": 5.34,
+        "raw_realized_pct": 2.45,
+        "exec_state": "TRIGGERED (TICK_UP +0.25% 돌파체결)",
+        "exec_realized_pct": 2.5
+      },
+      "qfe_rank2": {
+        "name": "파이오링크",
+        "code": "170790",
+        "qfe_score": 90.6,
+        "raw_realized_pct": 4.65,
+        "exec_state": "TRIGGERED (ORB +1.25% 돌파체결)",
+        "exec_realized_pct": 4.4
       }
     }
   }
