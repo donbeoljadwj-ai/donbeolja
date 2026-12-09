@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 12:21:57",
+  "updated_at": "2026-12-09 12:23:03",
   "cumulative_start_date": "2026-11-11",
   "latest_date": "2026-12-09",
   "cumulative": {
@@ -13,7 +13,7 @@
     "fail_count": 32,
     "win_rate_pct": 72.9,
     "hit_5pct_rate": 33.9,
-    "strategy_net_sum_pct": 69.04,
+    "strategy_net_sum_pct": 69.12,
     "algo5_count": 83,
     "algo5_hit5_count": 53,
     "algo10_count": 98,
@@ -501432,8 +501432,8 @@
       "fail_count": 1,
       "win_rate_pct": 50.0,
       "hit_5pct_rate": 0.0,
-      "avg_peak_ret_pct": 2.66,
-      "strategy_net_sum_pct": -0.63,
+      "avg_peak_ret_pct": 2.81,
+      "strategy_net_sum_pct": -0.55,
       "algo5_count": 2,
       "algo5_hit5_count": 1,
       "algo10_count": 2,
@@ -501458,17 +501458,17 @@
           "tp3_px": 70761,
           "tp5_px": 72135,
           "day_open": 63500,
-          "day_high": 71000,
+          "day_high": 71200,
           "day_low": 62600,
-          "close_px": 71000,
-          "post_high": 71000,
-          "peak_hm": "12:20",
+          "close_px": 71100,
+          "post_high": 71200,
+          "peak_hm": "12:23",
           "post_low": 68300,
           "low_hm": "12:08",
-          "max_ret_pct": 3.35,
+          "max_ret_pct": 3.64,
           "min_ret_pct": -0.58,
-          "close_ret_pct": 3.35,
-          "strategy_net_pct": 2.62,
+          "close_ret_pct": 3.49,
+          "strategy_net_pct": 2.7,
           "exit_time": "",
           "exit_label": "",
           "hit_3pct_hm": "12:18",
@@ -501481,7 +501481,7 @@
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 대장주 ★3점",
           "reason_line": "⚡ [혼조 보합장] 5분기준선26절벽 첫터치(100%) · 기준선 통합손절 66,639원 · 1차목표 70,761원",
-          "bar_count": 203,
+          "bar_count": 204,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -503506,12 +503506,22 @@
             {
               "hm": "12:22",
               "o": 70900,
-              "h": 71000,
+              "h": 71100,
               "l": 70800,
-              "c": 71000,
-              "v": 941,
-              "kj": 68600,
-              "e5": 70475
+              "c": 71100,
+              "v": 4177,
+              "kj": 68650,
+              "e5": 70508
+            },
+            {
+              "hm": "12:23",
+              "o": 71100,
+              "h": 71200,
+              "l": 71100,
+              "c": 71100,
+              "v": 790,
+              "kj": 68700,
+              "e5": 70508
             }
           ]
         },
@@ -503536,14 +503546,14 @@
           "day_open": 53100,
           "day_high": 58500,
           "day_low": 53100,
-          "close_px": 55300,
+          "close_px": 55000,
           "post_high": 57000,
           "peak_hm": "09:55",
           "post_low": 54200,
           "low_hm": "10:16",
           "max_ret_pct": 1.97,
           "min_ret_pct": -3.04,
-          "close_ret_pct": -1.07,
+          "close_ret_pct": -1.61,
           "strategy_net_pct": -3.25,
           "exit_time": "10:16",
           "exit_label": "기준선손절",
@@ -503557,7 +503567,7 @@
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 대장주 ★4점",
           "reason_line": "⚡ [혼조 보합장] 5분기준선26절벽 첫터치(100%) · 10:16 기준선손절 확정 (전략 세후 -3.25%)",
-          "bar_count": 202,
+          "bar_count": 203,
           "bars_1m": [
             {
               "hm": "09:01",
@@ -505578,6 +505588,16 @@
               "v": 3,
               "kj": 55050,
               "e5": 55244
+            },
+            {
+              "hm": "12:23",
+              "o": 55300,
+              "h": 55300,
+              "l": 55000,
+              "c": 55000,
+              "v": 4,
+              "kj": 55050,
+              "e5": 55144
             }
           ]
         },
@@ -505602,14 +505622,14 @@
           "day_open": 8800,
           "day_high": 11640,
           "day_low": 8800,
-          "close_px": 10490,
+          "close_px": 10500,
           "post_high": 11640,
           "peak_hm": "09:20",
           "post_low": 10450,
           "low_hm": "12:16",
           "max_ret_pct": 0.0,
           "min_ret_pct": 0.0,
-          "close_ret_pct": 7.48,
+          "close_ret_pct": 7.58,
           "strategy_net_pct": null,
           "exit_time": "",
           "exit_label": "",
@@ -505622,8 +505642,8 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 S2 분할 · ★4점",
-          "reason_line": "📡 [혼조 보합장] S2선발대 분할대기 · 지정가 9,760원 미도달 미체결 (종가 10,490원, +7.5%)",
-          "bar_count": 202,
+          "reason_line": "📡 [혼조 보합장] S2선발대 분할대기 · 지정가 9,760원 미도달 미체결 (종가 10,500원, +7.6%)",
+          "bar_count": 203,
           "bars_1m": [
             {
               "hm": "09:01",
@@ -507641,9 +507661,19 @@
               "h": 10550,
               "l": 10490,
               "c": 10490,
-              "v": 7320,
+              "v": 7766,
               "kj": 10850,
               "e5": 10640
+            },
+            {
+              "hm": "12:23",
+              "o": 10490,
+              "h": 10530,
+              "l": 10450,
+              "c": 10500,
+              "v": 10346,
+              "kj": 10850,
+              "e5": 10644
             }
           ]
         },
@@ -507668,14 +507698,14 @@
           "day_open": 9800,
           "day_high": 11210,
           "day_low": 9590,
-          "close_px": 11200,
+          "close_px": 11150,
           "post_high": 11210,
           "peak_hm": "12:20",
           "post_low": 10960,
           "low_hm": "12:07",
           "max_ret_pct": 0.0,
           "min_ret_pct": 0.0,
-          "close_ret_pct": 5.46,
+          "close_ret_pct": 4.99,
           "strategy_net_pct": null,
           "exit_time": "",
           "exit_label": "",
@@ -507688,8 +507718,8 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 대장주 ★4점",
-          "reason_line": "📡 [혼조 보합장] 5분기준선26절벽 대기 · 지정가 10,620원 미도달 미체결 (종가 11,200원, +5.5%)",
-          "bar_count": 202,
+          "reason_line": "📡 [혼조 보합장] 5분기준선26절벽 대기 · 지정가 10,620원 미도달 미체결 (종가 11,150원, +5.0%)",
+          "bar_count": 203,
           "bars_1m": [
             {
               "hm": "09:01",
@@ -509705,11 +509735,21 @@
               "hm": "12:22",
               "o": 11190,
               "h": 11200,
-              "l": 11180,
-              "c": 11200,
-              "v": 351,
+              "l": 11150,
+              "c": 11160,
+              "v": 1070,
               "kj": 10655,
-              "e5": 11126
+              "e5": 11113
+            },
+            {
+              "hm": "12:23",
+              "o": 11170,
+              "h": 11180,
+              "l": 11140,
+              "c": 11150,
+              "v": 396,
+              "kj": 10655,
+              "e5": 11109
             }
           ]
         },
@@ -509732,16 +509772,16 @@
           "tp3_px": 8075,
           "tp5_px": 8232,
           "day_open": 7190,
-          "day_high": 9090,
+          "day_high": 9150,
           "day_low": 7150,
-          "close_px": 9070,
-          "post_high": 9090,
-          "peak_hm": "12:22",
+          "close_px": 9150,
+          "post_high": 9150,
+          "peak_hm": "12:23",
           "post_low": 7880,
           "low_hm": "09:45",
           "max_ret_pct": 0.0,
           "min_ret_pct": 0.0,
-          "close_ret_pct": 15.69,
+          "close_ret_pct": 16.71,
           "strategy_net_pct": null,
           "exit_time": "",
           "exit_label": "",
@@ -509754,8 +509794,8 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 대장주 ★5점",
-          "reason_line": "📡 [혼조 보합장] 5분기준선26절벽 대기 · 지정가 7,840원 미도달 미체결 (종가 9,070원, +15.7%)",
-          "bar_count": 202,
+          "reason_line": "📡 [혼조 보합장] 5분기준선26절벽 대기 · 지정가 7,840원 미도달 미체결 (종가 9,150원, +16.7%)",
+          "bar_count": 203,
           "bars_1m": [
             {
               "hm": "09:01",
@@ -511772,10 +511812,20 @@
               "o": 9020,
               "h": 9090,
               "l": 9020,
-              "c": 9070,
-              "v": 12202,
+              "c": 9040,
+              "v": 12679,
               "kj": 8595,
-              "e5": 8879
+              "e5": 8869
+            },
+            {
+              "hm": "12:23",
+              "o": 9060,
+              "h": 9150,
+              "l": 9040,
+              "c": 9150,
+              "v": 34226,
+              "kj": 8625,
+              "e5": 8905
             }
           ]
         },
@@ -511800,14 +511850,14 @@
           "day_open": 5900,
           "day_high": 7340,
           "day_low": 5840,
-          "close_px": 7140,
+          "close_px": 7160,
           "post_high": 7340,
           "peak_hm": "10:10",
           "post_low": 6240,
           "low_hm": "09:18",
           "max_ret_pct": 0.0,
           "min_ret_pct": 0.0,
-          "close_ret_pct": 14.24,
+          "close_ret_pct": 14.56,
           "strategy_net_pct": null,
           "exit_time": "",
           "exit_label": "",
@@ -511820,8 +511870,8 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 S2 분할 · ★5점",
-          "reason_line": "📡 [혼조 보합장] S2선발대 분할대기 · 지정가 6,250원 미도달 미체결 (종가 7,140원, +14.2%)",
-          "bar_count": 202,
+          "reason_line": "📡 [혼조 보합장] S2선발대 분할대기 · 지정가 6,250원 미도달 미체결 (종가 7,160원, +14.6%)",
+          "bar_count": 203,
           "bars_1m": [
             {
               "hm": "09:01",
@@ -513836,12 +513886,22 @@
             {
               "hm": "12:22",
               "o": 7130,
-              "h": 7140,
+              "h": 7150,
               "l": 7130,
-              "c": 7140,
-              "v": 5195,
+              "c": 7150,
+              "v": 5369,
               "kj": 7065,
-              "e5": 7130
+              "e5": 7134
+            },
+            {
+              "hm": "12:23",
+              "o": 7140,
+              "h": 7170,
+              "l": 7140,
+              "c": 7160,
+              "v": 14308,
+              "kj": 7065,
+              "e5": 7137
             }
           ]
         },
