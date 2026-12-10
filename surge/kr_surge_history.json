@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 13:56:40",
+  "updated_at": "2026-12-10 13:57:42",
   "cumulative_start_date": "2026-11-11",
   "latest_date": "2026-12-10",
   "cumulative": {
@@ -7,17 +7,17 @@
     "trading_days": 22,
     "total_count": 124,
     "wait_count": 26,
-    "success_count": 88,
+    "success_count": 89,
     "hit_5pct_count": 40,
-    "hit_3pct_count": 48,
-    "fail_count": 36,
-    "win_rate_pct": 71.0,
+    "hit_3pct_count": 49,
+    "fail_count": 35,
+    "win_rate_pct": 71.8,
     "hit_5pct_rate": 32.3,
-    "strategy_net_sum_pct": 63.15,
+    "strategy_net_sum_pct": 64.57,
     "algo5_count": 85,
-    "algo5_hit5_count": 53,
+    "algo5_hit5_count": 54,
     "algo10_count": 104,
-    "algo10_hit10_count": 78
+    "algo10_hit10_count": 79
   },
   "days": {
     "2026-11-11": {
@@ -509189,18 +509189,18 @@
       "card_count": 18,
       "wait_count": 12,
       "total_count": 6,
-      "success_count": 2,
+      "success_count": 3,
       "hit_5pct_count": 0,
-      "hit_3pct_count": 2,
-      "fail_count": 4,
-      "win_rate_pct": 33.3,
+      "hit_3pct_count": 3,
+      "fail_count": 3,
+      "win_rate_pct": 50.0,
       "hit_5pct_rate": 0.0,
       "avg_peak_ret_pct": 1.94,
-      "strategy_net_sum_pct": -4.58,
+      "strategy_net_sum_pct": -3.16,
       "algo5_count": 2,
-      "algo5_hit5_count": 0,
+      "algo5_hit5_count": 1,
       "algo10_count": 6,
-      "algo10_hit10_count": 2,
+      "algo10_hit10_count": 3,
       "items": [
         {
           "date": "2026-12-10",
@@ -509244,7 +509244,7 @@
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 S2 분할 · ★5점",
           "reason_line": "⚡ [강세 상승장] S2선발대(주황5선50%) · 13:44 래칫·본절보호 확정 (전략 세후 +0.86%)",
-          "bar_count": 298,
+          "bar_count": 299,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -512220,9 +512220,19 @@
               "hm": "13:57",
               "o": 12400,
               "h": 12400,
+              "l": 12360,
+              "c": 12400,
+              "v": 16,
+              "kj": 12485,
+              "e5": 12432
+            },
+            {
+              "hm": "13:58",
+              "o": 12400,
+              "h": 12400,
               "l": 12400,
               "c": 12400,
-              "v": 5,
+              "v": 28,
               "kj": 12485,
               "e5": 12432
             }
@@ -515045,15 +515055,15 @@
           "day_open": 6290,
           "day_high": 7550,
           "day_low": 6260,
-          "close_px": 7080,
+          "close_px": 7140,
           "post_high": 7340,
           "peak_hm": "13:21",
           "post_low": 7030,
           "low_hm": "13:52",
           "max_ret_pct": 1.94,
           "min_ret_pct": -2.36,
-          "close_ret_pct": -1.67,
-          "strategy_net_pct": -1.92,
+          "close_ret_pct": -0.83,
+          "strategy_net_pct": -1.08,
           "exit_time": "",
           "exit_label": "",
           "hit_3pct_hm": null,
@@ -515066,7 +515076,7 @@
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 대장주 ★5점",
           "reason_line": "⚡ [강세 상승장] 5분기준선26절벽 첫터치(100%) · 기준선 통합손절 6,984원 · 1차목표 7,416원",
-          "bar_count": 297,
+          "bar_count": 298,
           "bars_1m": [
             {
               "hm": "09:01",
@@ -518031,12 +518041,22 @@
             {
               "hm": "13:57",
               "o": 7070,
-              "h": 7080,
+              "h": 7130,
               "l": 7070,
-              "c": 7080,
-              "v": 1432,
+              "c": 7130,
+              "v": 2019,
               "kj": 7240,
-              "e5": 7134
+              "e5": 7151
+            },
+            {
+              "hm": "13:58",
+              "o": 7125,
+              "h": 7145,
+              "l": 7125,
+              "c": 7140,
+              "v": 562,
+              "kj": 7240,
+              "e5": 7154
             }
           ]
         },
@@ -518061,28 +518081,28 @@
           "day_open": 2335,
           "day_high": 2725,
           "day_low": 2310,
-          "close_px": 2600,
+          "close_px": 2615,
           "post_high": 2640,
           "peak_hm": "13:11",
           "post_low": 2595,
           "low_hm": "13:53",
           "max_ret_pct": 1.54,
           "min_ret_pct": -0.19,
-          "close_ret_pct": 0.0,
-          "strategy_net_pct": -0.25,
+          "close_ret_pct": 0.58,
+          "strategy_net_pct": 0.33,
           "exit_time": "",
           "exit_label": "",
           "hit_3pct_hm": null,
           "hit_5pct_hm": null,
-          "status": "FAIL",
-          "status_label": "❌ 손절·미달",
-          "is_success": false,
+          "status": "HIT_3PCT",
+          "status_label": "✅ +3%·익절 달성",
+          "is_success": true,
           "pass_5pct_filter": true,
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 대장주 ★5점",
           "reason_line": "⚡ [강세 상승장] 5분기준선26절벽 첫터치(100%) · 기준선 통합손절 2,522원 · 1차목표 2,678원",
-          "bar_count": 297,
+          "bar_count": 298,
           "bars_1m": [
             {
               "hm": "09:01",
@@ -521049,10 +521069,20 @@
               "o": 2615,
               "h": 2615,
               "l": 2600,
-              "c": 2600,
-              "v": 2656,
+              "c": 2605,
+              "v": 4029,
               "kj": 2638,
-              "e5": 2610
+              "e5": 2611
+            },
+            {
+              "hm": "13:58",
+              "o": 2615,
+              "h": 2615,
+              "l": 2615,
+              "c": 2615,
+              "v": 1500,
+              "kj": 2638,
+              "e5": 2615
             }
           ]
         },
@@ -522169,14 +522199,14 @@
           "day_open": 69100,
           "day_high": 85400,
           "day_low": 69100,
-          "close_px": 82300,
+          "close_px": 82400,
           "post_high": 85400,
           "peak_hm": "13:10",
           "post_low": 73700,
           "low_hm": "10:49",
           "max_ret_pct": 0.0,
           "min_ret_pct": 0.0,
-          "close_ret_pct": 8.58,
+          "close_ret_pct": 8.71,
           "strategy_net_pct": null,
           "exit_time": "",
           "exit_label": "",
@@ -522189,8 +522219,8 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 대장주 ★5점",
-          "reason_line": "📡 [강세 상승장] 5분기준선26절벽 대기 · 지정가 75,800원 미도달 미체결 (종가 82,300원, +8.6%)",
-          "bar_count": 298,
+          "reason_line": "📡 [강세 상승장] 5분기준선26절벽 대기 · 지정가 75,800원 미도달 미체결 (종가 82,400원, +8.7%)",
+          "bar_count": 299,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -525167,10 +525197,20 @@
               "o": 82200,
               "h": 82500,
               "l": 82200,
-              "c": 82300,
-              "v": 1993,
+              "c": 82400,
+              "v": 3373,
               "kj": 80600,
-              "e5": 82498
+              "e5": 82531
+            },
+            {
+              "hm": "13:58",
+              "o": 82400,
+              "h": 82400,
+              "l": 82200,
+              "c": 82400,
+              "v": 2184,
+              "kj": 80600,
+              "e5": 82531
             }
           ]
         },
@@ -525462,7 +525502,7 @@
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 대장주 ★4점",
           "reason_line": "📡 [강세 상승장] 5분기준선26절벽 대기 · 지정가 21,650원 미도달 미체결 (종가 23,950원, +10.6%)",
-          "bar_count": 298,
+          "bar_count": 299,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -528440,7 +528480,17 @@
               "h": 23950,
               "l": 23800,
               "c": 23950,
-              "v": 4717,
+              "v": 7686,
+              "kj": 23600,
+              "e5": 23952
+            },
+            {
+              "hm": "13:58",
+              "o": 23900,
+              "h": 24000,
+              "l": 23850,
+              "c": 23950,
+              "v": 6282,
               "kj": 23600,
               "e5": 23952
             }
@@ -528467,14 +528517,14 @@
           "day_open": 10400,
           "day_high": 13260,
           "day_low": 10340,
-          "close_px": 13180,
+          "close_px": 13160,
           "post_high": 13260,
           "peak_hm": "10:19",
           "post_low": 11090,
           "low_hm": "09:27",
           "max_ret_pct": 0.0,
           "min_ret_pct": 0.0,
-          "close_ret_pct": 19.38,
+          "close_ret_pct": 19.2,
           "strategy_net_pct": null,
           "exit_time": "",
           "exit_label": "",
@@ -528487,8 +528537,8 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 S2 분할 · ★4점",
-          "reason_line": "📡 [강세 상승장] S2선발대 분할대기 · 지정가 11,040원 미도달 미체결 (종가 13,180원, +19.4%)",
-          "bar_count": 297,
+          "reason_line": "📡 [강세 상승장] S2선발대 분할대기 · 지정가 11,040원 미도달 미체결 (종가 13,160원, +19.2%)",
+          "bar_count": 298,
           "bars_1m": [
             {
               "hm": "09:01",
@@ -531454,11 +531504,21 @@
               "hm": "13:57",
               "o": 13180,
               "h": 13190,
-              "l": 13160,
-              "c": 13180,
-              "v": 1407,
+              "l": 13140,
+              "c": 13150,
+              "v": 4127,
               "kj": 13115,
-              "e5": 13172
+              "e5": 13162
+            },
+            {
+              "hm": "13:58",
+              "o": 13170,
+              "h": 13170,
+              "l": 13150,
+              "c": 13160,
+              "v": 1396,
+              "kj": 13115,
+              "e5": 13165
             }
           ]
         },
@@ -531483,14 +531543,14 @@
           "day_open": 8850,
           "day_high": 11640,
           "day_low": 8660,
-          "close_px": 11280,
+          "close_px": 11310,
           "post_high": 11640,
           "peak_hm": "13:05",
           "post_low": 10200,
           "low_hm": "09:37",
           "max_ret_pct": 0.0,
           "min_ret_pct": 0.0,
-          "close_ret_pct": 14.17,
+          "close_ret_pct": 14.47,
           "strategy_net_pct": null,
           "exit_time": "",
           "exit_label": "",
@@ -531503,8 +531563,8 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 S2 분할 · ★5점",
-          "reason_line": "📡 [강세 상승장] S2선발대 분할대기 · 지정가 9,880원 미도달 미체결 (종가 11,280원, +14.2%)",
-          "bar_count": 297,
+          "reason_line": "📡 [강세 상승장] S2선발대 분할대기 · 지정가 9,880원 미도달 미체결 (종가 11,310원, +14.5%)",
+          "bar_count": 298,
           "bars_1m": [
             {
               "hm": "09:01",
@@ -534470,11 +534530,21 @@
               "hm": "13:57",
               "o": 11280,
               "h": 11280,
-              "l": 11280,
+              "l": 11260,
               "c": 11280,
-              "v": 939,
+              "v": 1324,
               "kj": 11115,
               "e5": 11334
+            },
+            {
+              "hm": "13:58",
+              "o": 11280,
+              "h": 11330,
+              "l": 11280,
+              "c": 11310,
+              "v": 1373,
+              "kj": 11115,
+              "e5": 11344
             }
           ]
         },
@@ -534499,14 +534569,14 @@
           "day_open": 9640,
           "day_high": 11300,
           "day_low": 9560,
-          "close_px": 11160,
+          "close_px": 11090,
           "post_high": 11300,
           "peak_hm": "13:24",
           "post_low": 10600,
           "low_hm": "12:27",
           "max_ret_pct": 0.0,
           "min_ret_pct": 0.0,
-          "close_ret_pct": 8.03,
+          "close_ret_pct": 7.36,
           "strategy_net_pct": null,
           "exit_time": "",
           "exit_label": "",
@@ -534519,8 +534589,8 @@
           "pass_10pct_filter": false,
           "filter_tier": "TIER_5PCT",
           "filter_tier_label": "🛡️ 절벽타점 · ★2점",
-          "reason_line": "📡 [강세 상승장] 5분기준선26절벽 대기 · 지정가 10,330원 미도달 미체결 (종가 11,160원, +8.0%)",
-          "bar_count": 297,
+          "reason_line": "📡 [강세 상승장] 5분기준선26절벽 대기 · 지정가 10,330원 미도달 미체결 (종가 11,090원, +7.4%)",
+          "bar_count": 298,
           "bars_1m": [
             {
               "hm": "09:01",
@@ -537486,11 +537556,21 @@
               "hm": "13:57",
               "o": 11130,
               "h": 11180,
-              "l": 11090,
-              "c": 11160,
-              "v": 2353,
+              "l": 11050,
+              "c": 11100,
+              "v": 3551,
               "kj": 10885,
-              "e5": 11147
+              "e5": 11127
+            },
+            {
+              "hm": "13:58",
+              "o": 11100,
+              "h": 11130,
+              "l": 11040,
+              "c": 11090,
+              "v": 1913,
+              "kj": 10885,
+              "e5": 11123
             }
           ]
         },
@@ -537536,7 +537616,7 @@
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 대장주 ★3점",
           "reason_line": "📡 [강세 상승장] 5분기준선26절벽 대기 · 지정가 9,850원 미도달 미체결 (종가 10,380원, +5.4%)",
-          "bar_count": 297,
+          "bar_count": 298,
           "bars_1m": [
             {
               "hm": "09:01",
@@ -540502,9 +540582,19 @@
               "hm": "13:57",
               "o": 10380,
               "h": 10400,
-              "l": 10370,
+              "l": 10360,
+              "c": 10360,
+              "v": 893,
+              "kj": 10330,
+              "e5": 10362
+            },
+            {
+              "hm": "13:58",
+              "o": 10360,
+              "h": 10380,
+              "l": 10360,
               "c": 10380,
-              "v": 697,
+              "v": 137,
               "kj": 10330,
               "e5": 10368
             }
@@ -540877,14 +540967,14 @@
           "day_open": 8550,
           "day_high": 9650,
           "day_low": 8470,
-          "close_px": 9350,
+          "close_px": 9360,
           "post_high": 9650,
           "peak_hm": "13:04",
           "post_low": 8890,
           "low_hm": "09:36",
           "max_ret_pct": 0.0,
           "min_ret_pct": 0.0,
-          "close_ret_pct": 5.65,
+          "close_ret_pct": 5.76,
           "strategy_net_pct": null,
           "exit_time": "",
           "exit_label": "",
@@ -540897,8 +540987,8 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 대장주 ★3점",
-          "reason_line": "📡 [강세 상승장] 5분기준선26절벽 대기 · 지정가 8,850원 미도달 미체결 (종가 9,350원, +5.7%)",
-          "bar_count": 298,
+          "reason_line": "📡 [강세 상승장] 5분기준선26절벽 대기 · 지정가 8,850원 미도달 미체결 (종가 9,360원, +5.8%)",
+          "bar_count": 299,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -543875,10 +543965,20 @@
               "o": 9350,
               "h": 9360,
               "l": 9340,
-              "c": 9350,
-              "v": 676,
+              "c": 9360,
+              "v": 1397,
               "kj": 9435,
-              "e5": 9358
+              "e5": 9362
+            },
+            {
+              "hm": "13:58",
+              "o": 9360,
+              "h": 9360,
+              "l": 9350,
+              "c": 9360,
+              "v": 1354,
+              "kj": 9435,
+              "e5": 9362
             }
           ]
         },
@@ -543903,14 +544003,14 @@
           "day_open": 6270,
           "day_high": 7150,
           "day_low": 6270,
-          "close_px": 7120,
+          "close_px": 7110,
           "post_high": 7150,
           "peak_hm": "13:56",
           "post_low": 6910,
           "low_hm": "13:20",
           "max_ret_pct": 0.0,
           "min_ret_pct": 0.0,
-          "close_ret_pct": 5.64,
+          "close_ret_pct": 5.49,
           "strategy_net_pct": null,
           "exit_time": "",
           "exit_label": "",
@@ -543923,8 +544023,8 @@
           "pass_10pct_filter": false,
           "filter_tier": "TIER_5PCT",
           "filter_tier_label": "🛡️ 절벽타점 · ★2점",
-          "reason_line": "📡 [강세 상승장] 5분기준선26절벽 대기 · 지정가 6,740원 미도달 미체결 (종가 7,120원, +5.6%)",
-          "bar_count": 297,
+          "reason_line": "📡 [강세 상승장] 5분기준선26절벽 대기 · 지정가 6,740원 미도달 미체결 (종가 7,110원, +5.5%)",
+          "bar_count": 298,
           "bars_1m": [
             {
               "hm": "09:01",
@@ -546890,11 +546990,21 @@
               "hm": "13:57",
               "o": 7150,
               "h": 7150,
-              "l": 7110,
-              "c": 7120,
-              "v": 2381,
+              "l": 7100,
+              "c": 7110,
+              "v": 4677,
               "kj": 6870,
-              "e5": 7077
+              "e5": 7074
+            },
+            {
+              "hm": "13:58",
+              "o": 7110,
+              "h": 7110,
+              "l": 7100,
+              "c": 7110,
+              "v": 189,
+              "kj": 6870,
+              "e5": 7074
             }
           ]
         },
