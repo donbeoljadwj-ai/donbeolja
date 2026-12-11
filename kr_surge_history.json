@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 11:40:16",
+  "updated_at": "2026-12-11 11:41:18",
   "cumulative_start_date": "2026-11-11",
   "latest_date": "2026-12-11",
   "cumulative": {
@@ -536298,7 +536298,7 @@
     },
     "2026-12-11": {
       "date": "2026-12-11",
-      "regime": "투매 폭락장",
+      "regime": "전체 하락장",
       "card_count": 8,
       "wait_count": 6,
       "total_count": 2,
@@ -536320,7 +536320,7 @@
           "code": "025770",
           "name": "한국정보통신",
           "sent_rank_no": 0,
-          "regime": "투매 폭락장",
+          "regime": "전체 하락장",
           "setup": "5분기준선26절벽 첫터치(100%)",
           "upper_score": 4,
           "scout_used": false,
@@ -536356,7 +536356,7 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 대장주 ★4점",
-          "reason_line": "⚡ [투매 폭락장] 5분기준선26절벽 첫터치(100%) · 09:43 기준선손절 확정 (전략 세후 -3.25%)",
+          "reason_line": "⚡ [전체 하락장] 5분기준선26절벽 첫터치(100%) · 09:43 기준선손절 확정 (전략 세후 -3.25%)",
           "bar_count": 112,
           "bars_1m": [
             {
@@ -537486,7 +537486,7 @@
           "code": "483650",
           "name": "달바글로벌",
           "sent_rank_no": 0,
-          "regime": "투매 폭락장",
+          "regime": "전체 하락장",
           "setup": "S2선발대(주황5선50%)",
           "upper_score": 2,
           "scout_used": true,
@@ -537522,8 +537522,8 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 S2 분할 · ★2점",
-          "reason_line": "⚡ [투매 폭락장] S2선발대(주황5선50%) · 기준선 통합손절 135,089원 · 1차목표 148,114원",
-          "bar_count": 162,
+          "reason_line": "⚡ [전체 하락장] S2선발대(주황5선50%) · 기준선 통합손절 135,089원 · 1차목표 148,114원",
+          "bar_count": 163,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -539141,7 +539141,17 @@
               "h": 144300,
               "l": 144200,
               "c": 144200,
-              "v": 47,
+              "v": 514,
+              "kj": 143200,
+              "e5": 144222
+            },
+            {
+              "hm": "11:42",
+              "o": 144200,
+              "h": 144200,
+              "l": 144200,
+              "c": 144200,
+              "v": 1,
               "kj": 143200,
               "e5": 144222
             }
@@ -539152,7 +539162,7 @@
           "code": "160190",
           "name": "하이젠알앤엠",
           "sent_rank_no": 0,
-          "regime": "투매 폭락장",
+          "regime": "전체 하락장",
           "setup": "5분기준선26절벽 대기",
           "upper_score": 5,
           "scout_used": false,
@@ -539168,14 +539178,14 @@
           "day_open": 24500,
           "day_high": 31300,
           "day_low": 24150,
-          "close_px": 30600,
+          "close_px": 30450,
           "post_high": 30950,
           "peak_hm": "11:33",
-          "post_low": 30500,
-          "low_hm": "11:24",
+          "post_low": 30450,
+          "low_hm": "11:42",
           "max_ret_pct": 0.0,
           "min_ret_pct": 0.0,
-          "close_ret_pct": 6.81,
+          "close_ret_pct": 6.28,
           "strategy_net_pct": null,
           "exit_time": "",
           "exit_label": "",
@@ -539188,8 +539198,8 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 대장주 ★5점",
-          "reason_line": "📡 [투매 폭락장] 5분기준선26절벽 대기 · 지정가 28,650원 미도달 미체결 (종가 30,600원, +6.8%)",
-          "bar_count": 161,
+          "reason_line": "📡 [전체 하락장] 5분기준선26절벽 대기 · 지정가 28,650원 미도달 미체결 (종가 30,450원, +6.3%)",
+          "bar_count": 162,
           "bars_1m": [
             {
               "hm": "09:01",
@@ -540794,12 +540804,22 @@
             {
               "hm": "11:41",
               "o": 30600,
-              "h": 30600,
-              "l": 30600,
-              "c": 30600,
-              "v": 39,
+              "h": 30750,
+              "l": 30500,
+              "c": 30500,
+              "v": 4654,
               "kj": 29000,
-              "e5": 30649
+              "e5": 30615
+            },
+            {
+              "hm": "11:42",
+              "o": 30450,
+              "h": 30450,
+              "l": 30450,
+              "c": 30450,
+              "v": 41,
+              "kj": 29000,
+              "e5": 30599
             }
           ]
         },
@@ -540808,7 +540828,7 @@
           "code": "0035S0",
           "name": "빅웨이브로보틱스",
           "sent_rank_no": 0,
-          "regime": "투매 폭락장",
+          "regime": "전체 하락장",
           "setup": "5분기준선26절벽 대기",
           "upper_score": 2,
           "scout_used": false,
@@ -540822,16 +540842,16 @@
           "tp3_px": 29664,
           "tp5_px": 30240,
           "day_open": 25900,
-          "day_high": 30750,
+          "day_high": 30800,
           "day_low": 25250,
-          "close_px": 30575,
-          "post_high": 30750,
-          "peak_hm": "11:40",
+          "close_px": 30800,
+          "post_high": 30800,
+          "peak_hm": "11:41",
           "post_low": 30500,
           "low_hm": "11:40",
           "max_ret_pct": 0.0,
           "min_ret_pct": 0.0,
-          "close_ret_pct": 6.16,
+          "close_ret_pct": 6.94,
           "strategy_net_pct": null,
           "exit_time": "",
           "exit_label": "",
@@ -540844,8 +540864,8 @@
           "pass_10pct_filter": false,
           "filter_tier": "TIER_5PCT",
           "filter_tier_label": "🛡️ 절벽타점 · ★2점",
-          "reason_line": "📡 [투매 폭락장] 5분기준선26절벽 대기 · 지정가 28,800원 미도달 미체결 (종가 30,575원, +6.2%)",
-          "bar_count": 161,
+          "reason_line": "📡 [전체 하락장] 5분기준선26절벽 대기 · 지정가 28,800원 미도달 미체결 (종가 30,800원, +6.9%)",
+          "bar_count": 162,
           "bars_1m": [
             {
               "hm": "09:01",
@@ -542450,12 +542470,22 @@
             {
               "hm": "11:41",
               "o": 30600,
-              "h": 30650,
-              "l": 30550,
-              "c": 30575,
-              "v": 2258,
-              "kj": 28750,
-              "e5": 30249
+              "h": 30800,
+              "l": 30500,
+              "c": 30800,
+              "v": 33632,
+              "kj": 28775,
+              "e5": 30324
+            },
+            {
+              "hm": "11:42",
+              "o": 30750,
+              "h": 30800,
+              "l": 30750,
+              "c": 30800,
+              "v": 1554,
+              "kj": 28775,
+              "e5": 30324
             }
           ]
         },
@@ -542464,7 +542494,7 @@
           "code": "468670",
           "name": "브릴스",
           "sent_rank_no": 0,
-          "regime": "투매 폭락장",
+          "regime": "전체 하락장",
           "setup": "5분기준선26절벽 대기",
           "upper_score": 4,
           "scout_used": false,
@@ -542480,14 +542510,14 @@
           "day_open": 12500,
           "day_high": 15720,
           "day_low": 12500,
-          "close_px": 15620,
-          "post_high": 15640,
+          "close_px": 15720,
+          "post_high": 15720,
           "peak_hm": "11:41",
           "post_low": 15600,
           "low_hm": "11:41",
           "max_ret_pct": 0.0,
           "min_ret_pct": 0.0,
-          "close_ret_pct": 5.11,
+          "close_ret_pct": 5.79,
           "strategy_net_pct": null,
           "exit_time": "",
           "exit_label": "",
@@ -542500,8 +542530,8 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 대장주 ★4점",
-          "reason_line": "📡 [투매 폭락장] 5분기준선26절벽 대기 · 지정가 14,860원 미도달 미체결 (종가 15,620원, +5.1%)",
-          "bar_count": 161,
+          "reason_line": "📡 [전체 하락장] 5분기준선26절벽 대기 · 지정가 14,860원 미도달 미체결 (종가 15,720원, +5.8%)",
+          "bar_count": 162,
           "bars_1m": [
             {
               "hm": "09:01",
@@ -544106,12 +544136,22 @@
             {
               "hm": "11:41",
               "o": 15610,
-              "h": 15640,
+              "h": 15720,
               "l": 15600,
-              "c": 15620,
-              "v": 396,
+              "c": 15720,
+              "v": 23239,
               "kj": 14820,
-              "e5": 15457
+              "e5": 15490
+            },
+            {
+              "hm": "11:42",
+              "o": 15720,
+              "h": 15720,
+              "l": 15710,
+              "c": 15720,
+              "v": 1422,
+              "kj": 14820,
+              "e5": 15490
             }
           ]
         },
@@ -544120,7 +544160,7 @@
           "code": "484810",
           "name": "티엑스알로보틱스",
           "sent_rank_no": 0,
-          "regime": "투매 폭락장",
+          "regime": "전체 하락장",
           "setup": "S2선발대 분할대기",
           "upper_score": 3,
           "scout_used": true,
@@ -544136,14 +544176,14 @@
           "day_open": 9740,
           "day_high": 11500,
           "day_low": 9700,
-          "close_px": 10710,
+          "close_px": 10750,
           "post_high": 11360,
           "peak_hm": "09:54",
           "post_low": 10600,
           "low_hm": "11:25",
           "max_ret_pct": 0.0,
           "min_ret_pct": 0.0,
-          "close_ret_pct": -2.37,
+          "close_ret_pct": -2.01,
           "strategy_net_pct": null,
           "exit_time": "",
           "exit_label": "",
@@ -544156,8 +544196,8 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 S2 분할 · ★3점",
-          "reason_line": "📡 [투매 폭락장] S2선발대 분할대기 · 지정가 10,970원 미도달 미체결 (종가 10,710원, -2.4%)",
-          "bar_count": 161,
+          "reason_line": "📡 [전체 하락장] S2선발대 분할대기 · 지정가 10,970원 미도달 미체결 (종가 10,750원, -2.0%)",
+          "bar_count": 162,
           "bars_1m": [
             {
               "hm": "09:01",
@@ -545762,12 +545802,22 @@
             {
               "hm": "11:41",
               "o": 10720,
-              "h": 10720,
+              "h": 10740,
               "l": 10710,
-              "c": 10710,
-              "v": 113,
+              "c": 10730,
+              "v": 1505,
               "kj": 10820,
-              "e5": 10729
+              "e5": 10735
+            },
+            {
+              "hm": "11:42",
+              "o": 10750,
+              "h": 10750,
+              "l": 10750,
+              "c": 10750,
+              "v": 58,
+              "kj": 10820,
+              "e5": 10742
             }
           ]
         },
@@ -545776,7 +545826,7 @@
           "code": "394800",
           "name": "쓰리빌리언",
           "sent_rank_no": 0,
-          "regime": "투매 폭락장",
+          "regime": "전체 하락장",
           "setup": "5분기준선26절벽 대기",
           "upper_score": 4,
           "scout_used": false,
@@ -545792,14 +545842,14 @@
           "day_open": 8830,
           "day_high": 10430,
           "day_low": 8770,
-          "close_px": 10320,
+          "close_px": 10350,
           "post_high": 10430,
           "peak_hm": "11:31",
           "post_low": 10290,
           "low_hm": "11:34",
           "max_ret_pct": 0.0,
           "min_ret_pct": 0.0,
-          "close_ret_pct": 4.45,
+          "close_ret_pct": 4.76,
           "strategy_net_pct": null,
           "exit_time": "",
           "exit_label": "",
@@ -545812,8 +545862,8 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 대장주 ★4점",
-          "reason_line": "📡 [투매 폭락장] 5분기준선26절벽 대기 · 지정가 9,880원 미도달 미체결 (종가 10,320원, +4.5%)",
-          "bar_count": 162,
+          "reason_line": "📡 [전체 하락장] 5분기준선26절벽 대기 · 지정가 9,880원 미도달 미체결 (종가 10,350원, +4.8%)",
+          "bar_count": 163,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -547428,12 +547478,22 @@
             {
               "hm": "11:41",
               "o": 10320,
-              "h": 10320,
-              "l": 10320,
-              "c": 10320,
-              "v": 105,
+              "h": 10340,
+              "l": 10315,
+              "c": 10340,
+              "v": 2052,
               "kj": 9940,
-              "e5": 10315
+              "e5": 10322
+            },
+            {
+              "hm": "11:42",
+              "o": 10330,
+              "h": 10350,
+              "l": 10330,
+              "c": 10350,
+              "v": 74,
+              "kj": 9940,
+              "e5": 10325
             }
           ]
         },
@@ -547442,7 +547502,7 @@
           "code": "310200",
           "name": "애니플러스",
           "sent_rank_no": 0,
-          "regime": "투매 폭락장",
+          "regime": "전체 하락장",
           "setup": "S2선발대 분할대기",
           "upper_score": 5,
           "scout_used": true,
@@ -547458,14 +547518,14 @@
           "day_open": 2450,
           "day_high": 2950,
           "day_low": 2450,
-          "close_px": 2940,
+          "close_px": 2910,
           "post_high": 2950,
           "peak_hm": "11:36",
           "post_low": 2730,
           "low_hm": "09:17",
           "max_ret_pct": 0.0,
           "min_ret_pct": 0.0,
-          "close_ret_pct": 9.5,
+          "close_ret_pct": 8.38,
           "strategy_net_pct": null,
           "exit_time": "",
           "exit_label": "",
@@ -547478,8 +547538,8 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 S2 분할 · ★5점",
-          "reason_line": "📡 [투매 폭락장] S2선발대 분할대기 · 지정가 2,685원 미도달 미체결 (종가 2,940원, +9.5%)",
-          "bar_count": 161,
+          "reason_line": "📡 [전체 하락장] S2선발대 분할대기 · 지정가 2,685원 미도달 미체결 (종가 2,910원, +8.4%)",
+          "bar_count": 162,
           "bars_1m": [
             {
               "hm": "09:01",
@@ -549085,11 +549145,21 @@
               "hm": "11:41",
               "o": 2940,
               "h": 2940,
-              "l": 2925,
-              "c": 2940,
-              "v": 3087,
+              "l": 2915,
+              "c": 2915,
+              "v": 26446,
               "kj": 2882,
-              "e5": 2915
+              "e5": 2907
+            },
+            {
+              "hm": "11:42",
+              "o": 2920,
+              "h": 2925,
+              "l": 2910,
+              "c": 2910,
+              "v": 659,
+              "kj": 2882,
+              "e5": 2905
             }
           ]
         }
