@@ -1,49 +1,49 @@
 {
-  "updated_at": "2026-12-10 23:12:44",
-  "evaluated_days": 47,
+  "updated_at": "2026-12-11 20:13:19",
+  "evaluated_days": 48,
   "four_version_scorecard": {
     "v1.2_Main (ARGON v4)": {
-      "rank1_win_rate_pct": 42.6,
-      "rank1_cum_return_pct": -42.8,
-      "top2_win_rate_pct": 41.5,
-      "top2_cum_return_pct": -37.73,
-      "top3_cum_return_pct": -39.35,
+      "rank1_win_rate_pct": 43.8,
+      "rank1_cum_return_pct": -41.2,
+      "top2_win_rate_pct": 42.7,
+      "top2_cum_return_pct": -36.13,
+      "top3_cum_return_pct": -39.23,
       "top2_stop_losses": 42
     },
     "v1.4_TA (TradingAgents Edition)": {
-      "rank1_win_rate_pct": 40.4,
-      "rank1_cum_return_pct": -52.21,
-      "top2_win_rate_pct": 39.4,
-      "top2_cum_return_pct": -47.06
+      "rank1_win_rate_pct": 41.7,
+      "rank1_cum_return_pct": -50.61,
+      "top2_win_rate_pct": 39.6,
+      "top2_cum_return_pct": -47.68
     },
     "v1.5_DT_MCv2 (TimeMachine + MC10K + ORB)": {
-      "rank1_win_rate_pct": 55.0,
-      "rank1_cum_return_pct": 53.71,
-      "top2_win_rate_pct": 47.4,
-      "top2_cum_return_pct": 33.39,
-      "top3_cum_return_pct": 34.06,
+      "rank1_win_rate_pct": 56.1,
+      "rank1_cum_return_pct": 56.21,
+      "top2_win_rate_pct": 48.8,
+      "top2_cum_return_pct": 35.17,
+      "top3_cum_return_pct": 34.42,
       "top2_stop_losses": 40,
       "expired_saved_stop_losses_count": 23,
       "expired_saved_loss_pct": 176.42
     },
     "v1.6_QFE_SelectionOnly (VolumeProfile VAH/VPIN + k-NN + Heston-Merton MC)": {
-      "rank1_win_rate_pct": 38.3,
-      "rank1_hit5_rate_pct": 57.4,
-      "rank1_cum_return_pct": -38.45,
-      "top2_win_rate_pct": 38.3,
-      "top2_cum_return_pct": -64.08,
-      "top3_cum_return_pct": -32.32,
-      "top2_stop_losses": 44
+      "rank1_win_rate_pct": 39.6,
+      "rank1_hit5_rate_pct": 56.2,
+      "rank1_cum_return_pct": -36.85,
+      "top2_win_rate_pct": 38.5,
+      "top2_cum_return_pct": -64.71,
+      "top3_cum_return_pct": -32.21,
+      "top2_stop_losses": 45
     },
     "v1.6_QFE_Full (VolumeProfile VAH/VPIN + k-NN + Heston-Merton MC + VAL/ORB Filter)": {
-      "rank1_win_rate_pct": 43.2,
-      "rank1_hit5_rate_pct": 61.4,
-      "rank1_triggered_days": 44,
-      "rank1_cum_return_pct": 29.48,
-      "top2_win_rate_pct": 48.0,
-      "top2_cum_return_pct": 32.99,
-      "top3_cum_return_pct": 50.33,
-      "top2_stop_losses": 38,
+      "rank1_win_rate_pct": 44.4,
+      "rank1_hit5_rate_pct": 60.0,
+      "rank1_triggered_days": 45,
+      "rank1_cum_return_pct": 31.08,
+      "top2_win_rate_pct": 48.1,
+      "top2_cum_return_pct": 32.54,
+      "top3_cum_return_pct": 50.37,
+      "top2_stop_losses": 39,
       "filtered_saved_stop_losses_count": 19,
       "filtered_saved_loss_pct": 120.29
     }
@@ -1248,6 +1248,30 @@
         "raw_realized_pct": 4.65,
         "exec_state": "TRIGGERED (ORB +1.25% 돌파체결)",
         "exec_realized_pct": 7.19
+      }
+    },
+    "2026-12-11": {
+      "qfe_rank1": {
+        "name": "에스투더블유",
+        "code": "488280",
+        "qfe_score": 73.5,
+        "v4_score": 74.7,
+        "notes": [],
+        "p_target": 28.8,
+        "ev_pct": 0.44,
+        "knn_win_rate": 73.2,
+        "high_pct": 3.87,
+        "raw_realized_pct": 1.6,
+        "exec_state": "TRIGGERED (TICK_UP +0.25% 돌파체결)",
+        "exec_realized_pct": 1.6
+      },
+      "qfe_rank2": {
+        "name": "이스트소프트",
+        "code": "047560",
+        "qfe_score": 62.2,
+        "raw_realized_pct": -2.85,
+        "exec_state": "TRIGGERED (VAL_RECOVERY_ORB +3.00% 돌파체결)",
+        "exec_realized_pct": -2.5
       }
     }
   }
