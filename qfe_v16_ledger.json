@@ -1,49 +1,49 @@
 {
-  "updated_at": "2026-12-15 23:13:13",
-  "evaluated_days": 50,
+  "updated_at": "2026-12-16 20:12:17",
+  "evaluated_days": 51,
   "four_version_scorecard": {
     "v1.2_Main (ARGON v4)": {
-      "rank1_win_rate_pct": 42.0,
-      "rank1_cum_return_pct": -46.9,
-      "top2_win_rate_pct": 41.0,
-      "top2_cum_return_pct": -41.83,
-      "top3_cum_return_pct": -44.93,
-      "top2_stop_losses": 46
+      "rank1_win_rate_pct": 41.2,
+      "rank1_cum_return_pct": -49.75,
+      "top2_win_rate_pct": 41.2,
+      "top2_cum_return_pct": -40.93,
+      "top3_cum_return_pct": -43.8,
+      "top2_stop_losses": 47
     },
     "v1.4_TA (TradingAgents Edition)": {
-      "rank1_win_rate_pct": 40.0,
-      "rank1_cum_return_pct": -56.31,
-      "top2_win_rate_pct": 38.0,
-      "top2_cum_return_pct": -53.38
+      "rank1_win_rate_pct": 39.2,
+      "rank1_cum_return_pct": -59.16,
+      "top2_win_rate_pct": 38.2,
+      "top2_cum_return_pct": -52.48
     },
     "v1.5_DT_MCv2 (TimeMachine + MC10K + ORB)": {
-      "rank1_win_rate_pct": 54.8,
-      "rank1_cum_return_pct": 53.71,
-      "top2_win_rate_pct": 47.6,
-      "top2_cum_return_pct": 32.67,
-      "top3_cum_return_pct": 31.92,
+      "rank1_win_rate_pct": 55.8,
+      "rank1_cum_return_pct": 57.82,
+      "top2_win_rate_pct": 48.2,
+      "top2_cum_return_pct": 34.72,
+      "top3_cum_return_pct": 34.12,
       "top2_stop_losses": 42,
-      "expired_saved_stop_losses_count": 26,
-      "expired_saved_loss_pct": 184.97
+      "expired_saved_stop_losses_count": 27,
+      "expired_saved_loss_pct": 187.82
     },
     "v1.6_QFE_SelectionOnly (VolumeProfile VAH/VPIN + k-NN + Heston-Merton MC)": {
-      "rank1_win_rate_pct": 38.0,
-      "rank1_hit5_rate_pct": 54.0,
-      "rank1_cum_return_pct": -42.55,
-      "top2_win_rate_pct": 37.0,
-      "top2_cum_return_pct": -70.41,
-      "top3_cum_return_pct": -36.42,
-      "top2_stop_losses": 49
+      "rank1_win_rate_pct": 37.3,
+      "rank1_hit5_rate_pct": 52.9,
+      "rank1_cum_return_pct": -45.4,
+      "top2_win_rate_pct": 37.3,
+      "top2_cum_return_pct": -69.51,
+      "top3_cum_return_pct": -35.29,
+      "top2_stop_losses": 50
     },
     "v1.6_QFE_Full (VolumeProfile VAH/VPIN + k-NN + Heston-Merton MC + VAL/ORB Filter)": {
-      "rank1_win_rate_pct": 42.6,
-      "rank1_hit5_rate_pct": 57.4,
-      "rank1_triggered_days": 47,
-      "rank1_cum_return_pct": 26.08,
-      "top2_win_rate_pct": 46.2,
-      "top2_cum_return_pct": 28.79,
-      "top3_cum_return_pct": 49.43,
-      "top2_stop_losses": 42,
+      "rank1_win_rate_pct": 41.7,
+      "rank1_hit5_rate_pct": 56.2,
+      "rank1_triggered_days": 48,
+      "rank1_cum_return_pct": 23.58,
+      "top2_win_rate_pct": 46.3,
+      "top2_cum_return_pct": 29.74,
+      "top3_cum_return_pct": 50.51,
+      "top2_stop_losses": 43,
       "filtered_saved_stop_losses_count": 20,
       "filtered_saved_loss_pct": 123.14
     }
@@ -1325,6 +1325,32 @@
         "raw_realized_pct": -2.85,
         "exec_state": "TRIGGERED (ORB +1.25% 돌파체결)",
         "exec_realized_pct": -2.5
+      }
+    },
+    "2026-12-16": {
+      "qfe_rank1": {
+        "name": "원익홀딩스",
+        "code": "030530",
+        "qfe_score": 86.0,
+        "v4_score": 83.4,
+        "notes": [
+          "🐂강세테마확산(75%,+4.5)"
+        ],
+        "p_target": 35.0,
+        "ev_pct": 0.99,
+        "knn_win_rate": 42.3,
+        "high_pct": 0.77,
+        "raw_realized_pct": -2.85,
+        "exec_state": "TRIGGERED (TICK_UP +0.25% 돌파체결)",
+        "exec_realized_pct": -2.5
+      },
+      "qfe_rank2": {
+        "name": "케이씨텍",
+        "code": "281820",
+        "qfe_score": 78.3,
+        "raw_realized_pct": 4.65,
+        "exec_state": "TRIGGERED (ORB +1.25% 돌파체결)",
+        "exec_realized_pct": 4.4
       }
     }
   }
