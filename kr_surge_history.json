@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 13:31:49",
+  "updated_at": "2026-12-16 13:32:57",
   "cumulative_start_date": "2026-11-11",
   "latest_date": "2026-12-16",
   "cumulative": {
@@ -7,17 +7,17 @@
     "trading_days": 26,
     "total_count": 138,
     "wait_count": 24,
-    "success_count": 98,
+    "success_count": 99,
     "hit_5pct_count": 48,
-    "hit_3pct_count": 50,
-    "fail_count": 40,
-    "win_rate_pct": 71.0,
+    "hit_3pct_count": 51,
+    "fail_count": 39,
+    "win_rate_pct": 71.7,
     "hit_5pct_rate": 34.8,
-    "strategy_net_sum_pct": 61.32,
+    "strategy_net_sum_pct": 61.49,
     "algo5_count": 92,
-    "algo5_hit5_count": 59,
+    "algo5_hit5_count": 60,
     "algo10_count": 117,
-    "algo10_hit10_count": 88
+    "algo10_hit10_count": 89
   },
   "days": {
     "2026-11-11": {
@@ -582807,18 +582807,18 @@
       "card_count": 11,
       "wait_count": 10,
       "total_count": 1,
-      "success_count": 0,
+      "success_count": 1,
       "hit_5pct_count": 0,
-      "hit_3pct_count": 0,
-      "fail_count": 1,
-      "win_rate_pct": 0.0,
+      "hit_3pct_count": 1,
+      "fail_count": 0,
+      "win_rate_pct": 100.0,
       "hit_5pct_rate": 0.0,
       "avg_peak_ret_pct": 1.69,
-      "strategy_net_sum_pct": -0.08,
+      "strategy_net_sum_pct": 0.09,
       "algo5_count": 1,
-      "algo5_hit5_count": 0,
+      "algo5_hit5_count": 1,
       "algo10_count": 1,
-      "algo10_hit10_count": 0,
+      "algo10_hit10_count": 1,
       "items": [
         {
           "date": "2026-12-16",
@@ -582841,28 +582841,28 @@
           "day_open": 5180,
           "day_high": 6150,
           "day_low": 5090,
-          "close_px": 5930,
+          "close_px": 5940,
           "post_high": 6020,
           "peak_hm": "13:03",
           "post_low": 5850,
           "low_hm": "12:31",
           "max_ret_pct": 1.69,
           "min_ret_pct": -1.18,
-          "close_ret_pct": 0.17,
-          "strategy_net_pct": -0.08,
+          "close_ret_pct": 0.34,
+          "strategy_net_pct": 0.09,
           "exit_time": "",
           "exit_label": "",
           "hit_3pct_hm": null,
           "hit_5pct_hm": null,
-          "status": "FAIL",
-          "status_label": "❌ 손절·미달",
-          "is_success": false,
+          "status": "HIT_3PCT",
+          "status_label": "✅ +3%·익절 달성",
+          "is_success": true,
           "pass_5pct_filter": true,
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 대장주 ★4점",
           "reason_line": "⚡ [혼조 보합장] 5분기준선26절벽 첫터치(100%) · 기준선 통합손절 5,742원 · 1차목표 6,098원",
-          "bar_count": 272,
+          "bar_count": 273,
           "bars_1m": [
             {
               "hm": "09:01",
@@ -585583,6 +585583,16 @@
               "v": 15,
               "kj": 5975,
               "e5": 5944
+            },
+            {
+              "hm": "13:33",
+              "o": 5940,
+              "h": 5940,
+              "l": 5940,
+              "c": 5940,
+              "v": 62,
+              "kj": 5975,
+              "e5": 5947
             }
           ]
         },
@@ -585607,14 +585617,14 @@
           "day_open": 78900,
           "day_high": 89000,
           "day_low": 78700,
-          "close_px": 87000,
+          "close_px": 86900,
           "post_high": 89000,
           "peak_hm": "12:06",
           "post_low": 86500,
           "low_hm": "12:26",
           "max_ret_pct": 0.0,
           "min_ret_pct": 0.0,
-          "close_ret_pct": 1.64,
+          "close_ret_pct": 1.52,
           "strategy_net_pct": null,
           "exit_time": "",
           "exit_label": "",
@@ -585627,8 +585637,8 @@
           "pass_10pct_filter": false,
           "filter_tier": "TIER_5PCT",
           "filter_tier_label": "🛡️ 절벽타점 · ★1점",
-          "reason_line": "📡 [혼조 보합장] 5분기준선26절벽 대기 · 지정가 85,600원 미도달 미체결 (종가 87,000원, +1.6%)",
-          "bar_count": 273,
+          "reason_line": "📡 [혼조 보합장] 5분기준선26절벽 대기 · 지정가 85,600원 미도달 미체결 (종가 86,900원, +1.5%)",
+          "bar_count": 274,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -588354,11 +588364,21 @@
               "hm": "13:32",
               "o": 87000,
               "h": 87100,
-              "l": 86800,
-              "c": 87000,
-              "v": 471,
+              "l": 86700,
+              "c": 86900,
+              "v": 490,
               "kj": 87550,
-              "e5": 87164
+              "e5": 87131
+            },
+            {
+              "hm": "13:33",
+              "o": 86800,
+              "h": 87000,
+              "l": 86800,
+              "c": 86900,
+              "v": 467,
+              "kj": 87550,
+              "e5": 87131
             }
           ]
         },
@@ -588404,7 +588424,7 @@
           "filter_tier": "TIER_5PCT",
           "filter_tier_label": "🛡️ 절벽타점 · ★2점",
           "reason_line": "📡 [혼조 보합장] 5분기준선26절벽 대기 · 지정가 30,050원 미도달 미체결 (종가 31,250원, +4.0%)",
-          "bar_count": 273,
+          "bar_count": 274,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -591131,8 +591151,18 @@
               "o": 31250,
               "h": 31300,
               "l": 31250,
+              "c": 31300,
+              "v": 2825,
+              "kj": 31125,
+              "e5": 31396
+            },
+            {
+              "hm": "13:33",
+              "o": 31350,
+              "h": 31350,
+              "l": 31200,
               "c": 31250,
-              "v": 2308,
+              "v": 3611,
               "kj": 31125,
               "e5": 31380
             }
@@ -591159,14 +591189,14 @@
           "day_open": 20000,
           "day_high": 24400,
           "day_low": 19720,
-          "close_px": 23900,
+          "close_px": 23750,
           "post_high": 24400,
           "peak_hm": "13:28",
           "post_low": 22350,
           "low_hm": "12:18",
           "max_ret_pct": 0.0,
           "min_ret_pct": 0.0,
-          "close_ret_pct": 7.17,
+          "close_ret_pct": 6.5,
           "strategy_net_pct": null,
           "exit_time": "",
           "exit_label": "",
@@ -591179,8 +591209,8 @@
           "pass_10pct_filter": false,
           "filter_tier": "TIER_5PCT",
           "filter_tier_label": "🛡️ 절벽타점 · ★1점",
-          "reason_line": "📡 [혼조 보합장] 5분기준선26절벽 대기 · 지정가 22,300원 미도달 미체결 (종가 23,900원, +7.2%)",
-          "bar_count": 272,
+          "reason_line": "📡 [혼조 보합장] 5분기준선26절벽 대기 · 지정가 22,300원 미도달 미체결 (종가 23,750원, +6.5%)",
+          "bar_count": 273,
           "bars_1m": [
             {
               "hm": "09:01",
@@ -593898,9 +593928,19 @@
               "h": 23950,
               "l": 23850,
               "c": 23900,
-              "v": 1001,
+              "v": 1201,
               "kj": 23075,
               "e5": 23869
+            },
+            {
+              "hm": "13:33",
+              "o": 23950,
+              "h": 23950,
+              "l": 23700,
+              "c": 23750,
+              "v": 6176,
+              "kj": 23075,
+              "e5": 23819
             }
           ]
         },
@@ -593946,7 +593986,7 @@
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 대장주 ★3점",
           "reason_line": "📡 [혼조 보합장] 5분기준선26절벽 대기 · 지정가 21,550원 미도달 미체결 (종가 22,650원, +5.1%)",
-          "bar_count": 273,
+          "bar_count": 274,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -596672,9 +596712,19 @@
               "hm": "13:32",
               "o": 22750,
               "h": 22750,
-              "l": 22650,
+              "l": 22600,
+              "c": 22600,
+              "v": 1325,
+              "kj": 22625,
+              "e5": 22697
+            },
+            {
+              "hm": "13:33",
+              "o": 22600,
+              "h": 22650,
+              "l": 22600,
               "c": 22650,
-              "v": 1161,
+              "v": 448,
               "kj": 22625,
               "e5": 22713
             }
@@ -596701,14 +596751,14 @@
           "day_open": 11600,
           "day_high": 13270,
           "day_low": 11330,
-          "close_px": 13000,
+          "close_px": 12940,
           "post_high": 13200,
           "peak_hm": "12:06",
           "post_low": 12540,
           "low_hm": "13:05",
           "max_ret_pct": 0.0,
           "min_ret_pct": 0.0,
-          "close_ret_pct": 2.36,
+          "close_ret_pct": 1.89,
           "strategy_net_pct": null,
           "exit_time": "",
           "exit_label": "",
@@ -596721,8 +596771,8 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 대장주 ★4점",
-          "reason_line": "📡 [혼조 보합장] 5분기준선26절벽 대기 · 지정가 12,700원 미도달 미체결 (종가 13,000원, +2.4%)",
-          "bar_count": 272,
+          "reason_line": "📡 [혼조 보합장] 5분기준선26절벽 대기 · 지정가 12,700원 미도달 미체결 (종가 12,940원, +1.9%)",
+          "bar_count": 273,
           "bars_1m": [
             {
               "hm": "09:01",
@@ -599437,12 +599487,22 @@
             {
               "hm": "13:32",
               "o": 13000,
-              "h": 13000,
+              "h": 13010,
               "l": 13000,
-              "c": 13000,
-              "v": 596,
+              "c": 13010,
+              "v": 669,
               "kj": 12905,
-              "e5": 13040
+              "e5": 13043
+            },
+            {
+              "hm": "13:33",
+              "o": 13000,
+              "h": 13000,
+              "l": 12940,
+              "c": 12940,
+              "v": 2198,
+              "kj": 12905,
+              "e5": 13020
             }
           ]
         },
@@ -599467,14 +599527,14 @@
           "day_open": 8140,
           "day_high": 10090,
           "day_low": 8060,
-          "close_px": 9850,
+          "close_px": 9830,
           "post_high": 10090,
           "peak_hm": "13:03",
           "post_low": 9530,
           "low_hm": "11:44",
           "max_ret_pct": 0.0,
           "min_ret_pct": 0.0,
-          "close_ret_pct": 8.6,
+          "close_ret_pct": 8.38,
           "strategy_net_pct": null,
           "exit_time": "",
           "exit_label": "",
@@ -599487,8 +599547,8 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 대장주 ★4점",
-          "reason_line": "📡 [혼조 보합장] 5분기준선26절벽 대기 · 지정가 9,070원 미도달 미체결 (종가 9,850원, +8.6%)",
-          "bar_count": 272,
+          "reason_line": "📡 [혼조 보합장] 5분기준선26절벽 대기 · 지정가 9,070원 미도달 미체결 (종가 9,830원, +8.4%)",
+          "bar_count": 273,
           "bars_1m": [
             {
               "hm": "09:01",
@@ -602204,11 +602264,21 @@
               "hm": "13:32",
               "o": 9885,
               "h": 9900,
-              "l": 9850,
+              "l": 9840,
               "c": 9850,
-              "v": 18634,
+              "v": 30752,
               "kj": 9765,
               "e5": 9914
+            },
+            {
+              "hm": "13:33",
+              "o": 9840,
+              "h": 9850,
+              "l": 9800,
+              "c": 9830,
+              "v": 42823,
+              "kj": 9765,
+              "e5": 9907
             }
           ]
         },
@@ -602233,14 +602303,14 @@
           "day_open": 7400,
           "day_high": 9270,
           "day_low": 7210,
-          "close_px": 9010,
+          "close_px": 9000,
           "post_high": 9270,
           "peak_hm": "13:27",
           "post_low": 7400,
           "low_hm": "10:23",
           "max_ret_pct": 0.0,
           "min_ret_pct": 0.0,
-          "close_ret_pct": 14.34,
+          "close_ret_pct": 14.21,
           "strategy_net_pct": null,
           "exit_time": "",
           "exit_label": "",
@@ -602253,8 +602323,8 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 S2 분할 · ★3점",
-          "reason_line": "📡 [혼조 보합장] S2선발대 분할대기 · 지정가 7,880원 미도달 미체결 (종가 9,010원, +14.3%)",
-          "bar_count": 272,
+          "reason_line": "📡 [혼조 보합장] S2선발대 분할대기 · 지정가 7,880원 미도달 미체결 (종가 9,000원, +14.2%)",
+          "bar_count": 273,
           "bars_1m": [
             {
               "hm": "09:01",
@@ -604969,12 +605039,22 @@
             {
               "hm": "13:32",
               "o": 9040,
-              "h": 9050,
+              "h": 9130,
               "l": 8970,
-              "c": 9010,
-              "v": 31447,
+              "c": 9110,
+              "v": 59892,
               "kj": 8500,
-              "e5": 8831
+              "e5": 8864
+            },
+            {
+              "hm": "13:33",
+              "o": 9120,
+              "h": 9160,
+              "l": 8980,
+              "c": 9000,
+              "v": 59777,
+              "kj": 8500,
+              "e5": 8827
             }
           ]
         },
@@ -605445,14 +605525,14 @@
           "day_open": 3160,
           "day_high": 3800,
           "day_low": 3160,
-          "close_px": 3715,
+          "close_px": 3725,
           "post_high": 3800,
           "peak_hm": "11:02",
           "post_low": 3430,
           "low_hm": "09:24",
           "max_ret_pct": 0.0,
           "min_ret_pct": 0.0,
-          "close_ret_pct": 10.07,
+          "close_ret_pct": 10.37,
           "strategy_net_pct": null,
           "exit_time": "",
           "exit_label": "",
@@ -605465,8 +605545,8 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 대장주 ★5점",
-          "reason_line": "📡 [혼조 보합장] 5분기준선26절벽 대기 · 지정가 3,375원 미도달 미체결 (종가 3,715원, +10.1%)",
-          "bar_count": 272,
+          "reason_line": "📡 [혼조 보합장] 5분기준선26절벽 대기 · 지정가 3,375원 미도달 미체결 (종가 3,725원, +10.4%)",
+          "bar_count": 273,
           "bars_1m": [
             {
               "hm": "09:01",
@@ -608184,9 +608264,19 @@
               "h": 3720,
               "l": 3715,
               "c": 3715,
-              "v": 2193,
+              "v": 2433,
               "kj": 3678,
               "e5": 3711
+            },
+            {
+              "hm": "13:33",
+              "o": 3715,
+              "h": 3725,
+              "l": 3710,
+              "c": 3725,
+              "v": 3686,
+              "kj": 3678,
+              "e5": 3714
             }
           ]
         },
@@ -608211,14 +608301,14 @@
           "day_open": 1145,
           "day_high": 1384,
           "day_low": 1130,
-          "close_px": 1339,
+          "close_px": 1361,
           "post_high": 1384,
           "peak_hm": "10:42",
           "post_low": 1205,
           "low_hm": "10:14",
           "max_ret_pct": 0.0,
           "min_ret_pct": 0.0,
-          "close_ret_pct": 7.55,
+          "close_ret_pct": 9.32,
           "strategy_net_pct": null,
           "exit_time": "",
           "exit_label": "",
@@ -608231,8 +608321,8 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 S2 분할 · ★4점",
-          "reason_line": "📡 [혼조 보합장] S2선발대 분할대기 · 지정가 1,245원 미도달 미체결 (종가 1,339원, +7.5%)",
-          "bar_count": 272,
+          "reason_line": "📡 [혼조 보합장] S2선발대 분할대기 · 지정가 1,245원 미도달 미체결 (종가 1,361원, +9.3%)",
+          "bar_count": 273,
           "bars_1m": [
             {
               "hm": "09:01",
@@ -610949,10 +611039,20 @@
               "o": 1338,
               "h": 1344,
               "l": 1336,
-              "c": 1339,
-              "v": 50049,
+              "c": 1340,
+              "v": 72735,
               "kj": 1296,
               "e5": 1308
+            },
+            {
+              "hm": "13:33",
+              "o": 1339,
+              "h": 1363,
+              "l": 1339,
+              "c": 1361,
+              "v": 410776,
+              "kj": 1303,
+              "e5": 1315
             }
           ]
         }
