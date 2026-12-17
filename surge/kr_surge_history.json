@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 09:34:45",
+  "updated_at": "2026-12-17 09:35:47",
   "cumulative_start_date": "2026-11-11",
   "latest_date": "2026-12-17",
   "cumulative": {
@@ -7,17 +7,17 @@
     "trading_days": 27,
     "total_count": 140,
     "wait_count": 18,
-    "success_count": 99,
+    "success_count": 100,
     "hit_5pct_count": 48,
-    "hit_3pct_count": 51,
-    "fail_count": 41,
-    "win_rate_pct": 70.7,
+    "hit_3pct_count": 52,
+    "fail_count": 40,
+    "win_rate_pct": 71.4,
     "hit_5pct_rate": 34.3,
-    "strategy_net_sum_pct": 64.3,
+    "strategy_net_sum_pct": 65.12,
     "algo5_count": 93,
-    "algo5_hit5_count": 60,
+    "algo5_hit5_count": 61,
     "algo10_count": 119,
-    "algo10_hit10_count": 89
+    "algo10_hit10_count": 90
   },
   "days": {
     "2026-11-11": {
@@ -586694,18 +586694,18 @@
       "card_count": 6,
       "wait_count": 4,
       "total_count": 2,
-      "success_count": 0,
+      "success_count": 1,
       "hit_5pct_count": 0,
-      "hit_3pct_count": 0,
-      "fail_count": 2,
-      "win_rate_pct": 0.0,
+      "hit_3pct_count": 1,
+      "fail_count": 1,
+      "win_rate_pct": 50.0,
       "hit_5pct_rate": 0.0,
       "avg_peak_ret_pct": 0.79,
-      "strategy_net_sum_pct": -0.55,
+      "strategy_net_sum_pct": 0.27,
       "algo5_count": 1,
-      "algo5_hit5_count": 0,
+      "algo5_hit5_count": 1,
       "algo10_count": 2,
-      "algo10_hit10_count": 0,
+      "algo10_hit10_count": 1,
       "items": [
         {
           "date": "2026-12-17",
@@ -586728,28 +586728,28 @@
           "day_open": 14880,
           "day_high": 16350,
           "day_low": 14750,
-          "close_px": 15570,
+          "close_px": 15690,
           "post_high": 15720,
           "peak_hm": "09:19",
           "post_low": 15280,
           "low_hm": "09:23",
           "max_ret_pct": 0.83,
           "min_ret_pct": -1.99,
-          "close_ret_pct": -0.13,
-          "strategy_net_pct": -0.38,
+          "close_ret_pct": 0.64,
+          "strategy_net_pct": 0.39,
           "exit_time": "",
           "exit_label": "",
           "hit_3pct_hm": null,
           "hit_5pct_hm": null,
-          "status": "FAIL",
-          "status_label": "❌ 손절·미달",
-          "is_success": false,
+          "status": "HIT_3PCT",
+          "status_label": "✅ +3%·익절 달성",
+          "is_success": true,
           "pass_5pct_filter": true,
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 대장주 ★3점",
           "reason_line": "⚡ [강세 상승장] 5분기준선26절벽 첫터치(100%) · 기준선 통합손절 15,122원 · 1차목표 16,058원",
-          "bar_count": 35,
+          "bar_count": 36,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -587094,12 +587094,22 @@
             {
               "hm": "09:34",
               "o": 15540,
-              "h": 15640,
+              "h": 15710,
               "l": 15530,
-              "c": 15570,
-              "v": 1480,
+              "c": 15710,
+              "v": 3205,
               "kj": 15550,
-              "e5": 15512
+              "e5": 15559
+            },
+            {
+              "hm": "09:35",
+              "o": 15690,
+              "h": 15710,
+              "l": 15670,
+              "c": 15690,
+              "v": 1352,
+              "kj": 15550,
+              "e5": 15603
             }
           ]
         },
@@ -587124,15 +587134,15 @@
           "day_open": 11200,
           "day_high": 12150,
           "day_low": 11200,
-          "close_px": 11940,
+          "close_px": 11950,
           "post_high": 12040,
           "peak_hm": "09:21",
           "post_low": 11820,
           "low_hm": "09:27",
           "max_ret_pct": 0.75,
           "min_ret_pct": -1.09,
-          "close_ret_pct": -0.08,
-          "strategy_net_pct": -0.17,
+          "close_ret_pct": 0.0,
+          "strategy_net_pct": -0.12,
           "exit_time": "",
           "exit_label": "",
           "hit_3pct_hm": null,
@@ -587145,7 +587155,7 @@
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 S2 분할 · ★2점",
           "reason_line": "⚡ [강세 상승장] S2선발대(주황5선50%) · 기준선 통합손절 11,359원 · 1차목표 12,308원",
-          "bar_count": 35,
+          "bar_count": 36,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -587490,12 +587500,22 @@
             {
               "hm": "09:34",
               "o": 11920,
-              "h": 11940,
+              "h": 11950,
               "l": 11900,
-              "c": 11940,
-              "v": 1341,
+              "c": 11950,
+              "v": 1374,
               "kj": 11675,
-              "e5": 11886
+              "e5": 11890
+            },
+            {
+              "hm": "09:35",
+              "o": 11950,
+              "h": 11950,
+              "l": 11910,
+              "c": 11950,
+              "v": 2991,
+              "kj": 11675,
+              "e5": 11910
             }
           ]
         },
@@ -587520,14 +587540,14 @@
           "day_open": 191000,
           "day_high": 210000,
           "day_low": 191000,
-          "close_px": 205500,
+          "close_px": 206500,
           "post_high": 210000,
           "peak_hm": "09:30",
           "post_low": 199200,
           "low_hm": "09:13",
           "max_ret_pct": 0.0,
           "min_ret_pct": 0.0,
-          "close_ret_pct": 2.24,
+          "close_ret_pct": 2.74,
           "strategy_net_pct": null,
           "exit_time": "",
           "exit_label": "",
@@ -587540,8 +587560,8 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 S2 분할 · ★3점",
-          "reason_line": "📡 [강세 상승장] S2선발대 분할대기 · 지정가 201,000원 미도달 미체결 (종가 205,500원, +2.2%)",
-          "bar_count": 35,
+          "reason_line": "📡 [강세 상승장] S2선발대 분할대기 · 지정가 201,000원 미도달 미체결 (종가 206,500원, +2.7%)",
+          "bar_count": 36,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -587888,10 +587908,20 @@
               "o": 206000,
               "h": 206500,
               "l": 205000,
-              "c": 205500,
-              "v": 1171,
+              "c": 206500,
+              "v": 1395,
               "kj": 200500,
-              "e5": 203634
+              "e5": 203967
+            },
+            {
+              "hm": "09:35",
+              "o": 206500,
+              "h": 207000,
+              "l": 206000,
+              "c": 206500,
+              "v": 1577,
+              "kj": 200500,
+              "e5": 204811
             }
           ]
         },
@@ -587902,7 +587932,7 @@
           "sent_rank_no": 0,
           "regime": "강세 상승장",
           "setup": "S2선발대 분할대기",
-          "upper_score": 2,
+          "upper_score": 3,
           "scout_used": true,
           "split_completed": false,
           "is_armed_only": true,
@@ -587914,16 +587944,16 @@
           "tp3_px": 43518,
           "tp5_px": 44362,
           "day_open": 40200,
-          "day_high": 44400,
+          "day_high": 44450,
           "day_low": 39700,
-          "close_px": 44200,
-          "post_high": 44400,
-          "peak_hm": "09:33",
+          "close_px": 44250,
+          "post_high": 44450,
+          "peak_hm": "09:35",
           "post_low": 42650,
           "low_hm": "09:15",
           "max_ret_pct": 0.0,
           "min_ret_pct": 0.0,
-          "close_ret_pct": 4.62,
+          "close_ret_pct": 4.73,
           "strategy_net_pct": null,
           "exit_time": "",
           "exit_label": "",
@@ -587935,9 +587965,9 @@
           "pass_5pct_filter": false,
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
-          "filter_tier_label": "🚀 S2 분할 · ★2점",
-          "reason_line": "📡 [강세 상승장] S2선발대 분할대기 · 지정가 42,250원 미도달 미체결 (종가 44,200원, +4.6%)",
-          "bar_count": 35,
+          "filter_tier_label": "🚀 S2 분할 · ★3점",
+          "reason_line": "📡 [강세 상승장] S2선발대 분할대기 · 지정가 42,250원 미도달 미체결 (종가 44,250원, +4.7%)",
+          "bar_count": 36,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -588284,10 +588314,20 @@
               "o": 44250,
               "h": 44300,
               "l": 44050,
-              "c": 44200,
-              "v": 6988,
+              "c": 44250,
+              "v": 9023,
               "kj": 42050,
-              "e5": 43438
+              "e5": 43454
+            },
+            {
+              "hm": "09:35",
+              "o": 44275,
+              "h": 44450,
+              "l": 44200,
+              "c": 44250,
+              "v": 8402,
+              "kj": 42075,
+              "e5": 43720
             }
           ]
         },
@@ -588333,7 +588373,7 @@
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 S2 분할 · ★2점",
           "reason_line": "📡 [강세 상승장] S2선발대 분할대기 · 지정가 27,650원 미도달 미체결 (종가 27,850원, +0.7%)",
-          "bar_count": 35,
+          "bar_count": 36,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -588681,9 +588721,19 @@
               "h": 27900,
               "l": 27850,
               "c": 27850,
-              "v": 1195,
+              "v": 1214,
               "kj": 27150,
               "e5": 27528
+            },
+            {
+              "hm": "09:35",
+              "o": 27850,
+              "h": 27875,
+              "l": 27800,
+              "c": 27850,
+              "v": 497,
+              "kj": 27150,
+              "e5": 27635
             }
           ]
         },
@@ -588708,14 +588758,14 @@
           "day_open": 2475,
           "day_high": 2990,
           "day_low": 2415,
-          "close_px": 2750,
+          "close_px": 2740,
           "post_high": 2840,
           "peak_hm": "09:29",
-          "post_low": 2745,
-          "low_hm": "09:34",
+          "post_low": 2725,
+          "low_hm": "09:35",
           "max_ret_pct": 0.0,
           "min_ret_pct": 0.0,
-          "close_ret_pct": 1.48,
+          "close_ret_pct": 1.11,
           "strategy_net_pct": null,
           "exit_time": "",
           "exit_label": "",
@@ -588728,8 +588778,8 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 대장주 ★5점",
-          "reason_line": "📡 [강세 상승장] 5분기준선26절벽 대기 · 지정가 2,710원 미도달 미체결 (종가 2,750원, +1.5%)",
-          "bar_count": 35,
+          "reason_line": "📡 [강세 상승장] 5분기준선26절벽 대기 · 지정가 2,710원 미도달 미체결 (종가 2,740원, +1.1%)",
+          "bar_count": 36,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -589075,11 +589125,21 @@
               "hm": "09:34",
               "o": 2755,
               "h": 2770,
-              "l": 2745,
-              "c": 2750,
-              "v": 26725,
+              "l": 2730,
+              "c": 2740,
+              "v": 39222,
               "kj": 2702,
-              "e5": 2764
+              "e5": 2760
+            },
+            {
+              "hm": "09:35",
+              "o": 2730,
+              "h": 2760,
+              "l": 2725,
+              "c": 2740,
+              "v": 31711,
+              "kj": 2702,
+              "e5": 2754
             }
           ]
         }
