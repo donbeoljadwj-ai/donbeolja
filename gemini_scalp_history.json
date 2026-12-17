@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 10:43:09",
+  "updated_at": "2026-12-17 10:48:22",
   "cumulative_start_date": "2026-11-18",
   "latest_date": "2026-12-17",
   "cumulative": {
@@ -12,7 +12,7 @@
     "fail_count": 23,
     "win_rate_pct": 59.6,
     "hit_5pct_rate": 47.4,
-    "algo5_count": 9,
+    "algo5_count": 10,
     "algo5_hit5_count": 2,
     "algo10_count": 4,
     "algo10_hit10_count": 0
@@ -28,7 +28,7 @@
       "win_rate_pct": 52.6,
       "hit_5pct_rate": 31.6,
       "avg_peak_ret_pct": 5.01,
-      "algo5_count": 5,
+      "algo5_count": 6,
       "algo5_hit5_count": 2,
       "algo10_count": 2,
       "algo10_hit10_count": 0,
@@ -43247,15 +43247,13 @@
           "status": "FAIL",
           "status_label": "❌ 미달성(실패)",
           "is_success": false,
-          "pass_5pct_filter": false,
+          "pass_5pct_filter": true,
           "pass_10pct_filter": false,
-          "filter_tier": "FILTERED_OUT",
-          "filter_tier_label": "✂️ 5%미만 제거대상",
-          "drop_reasons_5pct": [
-            "R3 첫 5분선·기준선 눌림 지지 미확인 (고점대비 -1.05%, 거래대금 11.4억)"
-          ],
+          "filter_tier": "TIER_5PCT",
+          "filter_tier_label": "🛡️ 5%+ 5분선·기준선 지지",
+          "drop_reasons_5pct": [],
           "drop_reasons_10pct": [
-            "R3 첫 5분선·기준선 눌림 지지 미확인 (고점대비 -1.05%, 거래대금 11.4억)"
+            "R6 대장주 수급 강도 미달 (누적 11.4억, 양봉비중 66.1%)"
           ],
           "features_at_entry": {
             "open_gap": 1.36,
@@ -174045,14 +174043,14 @@
           "day_open": 23400,
           "day_high": 24800,
           "day_low": 23250,
-          "close_px": 24500,
+          "close_px": 24450,
           "post_high": 24800,
           "peak_hm": "10:36",
           "post_low": 23550,
           "low_hm": "09:32",
           "max_ret_pct": 3.55,
           "min_ret_pct": -1.67,
-          "close_ret_pct": 2.3,
+          "close_ret_pct": 2.09,
           "hit_3pct_hm": "10:31",
           "hit_5pct_hm": null,
           "status": "HIT_3PCT",
@@ -174083,7 +174081,7 @@
             "v_pwr": 59.9,
             "est_strength": 149.7
           },
-          "bar_count": 104,
+          "bar_count": 109,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -174915,7 +174913,47 @@
               "h": 24550,
               "l": 24500,
               "c": 24500,
-              "v": 133
+              "v": 904
+            },
+            {
+              "hm": "10:44",
+              "o": 24500,
+              "h": 24525,
+              "l": 24400,
+              "c": 24500,
+              "v": 1121
+            },
+            {
+              "hm": "10:45",
+              "o": 24500,
+              "h": 24600,
+              "l": 24450,
+              "c": 24500,
+              "v": 882
+            },
+            {
+              "hm": "10:46",
+              "o": 24500,
+              "h": 24550,
+              "l": 24500,
+              "c": 24500,
+              "v": 788
+            },
+            {
+              "hm": "10:47",
+              "o": 24500,
+              "h": 24500,
+              "l": 24450,
+              "c": 24450,
+              "v": 653
+            },
+            {
+              "hm": "10:48",
+              "o": 24400,
+              "h": 24450,
+              "l": 24400,
+              "c": 24450,
+              "v": 175
             }
           ]
         },
@@ -174932,14 +174970,14 @@
           "day_open": 66400,
           "day_high": 68600,
           "day_low": 65500,
-          "close_px": 67600,
+          "close_px": 67700,
           "post_high": 68600,
           "peak_hm": "09:09",
           "post_low": 65500,
           "low_hm": "09:24",
           "max_ret_pct": 0.15,
           "min_ret_pct": -4.38,
-          "close_ret_pct": -1.31,
+          "close_ret_pct": -1.17,
           "hit_3pct_hm": null,
           "hit_5pct_hm": null,
           "status": "FAIL",
@@ -174972,7 +175010,7 @@
             "v_pwr": 58.6,
             "est_strength": 141.5
           },
-          "bar_count": 104,
+          "bar_count": 109,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -175801,10 +175839,50 @@
             {
               "hm": "10:43",
               "o": 67600,
-              "h": 67600,
+              "h": 67700,
+              "l": 67400,
+              "c": 67700,
+              "v": 1326
+            },
+            {
+              "hm": "10:44",
+              "o": 67800,
+              "h": 67800,
               "l": 67600,
+              "c": 67700,
+              "v": 690
+            },
+            {
+              "hm": "10:45",
+              "o": 67700,
+              "h": 67700,
+              "l": 67600,
+              "c": 67700,
+              "v": 606
+            },
+            {
+              "hm": "10:46",
+              "o": 67700,
+              "h": 67700,
+              "l": 67650,
+              "c": 67700,
+              "v": 388
+            },
+            {
+              "hm": "10:47",
+              "o": 67700,
+              "h": 67700,
+              "l": 67500,
               "c": 67600,
-              "v": 105
+              "v": 1894
+            },
+            {
+              "hm": "10:48",
+              "o": 67500,
+              "h": 67700,
+              "l": 67500,
+              "c": 67700,
+              "v": 635
             }
           ]
         }
