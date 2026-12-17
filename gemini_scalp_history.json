@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 09:09:11",
+  "updated_at": "2026-12-17 09:14:29",
   "cumulative_start_date": "2026-11-18",
   "latest_date": "2026-12-17",
   "cumulative": {
@@ -174024,7 +174024,7 @@
       "fail_count": 1,
       "win_rate_pct": 0.0,
       "hit_5pct_rate": 0.0,
-      "avg_peak_ret_pct": 0.0,
+      "avg_peak_ret_pct": 0.15,
       "algo5_count": 1,
       "algo5_hit5_count": 0,
       "algo10_count": 0,
@@ -174043,14 +174043,14 @@
           "day_open": 66400,
           "day_high": 68600,
           "day_low": 65900,
-          "close_px": 68500,
-          "post_high": 68500,
+          "close_px": 67500,
+          "post_high": 68600,
           "peak_hm": "09:09",
-          "post_low": 68400,
-          "low_hm": "09:09",
-          "max_ret_pct": 0.0,
-          "min_ret_pct": -0.15,
-          "close_ret_pct": 0.0,
+          "post_low": 67400,
+          "low_hm": "09:14",
+          "max_ret_pct": 0.15,
+          "min_ret_pct": -1.61,
+          "close_ret_pct": -1.46,
           "hit_3pct_hm": null,
           "hit_5pct_hm": null,
           "status": "FAIL",
@@ -174071,15 +174071,15 @@
             "dd_hi": -0.15,
             "rng": 4.1,
             "pos_rng": 96.3,
-            "cum_val_b": 32.44,
-            "val_pm": 3.24,
-            "d_vwap": 1.57,
+            "cum_val_b": 37.05,
+            "val_pm": 3.7,
+            "d_vwap": 1.39,
             "d_kijun": 1.86,
-            "d_ema5": 1.48,
-            "v_pwr": 68.7,
-            "est_strength": 213.1
+            "d_ema5": 1.53,
+            "v_pwr": 58.6,
+            "est_strength": 141.5
           },
-          "bar_count": 10,
+          "bar_count": 15,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -174156,10 +174156,50 @@
             {
               "hm": "09:09",
               "o": 68500,
+              "h": 68600,
+              "l": 68200,
+              "c": 68400,
+              "v": 7628
+            },
+            {
+              "hm": "09:10",
+              "o": 68500,
+              "h": 68600,
+              "l": 68000,
+              "c": 68200,
+              "v": 5394
+            },
+            {
+              "hm": "09:11",
+              "o": 68200,
               "h": 68500,
-              "l": 68400,
+              "l": 68100,
               "c": 68500,
-              "v": 895
+              "v": 4808
+            },
+            {
+              "hm": "09:12",
+              "o": 68400,
+              "h": 68400,
+              "l": 67900,
+              "c": 68200,
+              "v": 5850
+            },
+            {
+              "hm": "09:13",
+              "o": 68200,
+              "h": 68200,
+              "l": 67500,
+              "c": 67500,
+              "v": 4635
+            },
+            {
+              "hm": "09:14",
+              "o": 67500,
+              "h": 67600,
+              "l": 67400,
+              "c": 67500,
+              "v": 3376
             }
           ]
         }
