@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 09:24:31",
+  "updated_at": "2026-12-18 09:25:35",
   "cumulative_start_date": "2026-11-11",
   "latest_date": "2026-12-18",
   "cumulative": {
@@ -7,17 +7,17 @@
     "trading_days": 28,
     "total_count": 144,
     "wait_count": 17,
-    "success_count": 103,
+    "success_count": 104,
     "hit_5pct_count": 50,
-    "hit_3pct_count": 53,
-    "fail_count": 41,
-    "win_rate_pct": 71.5,
+    "hit_3pct_count": 54,
+    "fail_count": 40,
+    "win_rate_pct": 72.2,
     "hit_5pct_rate": 34.7,
-    "strategy_net_sum_pct": 64.67,
+    "strategy_net_sum_pct": 66.34,
     "algo5_count": 94,
     "algo5_hit5_count": 61,
     "algo10_count": 123,
-    "algo10_hit10_count": 93
+    "algo10_hit10_count": 94
   },
   "days": {
     "2026-11-11": {
@@ -606041,29 +606041,29 @@
     },
     "2026-12-18": {
       "date": "2026-12-18",
-      "regime": "혼조 보합장",
+      "regime": "강세 상승장",
       "card_count": 4,
       "wait_count": 3,
       "total_count": 1,
-      "success_count": 0,
+      "success_count": 1,
       "hit_5pct_count": 0,
-      "hit_3pct_count": 0,
-      "fail_count": 1,
-      "win_rate_pct": 0.0,
+      "hit_3pct_count": 1,
+      "fail_count": 0,
+      "win_rate_pct": 100.0,
       "hit_5pct_rate": 0.0,
       "avg_peak_ret_pct": 2.85,
-      "strategy_net_sum_pct": -1.51,
+      "strategy_net_sum_pct": 0.16,
       "algo5_count": 0,
       "algo5_hit5_count": 0,
       "algo10_count": 1,
-      "algo10_hit10_count": 0,
+      "algo10_hit10_count": 1,
       "items": [
         {
           "date": "2026-12-18",
           "code": "115440",
           "name": "우리넷",
           "sent_rank_no": 0,
-          "regime": "혼조 보합장",
+          "regime": "강세 상승장",
           "setup": "S2선발대(주황5선50%)",
           "upper_score": 4,
           "scout_used": true,
@@ -606079,28 +606079,28 @@
           "day_open": 11810,
           "day_high": 13280,
           "day_low": 11100,
-          "close_px": 12260,
+          "close_px": 12680,
           "post_high": 12970,
           "peak_hm": "09:15",
           "post_low": 12170,
           "low_hm": "09:24",
           "max_ret_pct": 2.85,
           "min_ret_pct": -3.49,
-          "close_ret_pct": -2.78,
-          "strategy_net_pct": -1.51,
+          "close_ret_pct": 0.56,
+          "strategy_net_pct": 0.16,
           "exit_time": "",
           "exit_label": "",
           "hit_3pct_hm": null,
           "hit_5pct_hm": null,
-          "status": "FAIL",
-          "status_label": "❌ 손절·미달",
-          "is_success": false,
+          "status": "HIT_3PCT",
+          "status_label": "✅ +3%·익절 달성",
+          "is_success": true,
           "pass_5pct_filter": false,
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 S2 분할 · ★4점",
-          "reason_line": "⚡ [혼조 보합장] S2선발대(주황5선50%) · 기준선 통합손절 11,860원 · 1차목표 12,988원",
-          "bar_count": 25,
+          "reason_line": "⚡ [강세 상승장] S2선발대(주황5선50%) · 기준선 통합손절 11,860원 · 1차목표 12,988원",
+          "bar_count": 26,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -606345,12 +606345,22 @@
             {
               "hm": "09:24",
               "o": 12240,
-              "h": 12260,
+              "h": 12650,
               "l": 12170,
-              "c": 12260,
-              "v": 11447,
+              "c": 12590,
+              "v": 31628,
               "kj": 12190,
-              "e5": 12422
+              "e5": 12532
+            },
+            {
+              "hm": "09:25",
+              "o": 12590,
+              "h": 12740,
+              "l": 12590,
+              "c": 12680,
+              "v": 30993,
+              "kj": 12190,
+              "e5": 12582
             }
           ]
         },
@@ -606359,7 +606369,7 @@
           "code": "0091L0",
           "name": "엔키화이트햇",
           "sent_rank_no": 0,
-          "regime": "혼조 보합장",
+          "regime": "강세 상승장",
           "setup": "S2선발대 분할대기",
           "upper_score": 3,
           "scout_used": true,
@@ -606395,7 +606405,7 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 S2 분할 · ★3점",
-          "reason_line": "📡 [혼조 보합장] S2선발대 분할대기 · 지정가 83,000원 미도달 미체결 (종가 84,500원, +1.8%)",
+          "reason_line": "📡 [강세 상승장] S2선발대 분할대기 · 지정가 83,000원 미도달 미체결 (종가 84,500원, +1.8%)",
           "bar_count": 16,
           "bars_1m": [
             {
@@ -606565,7 +606575,7 @@
           "code": "042510",
           "name": "라온시큐어",
           "sent_rank_no": 0,
-          "regime": "혼조 보합장",
+          "regime": "강세 상승장",
           "setup": "S2선발대 분할대기",
           "upper_score": 2,
           "scout_used": true,
@@ -606601,7 +606611,7 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 S2 분할 · ★2점",
-          "reason_line": "📡 [혼조 보합장] S2선발대 분할대기 · 지정가 29,300원 미도달 미체결 (종가 29,500원, +0.7%)",
+          "reason_line": "📡 [강세 상승장] S2선발대 분할대기 · 지정가 29,300원 미도달 미체결 (종가 29,500원, +0.7%)",
           "bar_count": 13,
           "bars_1m": [
             {
@@ -606741,7 +606751,7 @@
           "code": "052460",
           "name": "아이크래프트",
           "sent_rank_no": 0,
-          "regime": "혼조 보합장",
+          "regime": "강세 상승장",
           "setup": "S2선발대 분할대기",
           "upper_score": 5,
           "scout_used": true,
@@ -606777,8 +606787,8 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 S2 분할 · ★5점",
-          "reason_line": "📡 [혼조 보합장] S2선발대 분할대기 · 지정가 9,960원 미도달 미체결 (종가 10,170원, +2.1%)",
-          "bar_count": 25,
+          "reason_line": "📡 [강세 상승장] S2선발대 분할대기 · 지정가 9,960원 미도달 미체결 (종가 10,170원, +2.1%)",
+          "bar_count": 26,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -607026,9 +607036,19 @@
               "h": 10270,
               "l": 10170,
               "c": 10170,
-              "v": 4936,
+              "v": 5397,
               "kj": 9685,
               "e5": 9972
+            },
+            {
+              "hm": "09:25",
+              "o": 10160,
+              "h": 10210,
+              "l": 10110,
+              "c": 10170,
+              "v": 2695,
+              "kj": 9685,
+              "e5": 10038
             }
           ]
         }
