@@ -1,48 +1,48 @@
 {
-  "updated_at": "2026-12-20 23:11:04",
-  "evaluated_days": 53,
+  "updated_at": "2026-12-21 20:12:44",
+  "evaluated_days": 54,
   "four_version_scorecard": {
     "v1.2_Main (ARGON v4)": {
-      "rank1_win_rate_pct": 39.6,
-      "rank1_cum_return_pct": -55.45,
-      "top2_win_rate_pct": 41.5,
-      "top2_cum_return_pct": -40.66,
-      "top3_cum_return_pct": -43.27,
+      "rank1_win_rate_pct": 40.7,
+      "rank1_cum_return_pct": -53.85,
+      "top2_win_rate_pct": 42.6,
+      "top2_cum_return_pct": -39.06,
+      "top3_cum_return_pct": -41.67,
       "top2_stop_losses": 49
     },
     "v1.4_TA (TradingAgents Edition)": {
-      "rank1_win_rate_pct": 37.7,
-      "rank1_cum_return_pct": -64.86,
-      "top2_win_rate_pct": 37.7,
-      "top2_cum_return_pct": -54.82
+      "rank1_win_rate_pct": 38.9,
+      "rank1_cum_return_pct": -63.26,
+      "top2_win_rate_pct": 38.9,
+      "top2_cum_return_pct": -53.22
     },
     "v1.5_DT_MCv2 (TimeMachine + MC10K + ORB)": {
-      "rank1_win_rate_pct": 54.5,
-      "rank1_cum_return_pct": 55.32,
-      "top2_win_rate_pct": 48.8,
-      "top2_cum_return_pct": 36.06,
-      "top3_cum_return_pct": 34.85,
+      "rank1_win_rate_pct": 55.6,
+      "rank1_cum_return_pct": 56.38,
+      "top2_win_rate_pct": 50.0,
+      "top2_cum_return_pct": 37.84,
+      "top3_cum_return_pct": 36.87,
       "top2_stop_losses": 43,
       "expired_saved_stop_losses_count": 29,
       "expired_saved_loss_pct": 193.52
     },
     "v1.6_QFE_SelectionOnly (VolumeProfile VAH/VPIN + k-NN + Heston-Merton MC)": {
-      "rank1_win_rate_pct": 35.8,
-      "rank1_hit5_rate_pct": 50.9,
-      "rank1_cum_return_pct": -51.1,
-      "top2_win_rate_pct": 36.8,
-      "top2_cum_return_pct": -71.84,
-      "top3_cum_return_pct": -37.26,
+      "rank1_win_rate_pct": 37.0,
+      "rank1_hit5_rate_pct": 50.0,
+      "rank1_cum_return_pct": -49.5,
+      "top2_win_rate_pct": 38.0,
+      "top2_cum_return_pct": -70.24,
+      "top3_cum_return_pct": -37.15,
       "top2_stop_losses": 52
     },
     "v1.6_QFE_Full (VolumeProfile VAH/VPIN + k-NN + Heston-Merton MC + VAL/ORB Filter)": {
-      "rank1_win_rate_pct": 40.8,
-      "rank1_hit5_rate_pct": 55.1,
-      "rank1_triggered_days": 49,
-      "rank1_cum_return_pct": 21.08,
-      "top2_win_rate_pct": 45.9,
-      "top2_cum_return_pct": 28.26,
-      "top3_cum_return_pct": 49.15,
+      "rank1_win_rate_pct": 42.0,
+      "rank1_hit5_rate_pct": 54.0,
+      "rank1_triggered_days": 50,
+      "rank1_cum_return_pct": 22.68,
+      "top2_win_rate_pct": 47.1,
+      "top2_cum_return_pct": 30.31,
+      "top3_cum_return_pct": 50.51,
       "top2_stop_losses": 44,
       "filtered_saved_stop_losses_count": 21,
       "filtered_saved_loss_pct": 125.99
@@ -1404,6 +1404,30 @@
         "raw_realized_pct": 1.6,
         "exec_state": "TRIGGERED (VAL_RECOVERY_ORB +3.00% 돌파체결)",
         "exec_realized_pct": 1.0
+      }
+    },
+    "2026-12-21": {
+      "qfe_rank1": {
+        "name": "에이비엘바이오",
+        "code": "298380",
+        "qfe_score": 74.1,
+        "v4_score": 77.2,
+        "notes": [],
+        "p_target": 24.5,
+        "ev_pct": -0.09,
+        "knn_win_rate": 49.5,
+        "high_pct": 4.6,
+        "raw_realized_pct": 1.6,
+        "exec_state": "TRIGGERED (TICK_UP +0.25% 돌파체결)",
+        "exec_realized_pct": 1.6
+      },
+      "qfe_rank2": {
+        "name": "앱클론",
+        "code": "174900",
+        "qfe_score": 47.8,
+        "raw_realized_pct": 1.6,
+        "exec_state": "TRIGGERED (ORB +1.25% 돌파체결)",
+        "exec_realized_pct": 2.5
       }
     }
   }
