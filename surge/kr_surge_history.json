@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 10:51:24",
+  "updated_at": "2026-12-22 10:52:31",
   "cumulative_start_date": "2026-11-11",
   "latest_date": "2026-12-22",
   "cumulative": {
@@ -13,7 +13,7 @@
     "fail_count": 47,
     "win_rate_pct": 71.3,
     "hit_5pct_rate": 36.0,
-    "strategy_net_sum_pct": 76.92,
+    "strategy_net_sum_pct": 76.85,
     "algo5_count": 105,
     "algo5_hit5_count": 69,
     "algo10_count": 140,
@@ -683414,7 +683414,7 @@
       "win_rate_pct": 100.0,
       "hit_5pct_rate": 100.0,
       "avg_peak_ret_pct": 5.05,
-      "strategy_net_sum_pct": 1.78,
+      "strategy_net_sum_pct": 1.71,
       "algo5_count": 0,
       "algo5_hit5_count": 0,
       "algo10_count": 1,
@@ -683441,15 +683441,15 @@
           "day_open": 29700,
           "day_high": 34300,
           "day_low": 29400,
-          "close_px": 34000,
+          "close_px": 33900,
           "post_high": 34300,
           "peak_hm": "10:00",
           "post_low": 32450,
           "low_hm": "09:49",
           "max_ret_pct": 5.05,
           "min_ret_pct": -0.61,
-          "close_ret_pct": 4.13,
-          "strategy_net_pct": 1.78,
+          "close_ret_pct": 3.83,
+          "strategy_net_pct": 1.71,
           "exit_time": "",
           "exit_label": "",
           "hit_3pct_hm": "09:59",
@@ -683462,7 +683462,7 @@
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 S2 분할 · ★4점",
           "reason_line": "⚡ [혼조 보합장] S2선발대(주황5선50%) · 기준선 통합손절 30,695원 · 1차목표 33,630원",
-          "bar_count": 112,
+          "bar_count": 113,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -684578,11 +684578,21 @@
               "hm": "10:51",
               "o": 34000,
               "h": 34000,
-              "l": 34000,
+              "l": 33900,
               "c": 34000,
-              "v": 2,
+              "v": 268,
               "kj": 31850,
               "e5": 33886
+            },
+            {
+              "hm": "10:52",
+              "o": 34000,
+              "h": 34000,
+              "l": 33850,
+              "c": 33900,
+              "v": 367,
+              "kj": 31850,
+              "e5": 33852
             }
           ]
         },
@@ -684628,7 +684638,7 @@
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 대장주 ★3점",
           "reason_line": "📡 [혼조 보합장] 5분기준선26절벽 대기 · 지정가 14,870원 미도달 미체결 (종가 15,340원, +3.2%)",
-          "bar_count": 112,
+          "bar_count": 113,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -685744,9 +685754,19 @@
               "hm": "10:51",
               "o": 15340,
               "h": 15340,
+              "l": 15320,
+              "c": 15330,
+              "v": 71,
+              "kj": 14950,
+              "e5": 15342
+            },
+            {
+              "hm": "10:52",
+              "o": 15340,
+              "h": 15340,
               "l": 15340,
               "c": 15340,
-              "v": 12,
+              "v": 20,
               "kj": 14950,
               "e5": 15346
             }
@@ -685773,14 +685793,14 @@
           "day_open": 10780,
           "day_high": 12890,
           "day_low": 10670,
-          "close_px": 12210,
+          "close_px": 12150,
           "post_high": 12890,
           "peak_hm": "09:12",
           "post_low": 11850,
           "low_hm": "09:08",
           "max_ret_pct": 0.0,
           "min_ret_pct": 0.0,
-          "close_ret_pct": 6.54,
+          "close_ret_pct": 6.02,
           "strategy_net_pct": null,
           "exit_time": "",
           "exit_label": "",
@@ -685793,8 +685813,8 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 S2 분할 · ★4점",
-          "reason_line": "📡 [혼조 보합장] S2선발대 분할대기 · 지정가 11,460원 미도달 미체결 (종가 12,210원, +6.5%)",
-          "bar_count": 112,
+          "reason_line": "📡 [혼조 보합장] S2선발대 분할대기 · 지정가 11,460원 미도달 미체결 (종가 12,150원, +6.0%)",
+          "bar_count": 113,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -686910,11 +686930,21 @@
               "hm": "10:51",
               "o": 12200,
               "h": 12210,
-              "l": 12190,
-              "c": 12210,
-              "v": 623,
+              "l": 12170,
+              "c": 12170,
+              "v": 5886,
               "kj": 11780,
-              "e5": 12191
+              "e5": 12178
+            },
+            {
+              "hm": "10:52",
+              "o": 12170,
+              "h": 12170,
+              "l": 12140,
+              "c": 12150,
+              "v": 6939,
+              "kj": 11780,
+              "e5": 12171
             }
           ]
         }
