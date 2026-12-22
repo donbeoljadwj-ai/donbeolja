@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 12:58:25",
+  "updated_at": "2026-12-22 12:59:30",
   "cumulative_start_date": "2026-11-11",
   "latest_date": "2026-12-22",
   "cumulative": {
@@ -13,7 +13,7 @@
     "fail_count": 47,
     "win_rate_pct": 71.5,
     "hit_5pct_rate": 35.8,
-    "strategy_net_sum_pct": 77.12,
+    "strategy_net_sum_pct": 76.65,
     "algo5_count": 106,
     "algo5_hit5_count": 70,
     "algo10_count": 141,
@@ -683403,7 +683403,7 @@
     },
     "2026-12-22": {
       "date": "2026-12-22",
-      "regime": "혼조 보합장",
+      "regime": "전체 하락장",
       "card_count": 5,
       "wait_count": 3,
       "total_count": 2,
@@ -683414,7 +683414,7 @@
       "win_rate_pct": 100.0,
       "hit_5pct_rate": 50.0,
       "avg_peak_ret_pct": 3.46,
-      "strategy_net_sum_pct": 1.98,
+      "strategy_net_sum_pct": 1.51,
       "algo5_count": 1,
       "algo5_hit5_count": 1,
       "algo10_count": 2,
@@ -683425,7 +683425,7 @@
           "code": "452430",
           "name": "사피엔반도체",
           "sent_rank_no": 0,
-          "regime": "혼조 보합장",
+          "regime": "전체 하락장",
           "setup": "S2선발대(주황5선50%)",
           "upper_score": 4,
           "scout_used": true,
@@ -683461,8 +683461,8 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 S2 분할 · ★4점",
-          "reason_line": "⚡ [혼조 보합장] S2선발대(주황5선50%) · 12:05 추종익절 확정 (전략 세후 +1.36%)",
-          "bar_count": 239,
+          "reason_line": "⚡ [전체 하락장] S2선발대(주황5선50%) · 12:05 추종익절 확정 (전략 세후 +1.36%)",
+          "bar_count": 240,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -685846,6 +685846,16 @@
             },
             {
               "hm": "12:58",
+              "o": 33100,
+              "h": 33100,
+              "l": 33000,
+              "c": 33050,
+              "v": 55,
+              "kj": 32850,
+              "e5": 33119
+            },
+            {
+              "hm": "12:59",
               "o": 33050,
               "h": 33050,
               "l": 33050,
@@ -685861,7 +685871,7 @@
           "code": "212560",
           "name": "네오오토",
           "sent_rank_no": 0,
-          "regime": "혼조 보합장",
+          "regime": "전체 하락장",
           "setup": "5분기준선26절벽 첫터치(100%)",
           "upper_score": 3,
           "scout_used": false,
@@ -685877,15 +685887,15 @@
           "day_open": 14490,
           "day_high": 15600,
           "day_low": 14300,
-          "close_px": 15120,
+          "close_px": 15050,
           "post_high": 15270,
           "peak_hm": "11:43",
           "post_low": 14970,
           "low_hm": "12:21",
           "max_ret_pct": 1.87,
           "min_ret_pct": -0.13,
-          "close_ret_pct": 0.87,
-          "strategy_net_pct": 0.62,
+          "close_ret_pct": 0.4,
+          "strategy_net_pct": 0.15,
           "exit_time": "",
           "exit_label": "",
           "hit_3pct_hm": null,
@@ -685897,8 +685907,8 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 대장주 ★3점",
-          "reason_line": "⚡ [혼조 보합장] 5분기준선26절벽 첫터치(100%) · 기준선 통합손절 14,540원 · 1차목표 15,440원",
-          "bar_count": 239,
+          "reason_line": "⚡ [전체 하락장] 5분기준선26절벽 첫터치(100%) · 기준선 통합손절 14,540원 · 1차목표 15,440원",
+          "bar_count": 240,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -688284,11 +688294,21 @@
               "hm": "12:58",
               "o": 15120,
               "h": 15120,
-              "l": 15120,
-              "c": 15120,
-              "v": 0,
+              "l": 15090,
+              "c": 15090,
+              "v": 956,
               "kj": 15175,
-              "e5": 15118
+              "e5": 15108
+            },
+            {
+              "hm": "12:59",
+              "o": 15090,
+              "h": 15090,
+              "l": 15050,
+              "c": 15050,
+              "v": 81,
+              "kj": 15175,
+              "e5": 15095
             }
           ]
         },
@@ -688297,7 +688317,7 @@
           "code": "0126Z0",
           "name": "삼성에피스홀딩스",
           "sent_rank_no": 0,
-          "regime": "혼조 보합장",
+          "regime": "전체 하락장",
           "setup": "5분기준선26절벽 대기",
           "upper_score": 4,
           "scout_used": false,
@@ -688313,14 +688333,14 @@
           "day_open": 361500,
           "day_high": 403000,
           "day_low": 353500,
-          "close_px": 396000,
+          "close_px": 395500,
           "post_high": 397000,
           "peak_hm": "12:46",
           "post_low": 394000,
           "low_hm": "12:52",
           "max_ret_pct": 0.0,
           "min_ret_pct": 0.0,
-          "close_ret_pct": 2.33,
+          "close_ret_pct": 2.2,
           "strategy_net_pct": null,
           "exit_time": "",
           "exit_label": "",
@@ -688333,8 +688353,8 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 대장주 ★4점",
-          "reason_line": "📡 [혼조 보합장] 5분기준선26절벽 대기 · 지정가 387,000원 미도달 미체결 (종가 396,000원, +2.3%)",
-          "bar_count": 239,
+          "reason_line": "📡 [전체 하락장] 5분기준선26절벽 대기 · 지정가 387,000원 미도달 미체결 (종가 395,500원, +2.2%)",
+          "bar_count": 240,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -690720,11 +690740,21 @@
               "hm": "12:58",
               "o": 395500,
               "h": 396000,
-              "l": 395500,
-              "c": 396000,
-              "v": 224,
+              "l": 395000,
+              "c": 395500,
+              "v": 404,
               "kj": 390500,
-              "e5": 396259
+              "e5": 396092
+            },
+            {
+              "hm": "12:59",
+              "o": 395500,
+              "h": 395500,
+              "l": 395000,
+              "c": 395500,
+              "v": 19,
+              "kj": 390500,
+              "e5": 396092
             }
           ]
         },
@@ -690733,7 +690763,7 @@
           "code": "038290",
           "name": "마크로젠",
           "sent_rank_no": 0,
-          "regime": "혼조 보합장",
+          "regime": "전체 하락장",
           "setup": "5분기준선26절벽 대기",
           "upper_score": 2,
           "scout_used": false,
@@ -690749,14 +690779,14 @@
           "day_open": 19480,
           "day_high": 23400,
           "day_low": 19400,
-          "close_px": 22100,
+          "close_px": 22050,
           "post_high": 23400,
           "peak_hm": "12:28",
           "post_low": 21800,
           "low_hm": "12:34",
           "max_ret_pct": 0.0,
           "min_ret_pct": 0.0,
-          "close_ret_pct": 3.27,
+          "close_ret_pct": 3.04,
           "strategy_net_pct": null,
           "exit_time": "",
           "exit_label": "",
@@ -690769,8 +690799,8 @@
           "pass_10pct_filter": false,
           "filter_tier": "TIER_5PCT",
           "filter_tier_label": "🛡️ 절벽타점 · ★2점",
-          "reason_line": "📡 [혼조 보합장] 5분기준선26절벽 대기 · 지정가 21,400원 미도달 미체결 (종가 22,100원, +3.3%)",
-          "bar_count": 239,
+          "reason_line": "📡 [전체 하락장] 5분기준선26절벽 대기 · 지정가 21,400원 미도달 미체결 (종가 22,050원, +3.0%)",
+          "bar_count": 240,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -693156,11 +693186,21 @@
               "hm": "12:58",
               "o": 22100,
               "h": 22150,
-              "l": 22100,
-              "c": 22100,
-              "v": 466,
+              "l": 21950,
+              "c": 21950,
+              "v": 2249,
               "kj": 21925,
-              "e5": 22130
+              "e5": 22080
+            },
+            {
+              "hm": "12:59",
+              "o": 21950,
+              "h": 22050,
+              "l": 21900,
+              "c": 22050,
+              "v": 5477,
+              "kj": 21925,
+              "e5": 22113
             }
           ]
         },
@@ -693169,7 +693209,7 @@
           "code": "211270",
           "name": "AP위성",
           "sent_rank_no": 0,
-          "regime": "혼조 보합장",
+          "regime": "전체 하락장",
           "setup": "S2선발대 분할대기",
           "upper_score": 4,
           "scout_used": true,
@@ -693205,8 +693245,8 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 S2 분할 · ★4점",
-          "reason_line": "📡 [혼조 보합장] S2선발대 분할대기 · 지정가 11,460원 미도달 미체결 (종가 12,140원, +5.9%)",
-          "bar_count": 239,
+          "reason_line": "📡 [전체 하락장] S2선발대 분할대기 · 지정가 11,460원 미도달 미체결 (종가 12,140원, +5.9%)",
+          "bar_count": 240,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -695591,10 +695631,20 @@
             {
               "hm": "12:58",
               "o": 12140,
-              "h": 12140,
+              "h": 12150,
               "l": 12120,
+              "c": 12150,
+              "v": 3007,
+              "kj": 12190,
+              "e5": 12199
+            },
+            {
+              "hm": "12:59",
+              "o": 12150,
+              "h": 12150,
+              "l": 12130,
               "c": 12140,
-              "v": 969,
+              "v": 167,
               "kj": 12190,
               "e5": 12196
             }
