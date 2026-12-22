@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 14:06:05",
+  "updated_at": "2026-12-22 14:07:23",
   "cumulative_start_date": "2026-11-11",
   "latest_date": "2026-12-22",
   "cumulative": {
@@ -13,7 +13,7 @@
     "fail_count": 47,
     "win_rate_pct": 71.5,
     "hit_5pct_rate": 35.8,
-    "strategy_net_sum_pct": 76.85,
+    "strategy_net_sum_pct": 76.92,
     "algo5_count": 106,
     "algo5_hit5_count": 70,
     "algo10_count": 141,
@@ -683403,7 +683403,7 @@
     },
     "2026-12-22": {
       "date": "2026-12-22",
-      "regime": "혼조 보합장",
+      "regime": "전체 하락장",
       "card_count": 5,
       "wait_count": 3,
       "total_count": 2,
@@ -683414,7 +683414,7 @@
       "win_rate_pct": 100.0,
       "hit_5pct_rate": 50.0,
       "avg_peak_ret_pct": 3.46,
-      "strategy_net_sum_pct": 1.71,
+      "strategy_net_sum_pct": 1.78,
       "algo5_count": 1,
       "algo5_hit5_count": 1,
       "algo10_count": 2,
@@ -683425,7 +683425,7 @@
           "code": "452430",
           "name": "사피엔반도체",
           "sent_rank_no": 0,
-          "regime": "혼조 보합장",
+          "regime": "전체 하락장",
           "setup": "S2선발대(주황5선50%)",
           "upper_score": 4,
           "scout_used": true,
@@ -683441,14 +683441,14 @@
           "day_open": 29700,
           "day_high": 34300,
           "day_low": 29400,
-          "close_px": 33700,
+          "close_px": 33850,
           "post_high": 34300,
           "peak_hm": "10:00",
           "post_low": 31600,
           "low_hm": "12:40",
           "max_ret_pct": 5.05,
           "min_ret_pct": -3.22,
-          "close_ret_pct": 3.22,
+          "close_ret_pct": 3.68,
           "strategy_net_pct": 1.36,
           "exit_time": "12:05",
           "exit_label": "추종익절",
@@ -683461,8 +683461,8 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 S2 분할 · ★4점",
-          "reason_line": "⚡ [혼조 보합장] S2선발대(주황5선50%) · 12:05 추종익절 확정 (전략 세후 +1.36%)",
-          "bar_count": 306,
+          "reason_line": "⚡ [전체 하락장] S2선발대(주황5선50%) · 12:05 추종익절 확정 (전략 세후 +1.36%)",
+          "bar_count": 308,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -686520,9 +686520,29 @@
               "h": 33750,
               "l": 33700,
               "c": 33700,
-              "v": 149,
+              "v": 151,
               "kj": 32775,
               "e5": 33668
+            },
+            {
+              "hm": "14:06",
+              "o": 33700,
+              "h": 33900,
+              "l": 33700,
+              "c": 33850,
+              "v": 512,
+              "kj": 32775,
+              "e5": 33718
+            },
+            {
+              "hm": "14:07",
+              "o": 33850,
+              "h": 33850,
+              "l": 33850,
+              "c": 33850,
+              "v": 0,
+              "kj": 32775,
+              "e5": 33718
             }
           ]
         },
@@ -686531,7 +686551,7 @@
           "code": "212560",
           "name": "네오오토",
           "sent_rank_no": 0,
-          "regime": "혼조 보합장",
+          "regime": "전체 하락장",
           "setup": "5분기준선26절벽 첫터치(100%)",
           "upper_score": 3,
           "scout_used": false,
@@ -686547,15 +686567,15 @@
           "day_open": 14490,
           "day_high": 15600,
           "day_low": 14300,
-          "close_px": 15080,
+          "close_px": 15090,
           "post_high": 15270,
           "peak_hm": "11:43",
           "post_low": 14940,
           "low_hm": "13:43",
           "max_ret_pct": 1.87,
           "min_ret_pct": -0.33,
-          "close_ret_pct": 0.6,
-          "strategy_net_pct": 0.35,
+          "close_ret_pct": 0.67,
+          "strategy_net_pct": 0.42,
           "exit_time": "",
           "exit_label": "",
           "hit_3pct_hm": null,
@@ -686567,8 +686587,8 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 대장주 ★3점",
-          "reason_line": "⚡ [혼조 보합장] 5분기준선26절벽 첫터치(100%) · 기준선 통합손절 14,540원 · 1차목표 15,440원",
-          "bar_count": 306,
+          "reason_line": "⚡ [전체 하락장] 5분기준선26절벽 첫터치(100%) · 기준선 통합손절 14,540원 · 1차목표 15,440원",
+          "bar_count": 308,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -689629,6 +689649,26 @@
               "v": 133,
               "kj": 15065,
               "e5": 15089
+            },
+            {
+              "hm": "14:06",
+              "o": 15100,
+              "h": 15100,
+              "l": 15090,
+              "c": 15090,
+              "v": 103,
+              "kj": 15065,
+              "e5": 15092
+            },
+            {
+              "hm": "14:07",
+              "o": 15090,
+              "h": 15090,
+              "l": 15090,
+              "c": 15090,
+              "v": 0,
+              "kj": 15065,
+              "e5": 15092
             }
           ]
         },
@@ -689637,7 +689677,7 @@
           "code": "0126Z0",
           "name": "삼성에피스홀딩스",
           "sent_rank_no": 0,
-          "regime": "혼조 보합장",
+          "regime": "전체 하락장",
           "setup": "5분기준선26절벽 대기",
           "upper_score": 4,
           "scout_used": false,
@@ -689653,14 +689693,14 @@
           "day_open": 361500,
           "day_high": 403000,
           "day_low": 353500,
-          "close_px": 398000,
+          "close_px": 397000,
           "post_high": 401000,
           "peak_hm": "14:00",
           "post_low": 390000,
           "low_hm": "13:30",
           "max_ret_pct": 0.0,
           "min_ret_pct": 0.0,
-          "close_ret_pct": 2.84,
+          "close_ret_pct": 2.58,
           "strategy_net_pct": null,
           "exit_time": "",
           "exit_label": "",
@@ -689673,8 +689713,8 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 대장주 ★4점",
-          "reason_line": "📡 [혼조 보합장] 5분기준선26절벽 대기 · 지정가 387,000원 미도달 미체결 (종가 398,000원, +2.8%)",
-          "bar_count": 306,
+          "reason_line": "📡 [전체 하락장] 5분기준선26절벽 대기 · 지정가 387,000원 미도달 미체결 (종가 397,000원, +2.6%)",
+          "bar_count": 308,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -692731,10 +692771,30 @@
               "o": 397500,
               "h": 398500,
               "l": 397500,
-              "c": 398000,
-              "v": 277,
+              "c": 397750,
+              "v": 295,
               "kj": 395500,
-              "e5": 397279
+              "e5": 397196
+            },
+            {
+              "hm": "14:06",
+              "o": 397750,
+              "h": 398000,
+              "l": 396500,
+              "c": 397500,
+              "v": 670,
+              "kj": 395500,
+              "e5": 397113
+            },
+            {
+              "hm": "14:07",
+              "o": 397500,
+              "h": 398000,
+              "l": 397000,
+              "c": 397000,
+              "v": 118,
+              "kj": 395500,
+              "e5": 396946
             }
           ]
         },
@@ -692743,7 +692803,7 @@
           "code": "038290",
           "name": "마크로젠",
           "sent_rank_no": 0,
-          "regime": "혼조 보합장",
+          "regime": "전체 하락장",
           "setup": "5분기준선26절벽 대기",
           "upper_score": 2,
           "scout_used": false,
@@ -692759,14 +692819,14 @@
           "day_open": 19480,
           "day_high": 23400,
           "day_low": 19400,
-          "close_px": 20950,
+          "close_px": 21100,
           "post_high": 23400,
           "peak_hm": "12:28",
           "post_low": 20850,
           "low_hm": "13:56",
           "max_ret_pct": 0.0,
           "min_ret_pct": 0.0,
-          "close_ret_pct": -2.1,
+          "close_ret_pct": -1.4,
           "strategy_net_pct": null,
           "exit_time": "",
           "exit_label": "",
@@ -692779,8 +692839,8 @@
           "pass_10pct_filter": false,
           "filter_tier": "TIER_5PCT",
           "filter_tier_label": "🛡️ 절벽타점 · ★2점",
-          "reason_line": "📡 [혼조 보합장] 5분기준선26절벽 대기 · 지정가 21,400원 미도달 미체결 (종가 20,950원, -2.1%)",
-          "bar_count": 306,
+          "reason_line": "📡 [전체 하락장] 5분기준선26절벽 대기 · 지정가 21,400원 미도달 미체결 (종가 21,100원, -1.4%)",
+          "bar_count": 308,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -695841,6 +695901,26 @@
               "v": 332,
               "kj": 22000,
               "e5": 21014
+            },
+            {
+              "hm": "14:06",
+              "o": 20950,
+              "h": 21300,
+              "l": 20950,
+              "c": 21150,
+              "v": 15286,
+              "kj": 22000,
+              "e5": 21081
+            },
+            {
+              "hm": "14:07",
+              "o": 21200,
+              "h": 21200,
+              "l": 21000,
+              "c": 21100,
+              "v": 1411,
+              "kj": 22000,
+              "e5": 21064
             }
           ]
         },
@@ -695849,7 +695929,7 @@
           "code": "211270",
           "name": "AP위성",
           "sent_rank_no": 0,
-          "regime": "혼조 보합장",
+          "regime": "전체 하락장",
           "setup": "S2선발대 분할대기",
           "upper_score": 4,
           "scout_used": true,
@@ -695865,14 +695945,14 @@
           "day_open": 10780,
           "day_high": 12890,
           "day_low": 10670,
-          "close_px": 12190,
+          "close_px": 12160,
           "post_high": 12890,
           "peak_hm": "09:12",
           "post_low": 11850,
           "low_hm": "09:08",
           "max_ret_pct": 0.0,
           "min_ret_pct": 0.0,
-          "close_ret_pct": 6.37,
+          "close_ret_pct": 6.11,
           "strategy_net_pct": null,
           "exit_time": "",
           "exit_label": "",
@@ -695885,8 +695965,8 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 S2 분할 · ★4점",
-          "reason_line": "📡 [혼조 보합장] S2선발대 분할대기 · 지정가 11,460원 미도달 미체결 (종가 12,190원, +6.4%)",
-          "bar_count": 306,
+          "reason_line": "📡 [전체 하락장] S2선발대 분할대기 · 지정가 11,460원 미도달 미체결 (종가 12,160원, +6.1%)",
+          "bar_count": 308,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -698944,9 +699024,29 @@
               "h": 12210,
               "l": 12180,
               "c": 12190,
-              "v": 6900,
+              "v": 7449,
               "kj": 12205,
               "e5": 12165
+            },
+            {
+              "hm": "14:06",
+              "o": 12190,
+              "h": 12190,
+              "l": 12150,
+              "c": 12150,
+              "v": 2313,
+              "kj": 12205,
+              "e5": 12152
+            },
+            {
+              "hm": "14:07",
+              "o": 12160,
+              "h": 12160,
+              "l": 12150,
+              "c": 12160,
+              "v": 28,
+              "kj": 12205,
+              "e5": 12155
             }
           ]
         }
