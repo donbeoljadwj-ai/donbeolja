@@ -10130,7 +10130,39 @@
           "🛡️08:50 예상체결 AM지지[-2%,+4.5%] 검증대기 · 2단익절(+3.5%절반/본절+0.40%/+6.5%)"
         ]
       },
-      "day_t_execution": null
+      "day_t_execution": {
+        "labeled": true,
+        "order_decision": "ALLOW_ENTRY",
+        "fill_status": "DAILY_2STAGE_PROXY",
+        "triggered": true,
+        "execution_mode": "DAILY_2STAGE_PROXY",
+        "state": "[ALLOW_ENTRY | DAILY_2STAGE_PROXY] 2단세후 -2.85% / 시가→종가세후 -0.47% (고가+9.79%, AM갭 -0.62%)",
+        "day_t_reg_surge_pct": 4.17,
+        "day_t_open": 4005.0,
+        "day_t_high": 4397.0,
+        "day_t_low": 3800.0,
+        "open_gap_vs_d1_reg_pct": 4.3,
+        "open_to_high_pct": 9.79,
+        "open_to_low_pct": -5.12,
+        "hit_open_plus_5pct": true,
+        "hit_5pct_from_open": true,
+        "hit_krx_upper_limit": false,
+        "open_to_close_gross_pct": -0.12,
+        "open_to_close_net_pct": -0.47,
+        "two_stage_net_pct": -2.85,
+        "res_1m": null,
+        "gap_vs_am_close_pct": -0.62,
+        "gross_am_to_close_pct": -0.74,
+        "net_am_to_close_pct": -1.09,
+        "accounting_am_close_to_day_t_close_net_pct": -1.09,
+        "peak_surge_pct": 14.51,
+        "realized_pct": -2.85,
+        "round_trip_cost_pct": 0.35,
+        "saved_loss_pct": 0.0,
+        "hit_5pct": false,
+        "hit_8pct": false,
+        "hit_10pct": false
+      }
     },
     {
       "rank": 2,
@@ -10218,7 +10250,39 @@
           "🛡️08:50 예상체결 AM지지[-2%,+4.5%] 검증대기 · 2단익절(+3.5%절반/본절+0.40%/+6.5%)"
         ]
       },
-      "day_t_execution": null
+      "day_t_execution": {
+        "labeled": true,
+        "order_decision": "ALLOW_ENTRY",
+        "fill_status": "DAILY_2STAGE_PROXY",
+        "triggered": true,
+        "execution_mode": "DAILY_2STAGE_PROXY",
+        "state": "[ALLOW_ENTRY | DAILY_2STAGE_PROXY] 2단세후 -2.85% / 시가→종가세후 -5.71% (고가+0.00%, AM갭 -3.59%)",
+        "day_t_reg_surge_pct": -4.64,
+        "day_t_open": 17170.0,
+        "day_t_high": 17170.0,
+        "day_t_low": 16140.0,
+        "open_gap_vs_d1_reg_pct": 0.76,
+        "open_to_high_pct": 0.0,
+        "open_to_low_pct": -6.0,
+        "hit_open_plus_5pct": false,
+        "hit_5pct_from_open": false,
+        "hit_krx_upper_limit": false,
+        "open_to_close_gross_pct": -5.36,
+        "open_to_close_net_pct": -5.71,
+        "two_stage_net_pct": -2.85,
+        "res_1m": null,
+        "gap_vs_am_close_pct": -3.59,
+        "gross_am_to_close_pct": -8.76,
+        "net_am_to_close_pct": -9.11,
+        "accounting_am_close_to_day_t_close_net_pct": -9.11,
+        "peak_surge_pct": 0.76,
+        "realized_pct": -2.85,
+        "round_trip_cost_pct": 0.35,
+        "saved_loss_pct": 0.0,
+        "hit_5pct": false,
+        "hit_8pct": false,
+        "hit_10pct": false
+      }
     }
   ]
 }
