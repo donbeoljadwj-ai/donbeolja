@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-22 15:42:16",
+  "updated_at": "2026-12-23 09:01:47",
   "cumulative_start_date": "2026-11-18",
-  "latest_date": "2026-12-22",
+  "latest_date": "2026-12-23",
   "cumulative": {
     "start_date": "2026-11-18",
-    "trading_days": 20,
-    "total_count": 59,
+    "trading_days": 21,
+    "total_count": 60,
     "success_count": 34,
     "hit_5pct_count": 27,
     "hit_3pct_count": 7,
-    "fail_count": 25,
-    "win_rate_pct": 57.6,
-    "hit_5pct_rate": 45.8,
+    "fail_count": 26,
+    "win_rate_pct": 56.7,
+    "hit_5pct_rate": 45.0,
     "algo5_count": 11,
     "algo5_hit5_count": 2,
     "algo10_count": 4,
@@ -180238,7 +180238,7 @@
           "entry_hm": "09:03",
           "entry_time_full": "2026-12-22 09:03:25",
           "entry_px": 14320,
-          "prev_close": 14000,
+          "prev_close": 14020,
           "tp3_px": 14750,
           "tp5_px": 15036,
           "day_open": 14000,
@@ -180267,8 +180267,8 @@
             "R7 5분선·기준선 정밀 밀착 미달 (5분선 -0.56%, 기준선 +0.88%)"
           ],
           "features_at_entry": {
-            "open_gap": 0.0,
-            "e_chg": 2.29,
+            "open_gap": -0.14,
+            "e_chg": 2.14,
             "e_vs_open": 2.29,
             "dd_hi": -1.51,
             "rng": 4.98,
@@ -183324,12 +183324,12 @@
               "v": 3572
             },
             {
-              "hm": "15:29",
+              "hm": "15:30",
               "o": 14110,
               "h": 14110,
               "l": 14110,
               "c": 14110,
-              "v": 4885
+              "v": 4851
             }
           ]
         },
@@ -183340,7 +183340,7 @@
           "entry_hm": "09:13",
           "entry_time_full": "2026-12-22 09:13:14",
           "entry_px": 3970,
-          "prev_close": 3885,
+          "prev_close": 3855,
           "tp3_px": 4089,
           "tp5_px": 4168,
           "day_open": 3895,
@@ -183372,8 +183372,8 @@
             "R3 첫 5분선·기준선 눌림 지지 미확인 (고점대비 -0.13%, 거래대금 19.8억)"
           ],
           "features_at_entry": {
-            "open_gap": 0.26,
-            "e_chg": 2.19,
+            "open_gap": 1.04,
+            "e_chg": 2.98,
             "e_vs_open": 1.93,
             "dd_hi": -0.13,
             "rng": 4.33,
@@ -183386,7 +183386,7 @@
             "v_pwr": 58.7,
             "est_strength": 119.4
           },
-          "bar_count": 381,
+          "bar_count": 380,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -186427,14 +186427,100 @@
               "l": 3910,
               "c": 3925,
               "v": 9036
+            }
+          ]
+        }
+      ]
+    },
+    "2026-12-23": {
+      "date": "2026-12-23",
+      "total_count": 1,
+      "success_count": 0,
+      "hit_5pct_count": 0,
+      "hit_3pct_count": 0,
+      "fail_count": 1,
+      "win_rate_pct": 0.0,
+      "hit_5pct_rate": 0.0,
+      "avg_peak_ret_pct": 2.47,
+      "algo5_count": 0,
+      "algo5_hit5_count": 0,
+      "algo10_count": 0,
+      "algo10_hit10_count": 0,
+      "items": [
+        {
+          "date": "2026-12-23",
+          "code": "160190",
+          "name": "하이젠알앤엠",
+          "entry_hm": "09:01",
+          "entry_time_full": "2026-12-23 09:01:39",
+          "entry_px": 30400,
+          "prev_close": 28150,
+          "tp3_px": 31312,
+          "tp5_px": 31920,
+          "day_open": 31100,
+          "day_high": 31400,
+          "day_low": 30300,
+          "close_px": 30350,
+          "post_high": 31150,
+          "peak_hm": "09:01",
+          "post_low": 30300,
+          "low_hm": "09:01",
+          "max_ret_pct": 2.47,
+          "min_ret_pct": -0.33,
+          "close_ret_pct": -0.16,
+          "hit_3pct_hm": null,
+          "hit_5pct_hm": null,
+          "status": "FAIL",
+          "status_label": "❌ 미달성(실패)",
+          "is_success": false,
+          "pass_5pct_filter": false,
+          "pass_10pct_filter": false,
+          "filter_tier": "FILTERED_OUT",
+          "filter_tier_label": "✂️ 5%미만 제거대상",
+          "drop_reasons_5pct": [
+            "R1 추세·과열 이탈 (전일대비 +7.99%, 시가대비 -2.25%)",
+            "R2 5분선·5분기준선 이격 불량 (5분선 +0.16%, 기준선 -1.46% — 눌림 미확인 추격/붕괴)",
+            "R3 첫 5분선·기준선 눌림 지지 미확인 (고점대비 -3.18%, 거래대금 3.8억)",
+            "R4 매수체결 열위 (양봉비중 0.0%)"
+          ],
+          "drop_reasons_10pct": [
+            "R1 추세·과열 이탈 (전일대비 +7.99%, 시가대비 -2.25%)",
+            "R2 5분선·5분기준선 이격 불량 (5분선 +0.16%, 기준선 -1.46% — 눌림 미확인 추격/붕괴)",
+            "R3 첫 5분선·기준선 눌림 지지 미확인 (고점대비 -3.18%, 거래대금 3.8억)",
+            "R4 매수체결 열위 (양봉비중 0.0%)"
+          ],
+          "features_at_entry": {
+            "open_gap": 10.48,
+            "e_chg": 7.99,
+            "e_vs_open": -2.25,
+            "dd_hi": -3.18,
+            "rng": 3.63,
+            "pos_rng": 9.1,
+            "cum_val_b": 3.78,
+            "val_pm": 1.89,
+            "d_vwap": -0.86,
+            "d_kijun": -1.46,
+            "d_ema5": 0.16,
+            "v_pwr": 0.0,
+            "est_strength": 30.0
+          },
+          "bar_count": 2,
+          "bars_1m": [
+            {
+              "hm": "09:00",
+              "o": 31100,
+              "h": 31400,
+              "l": 30850,
+              "c": 30900,
+              "v": 7020
             },
             {
-              "hm": "15:29",
-              "o": 3925,
-              "h": 3925,
-              "l": 3925,
-              "c": 3925,
-              "v": 20328
+              "hm": "09:01",
+              "o": 30900,
+              "h": 31150,
+              "l": 30300,
+              "c": 30350,
+              "v": 5314
             }
           ]
         }
