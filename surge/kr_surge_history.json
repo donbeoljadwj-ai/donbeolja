@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 10:01:29",
+  "updated_at": "2026-12-24 10:02:32",
   "cumulative_start_date": "2026-11-11",
   "latest_date": "2026-12-24",
   "cumulative": {
@@ -691156,7 +691156,7 @@
     },
     "2026-12-24": {
       "date": "2026-12-24",
-      "regime": "강세 상승장",
+      "regime": "혼조 보합장",
       "card_count": 3,
       "wait_count": 2,
       "total_count": 1,
@@ -691166,7 +691166,7 @@
       "fail_count": 0,
       "win_rate_pct": 100.0,
       "hit_5pct_rate": 100.0,
-      "avg_peak_ret_pct": 7.81,
+      "avg_peak_ret_pct": 8.14,
       "strategy_net_sum_pct": 1.47,
       "algo5_count": 1,
       "algo5_hit5_count": 1,
@@ -691178,7 +691178,7 @@
           "code": "027360",
           "name": "아주IB투자",
           "sent_rank_no": 0,
-          "regime": "강세 상승장",
+          "regime": "혼조 보합장",
           "setup": "5분기준선26절벽 첫터치(100%)",
           "upper_score": 3,
           "scout_used": false,
@@ -691192,16 +691192,16 @@
           "tp3_px": 4681,
           "tp5_px": 4772,
           "day_open": 4330,
-          "day_high": 4900,
+          "day_high": 4915,
           "day_low": 4320,
-          "close_px": 4885,
-          "post_high": 4900,
-          "peak_hm": "10:00",
+          "close_px": 4875,
+          "post_high": 4915,
+          "peak_hm": "10:01",
           "post_low": 4505,
           "low_hm": "09:28",
-          "max_ret_pct": 7.81,
+          "max_ret_pct": 8.14,
           "min_ret_pct": -0.88,
-          "close_ret_pct": 7.48,
+          "close_ret_pct": 7.26,
           "strategy_net_pct": 1.47,
           "exit_time": "09:27",
           "exit_label": "래칫·본절보호",
@@ -691214,8 +691214,8 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 대장주 ★3점",
-          "reason_line": "⚡ [강세 상승장] 5분기준선26절벽 첫터치(100%) · 09:27 래칫·본절보호 확정 (전략 세후 +1.47%)",
-          "bar_count": 62,
+          "reason_line": "⚡ [혼조 보합장] 5분기준선26절벽 첫터치(100%) · 09:27 래칫·본절보호 확정 (전략 세후 +1.47%)",
+          "bar_count": 63,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -691830,12 +691830,22 @@
             {
               "hm": "10:01",
               "o": 4895,
-              "h": 4895,
+              "h": 4915,
               "l": 4875,
-              "c": 4885,
-              "v": 184796,
-              "kj": 4610,
-              "e5": 4735
+              "c": 4890,
+              "v": 614862,
+              "kj": 4618,
+              "e5": 4737
+            },
+            {
+              "hm": "10:02",
+              "o": 4895,
+              "h": 4900,
+              "l": 4855,
+              "c": 4875,
+              "v": 178919,
+              "kj": 4618,
+              "e5": 4732
             }
           ]
         },
@@ -691844,7 +691854,7 @@
           "code": "003010",
           "name": "혜인",
           "sent_rank_no": 0,
-          "regime": "강세 상승장",
+          "regime": "혼조 보합장",
           "setup": "5분기준선26절벽 대기",
           "upper_score": 3,
           "scout_used": false,
@@ -691860,14 +691870,14 @@
           "day_open": 6940,
           "day_high": 7790,
           "day_low": 6940,
-          "close_px": 7300,
+          "close_px": 7340,
           "post_high": 7790,
           "peak_hm": "09:10",
           "post_low": 7270,
           "low_hm": "09:55",
           "max_ret_pct": 0.0,
           "min_ret_pct": 0.0,
-          "close_ret_pct": -1.08,
+          "close_ret_pct": -0.54,
           "strategy_net_pct": null,
           "exit_time": "",
           "exit_label": "",
@@ -691880,8 +691890,8 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 대장주 ★3점",
-          "reason_line": "📡 [강세 상승장] 5분기준선26절벽 대기 · 지정가 7,380원 미도달 미체결 (종가 7,300원, -1.1%)",
-          "bar_count": 62,
+          "reason_line": "📡 [혼조 보합장] 5분기준선26절벽 대기 · 지정가 7,380원 미도달 미체결 (종가 7,340원, -0.5%)",
+          "bar_count": 63,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -692496,12 +692506,22 @@
             {
               "hm": "10:01",
               "o": 7310,
-              "h": 7310,
+              "h": 7340,
               "l": 7290,
               "c": 7300,
-              "v": 962,
+              "v": 1319,
               "kj": 7365,
               "e5": 7330
+            },
+            {
+              "hm": "10:02",
+              "o": 7300,
+              "h": 7340,
+              "l": 7300,
+              "c": 7340,
+              "v": 878,
+              "kj": 7365,
+              "e5": 7344
             }
           ]
         },
@@ -692510,7 +692530,7 @@
           "code": "126640",
           "name": "화신정공",
           "sent_rank_no": 0,
-          "regime": "강세 상승장",
+          "regime": "혼조 보합장",
           "setup": "S2선발대 분할대기",
           "upper_score": 4,
           "scout_used": true,
@@ -692526,14 +692546,14 @@
           "day_open": 3890,
           "day_high": 4550,
           "day_low": 3845,
-          "close_px": 4230,
+          "close_px": 4260,
           "post_high": 4550,
           "peak_hm": "09:29",
           "post_low": 4215,
           "low_hm": "09:58",
           "max_ret_pct": 0.0,
           "min_ret_pct": 0.0,
-          "close_ret_pct": -1.74,
+          "close_ret_pct": -1.05,
           "strategy_net_pct": null,
           "exit_time": "",
           "exit_label": "",
@@ -692546,8 +692566,8 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 S2 분할 · ★4점",
-          "reason_line": "📡 [강세 상승장] S2선발대 분할대기 · 지정가 4,305원 미도달 미체결 (종가 4,230원, -1.7%)",
-          "bar_count": 62,
+          "reason_line": "📡 [혼조 보합장] S2선발대 분할대기 · 지정가 4,305원 미도달 미체결 (종가 4,260원, -1.1%)",
+          "bar_count": 63,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -693162,12 +693182,22 @@
             {
               "hm": "10:01",
               "o": 4230,
-              "h": 4245,
+              "h": 4250,
               "l": 4225,
-              "c": 4230,
-              "v": 23876,
+              "c": 4245,
+              "v": 44072,
               "kj": 4198,
-              "e5": 4257
+              "e5": 4262
+            },
+            {
+              "hm": "10:02",
+              "o": 4245,
+              "h": 4260,
+              "l": 4245,
+              "c": 4260,
+              "v": 26349,
+              "kj": 4198,
+              "e5": 4267
             }
           ]
         }
