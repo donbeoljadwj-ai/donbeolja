@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-28 15:36:50",
+  "updated_at": "2026-12-28 20:13:23",
   "active_version": "v1.9-FROZEN",
   "frozen_winrate_gate": {
     "track": "v1",
     "engine_version": "v1.9-FROZEN",
     "engine_sha256": "a42c86dcaae6e937",
     "preopen_logged_days": 28,
-    "settled_preopen_days": 27,
+    "settled_preopen_days": 28,
     "min_required_days": 30,
     "win_rate_display_allowed": false,
-    "status_badge": "엔진 동결 전진검증 누적 중 (27/30일 · 30거래일 미만 승률 미표시)"
+    "status_badge": "엔진 동결 전진검증 누적 중 (28/30일 · 30거래일 미만 승률 미표시)"
   },
   "backtest_discipline_guard": {
     "track": "V1",
@@ -20,15 +20,15 @@
     "stage_badge": "🛑 CIRCUIT HALT (HALT_MAX_LOSS_EXCEEDED (29.22% >= 20.0%))",
     "live_trading_allowed": false,
     "max_position_alloc_pct": 0.0,
-    "settled_forward_days": 27,
+    "settled_forward_days": 28,
     "min_incubation_days": 30,
     "empirical_win_rate": 0.5,
-    "empirical_payoff_ratio": 1.154,
-    "empirical_mean_ev_pct": 0.388,
+    "empirical_payoff_ratio": 1.185,
+    "empirical_mean_ev_pct": 0.464,
     "drawdown_state": {
       "evaluated_sessions": 60,
-      "simple_cum_return_pct": 23.29,
-      "sized_cum_return_pct": 4.15,
+      "simple_cum_return_pct": 27.84,
+      "sized_cum_return_pct": 5.1,
       "raw_100pct_mdd_pct": 36.93,
       "raw_100pct_current_dd_pct": 29.22,
       "account_mdd_pct": 8.43,
@@ -68,8 +68,8 @@
       "rank1_hit5_daily_rate_pct": 58.3,
       "rank1_net_wins": 30,
       "rank1_net_win_rate_pct": 50.0,
-      "rank1_mean_net_pct": 0.39,
-      "rank1_cum_net_pct": 23.29
+      "rank1_mean_net_pct": 0.46,
+      "rank1_cum_net_pct": 27.84
     },
     "v1_after_v20_gap_and_2stage_rank1": {
       "all_recommended_days": 60,
@@ -81,8 +81,8 @@
       "rank1_hit5_daily_rate_pct": 44.4,
       "rank1_net_wins": 13,
       "rank1_net_win_rate_pct": 36.1,
-      "rank1_mean_net_pct": -0.27,
-      "rank1_cum_net_pct": -16.25
+      "rank1_mean_net_pct": -0.24,
+      "rank1_cum_net_pct": -14.22
     },
     "v19_last10_summary": {
       "days": 10,
@@ -108,7 +108,7 @@
       "after_v19_rank1": {
         "name": "성호전자",
         "code": "043260",
-        "atr20_pct": 7.87,
+        "atr20_pct": 7.886,
         "score": 0.0,
         "open_gap_pct": -2.56,
         "o2h_pct": 6.94,
@@ -118,7 +118,7 @@
       "after_v20_rank1": {
         "name": "성호전자",
         "code": "043260",
-        "atr20_pct": 7.87,
+        "atr20_pct": 7.886,
         "score": 0.0,
         "gap_band_ok": false,
         "open_gap_pct": -2.56,
@@ -140,7 +140,7 @@
       "after_v19_rank1": {
         "name": "디아이",
         "code": "003160",
-        "atr20_pct": 7.943,
+        "atr20_pct": 7.96,
         "score": 0.0,
         "open_gap_pct": -3.06,
         "o2h_pct": 6.55,
@@ -150,7 +150,7 @@
       "after_v20_rank1": {
         "name": "디아이",
         "code": "003160",
-        "atr20_pct": 7.943,
+        "atr20_pct": 7.96,
         "score": 0.0,
         "gap_band_ok": false,
         "open_gap_pct": -3.06,
@@ -170,25 +170,25 @@
         "hit_5pct_daily": true
       },
       "after_v19_rank1": {
-        "name": "심텍",
-        "code": "222800",
-        "atr20_pct": 14.381,
-        "score": 99.8,
-        "open_gap_pct": 1.53,
-        "o2h_pct": 5.67,
-        "o2c_net_pct": 0.92,
+        "name": "아이비젼웍스",
+        "code": "469750",
+        "atr20_pct": 11.672,
+        "score": 93.54,
+        "open_gap_pct": 1.93,
+        "o2h_pct": 5.86,
+        "o2c_net_pct": 4.99,
         "hit_5pct_daily": true
       },
       "after_v20_rank1": {
-        "name": "심텍",
-        "code": "222800",
-        "atr20_pct": 14.381,
-        "score": 99.8,
+        "name": "아이비젼웍스",
+        "code": "469750",
+        "atr20_pct": 11.672,
+        "score": 93.54,
         "gap_band_ok": true,
-        "open_gap_pct": 1.53,
-        "o2h_pct": 5.67,
-        "o2c_net_pct": 0.92,
-        "two_stage_net_pct": 2.04,
+        "open_gap_pct": 1.93,
+        "o2h_pct": 5.86,
+        "o2c_net_pct": 4.99,
+        "two_stage_net_pct": 4.07,
         "hit_35pct_daily": true,
         "hit_5pct_daily": true
       }
@@ -204,7 +204,7 @@
       "after_v19_rank1": {
         "name": "아톤",
         "code": "158430",
-        "atr20_pct": 15.825,
+        "atr20_pct": 16.624,
         "score": 99.8,
         "open_gap_pct": -2.1,
         "o2h_pct": 3.43,
@@ -214,7 +214,7 @@
       "after_v20_rank1": {
         "name": "아톤",
         "code": "158430",
-        "atr20_pct": 15.825,
+        "atr20_pct": 16.624,
         "score": 99.8,
         "gap_band_ok": true,
         "open_gap_pct": -2.1,
@@ -234,24 +234,24 @@
         "hit_5pct_daily": true
       },
       "after_v19_rank1": {
-        "name": "삼성전기",
-        "code": "009150",
-        "atr20_pct": 6.921,
-        "score": 70.79,
-        "open_gap_pct": 0.31,
-        "o2h_pct": 0.5,
-        "o2c_net_pct": -4.44,
+        "name": "LG전자",
+        "code": "066570",
+        "atr20_pct": 9.613,
+        "score": 83.42,
+        "open_gap_pct": -0.48,
+        "o2h_pct": 0.24,
+        "o2c_net_pct": -3.96,
         "hit_5pct_daily": false
       },
       "after_v20_rank1": {
-        "name": "삼성전기",
-        "code": "009150",
-        "atr20_pct": 6.921,
-        "score": 70.79,
+        "name": "LG전자",
+        "code": "066570",
+        "atr20_pct": 9.613,
+        "score": 83.42,
         "gap_band_ok": true,
-        "open_gap_pct": 0.31,
-        "o2h_pct": 0.5,
-        "o2c_net_pct": -4.44,
+        "open_gap_pct": -0.48,
+        "o2h_pct": 0.24,
+        "o2c_net_pct": -3.96,
         "two_stage_net_pct": -2.85,
         "hit_35pct_daily": false,
         "hit_5pct_daily": false
@@ -268,8 +268,8 @@
       "after_v19_rank1": {
         "name": "한빛레이저",
         "code": "452190",
-        "atr20_pct": 8.122,
-        "score": 80.43,
+        "atr20_pct": 8.149,
+        "score": 80.57,
         "open_gap_pct": 1.11,
         "o2h_pct": 5.66,
         "o2c_net_pct": -2.39,
@@ -278,8 +278,8 @@
       "after_v20_rank1": {
         "name": "한빛레이저",
         "code": "452190",
-        "atr20_pct": 8.122,
-        "score": 80.43,
+        "atr20_pct": 8.149,
+        "score": 80.57,
         "gap_band_ok": true,
         "open_gap_pct": 1.11,
         "o2h_pct": 5.66,
@@ -300,7 +300,7 @@
       "after_v19_rank1": {
         "name": "라온시큐어",
         "code": "042510",
-        "atr20_pct": 17.104,
+        "atr20_pct": 17.113,
         "score": 99.8,
         "open_gap_pct": -4.42,
         "o2h_pct": 26.22,
@@ -310,7 +310,7 @@
       "after_v20_rank1": {
         "name": "라온시큐어",
         "code": "042510",
-        "atr20_pct": 17.104,
+        "atr20_pct": 17.113,
         "score": 99.8,
         "gap_band_ok": false,
         "open_gap_pct": -4.42,
@@ -364,8 +364,8 @@
       "after_v19_rank1": {
         "name": "동양고속",
         "code": "084670",
-        "atr20_pct": 9.14,
-        "score": 83.51,
+        "atr20_pct": 9.203,
+        "score": 83.83,
         "open_gap_pct": 4.05,
         "o2h_pct": 9.16,
         "o2c_net_pct": -9.63,
@@ -374,8 +374,8 @@
       "after_v20_rank1": {
         "name": "동양고속",
         "code": "084670",
-        "atr20_pct": 9.14,
-        "score": 83.51,
+        "atr20_pct": 9.203,
+        "score": 83.83,
         "gap_band_ok": false,
         "open_gap_pct": 4.05,
         "o2h_pct": 9.16,
@@ -492,8 +492,8 @@
       "after_v19_rank1": {
         "name": "TS트릴리온",
         "code": "317240",
-        "atr20_pct": 10.167,
-        "score": 86.9,
+        "atr20_pct": 10.292,
+        "score": 87.53,
         "open_gap_pct": 4.89,
         "o2h_pct": 9.03,
         "o2c_net_pct": 1.03,
@@ -502,8 +502,8 @@
       "after_v20_rank1": {
         "name": "TS트릴리온",
         "code": "317240",
-        "atr20_pct": 10.167,
-        "score": 86.9,
+        "atr20_pct": 10.292,
+        "score": 87.53,
         "gap_band_ok": false,
         "open_gap_pct": 4.89,
         "o2h_pct": 9.03,
