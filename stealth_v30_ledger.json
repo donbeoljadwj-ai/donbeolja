@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-29 20:26:00",
+  "updated_at": "2026-12-29 23:25:11",
   "active_version": "v3.4-FROZEN (sha256:a4ba391a9334b0ba)",
   "strategy_title": "GEMINI ENDGAME v3.4-FROZEN (전야 AM +1.5~+9.0% 과열차단 + AM종가<VWAP 눌림우위 + 08:50 AM지지게이트[-2.0%,+4.5%] + 2단계 분할청산[+3.5% 반익·+0.4% 본절락인/+6.5%] · Top 2 집중)",
-  "upcoming_target_date": "2026-12-29",
-  "upcoming_status": "엔진 동결 전진검증 누적 중 (0/30일 · 30거래일 미만 승률 미표시)",
-  "am_archive_missing_cash_skip": false,
+  "upcoming_target_date": "2026-12-30",
+  "upcoming_status": "CASH_SKIP_AM_MISSING",
+  "am_archive_missing_cash_skip": true,
   "scorecard": {
     "model_version": "v3.4-FROZEN",
     "model_freeze_date": "2026-11-14 (Upgraded v3.4-FROZEN: AM<=9.0% Cap + 08:50 AM Support Gate + 2-Stage +3.5%/BE/+6.5% Exit)",
@@ -11440,12 +11440,10 @@
           "hit_10pct": false
         }
       }
-    ]
+    ],
+    "2026-12-29->2026-12-30": []
   },
-  "upcoming_v30_stealth_top2": [
-    "[ALLOW_ENTRY] 1위 빅텍(065450) | D-1정규 +0.52%(2,885원) ➜ 20:00 AM 3,110원(AM +7.80% [<=9%통과], VWAP이격 -4.91%, 315.7억, 윗꼬리 10.76%) | v3.4 Logit -0.040 (08:50 AM지지 -2.0%~+4.5% 통과 시 시가진입)",
-    "[ALLOW_ENTRY] 2위 흥구석유(024060) | D-1정규 +3.17%(9,750원) ➜ 20:00 AM 10,560원(AM +8.31% [<=9%통과], VWAP이격 -5.00%, 552.7억, 윗꼬리 8.41%) | v3.4 Logit -0.098 (08:50 AM지지 -2.0%~+4.5% 통과 시 시가진입)"
-  ],
+  "upcoming_v30_stealth_top2": [],
   "days": {
     "2026-10-23": {
       "d1_select_date": "2026-10-22",
