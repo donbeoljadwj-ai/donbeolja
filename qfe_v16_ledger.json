@@ -1,48 +1,48 @@
 {
-  "updated_at": "2026-12-28 23:14:01",
-  "evaluated_days": 58,
+  "updated_at": "2026-12-29 20:20:26",
+  "evaluated_days": 59,
   "four_version_scorecard": {
     "v1.2_Main (ARGON v4)": {
-      "rank1_win_rate_pct": 39.7,
-      "rank1_cum_return_pct": -57.75,
-      "top2_win_rate_pct": 40.5,
-      "top2_cum_return_pct": -46.71,
-      "top3_cum_return_pct": -46.59,
-      "top2_stop_losses": 56
+      "rank1_win_rate_pct": 39.0,
+      "rank1_cum_return_pct": -60.6,
+      "top2_win_rate_pct": 40.7,
+      "top2_cum_return_pct": -45.81,
+      "top3_cum_return_pct": -45.46,
+      "top2_stop_losses": 57
     },
     "v1.4_TA (TradingAgents Edition)": {
-      "rank1_win_rate_pct": 37.9,
-      "rank1_cum_return_pct": -67.16,
-      "top2_win_rate_pct": 37.9,
-      "top2_cum_return_pct": -57.12
+      "rank1_win_rate_pct": 39.0,
+      "rank1_cum_return_pct": -62.51,
+      "top2_win_rate_pct": 39.0,
+      "top2_cum_return_pct": -53.99
     },
     "v1.5_DT_MCv2 (TimeMachine + MC10K + ORB)": {
-      "rank1_win_rate_pct": 55.3,
-      "rank1_cum_return_pct": 60.71,
+      "rank1_win_rate_pct": 54.2,
+      "rank1_cum_return_pct": 58.21,
       "top2_win_rate_pct": 49.5,
-      "top2_cum_return_pct": 38.75,
-      "top3_cum_return_pct": 40.29,
-      "top2_stop_losses": 45,
+      "top2_cum_return_pct": 40.92,
+      "top3_cum_return_pct": 42.09,
+      "top2_stop_losses": 46,
       "expired_saved_stop_losses_count": 36,
       "expired_saved_loss_pct": 213.47
     },
     "v1.6_QFE_SelectionOnly (VolumeProfile VAH/VPIN + k-NN + Heston-Merton MC)": {
-      "rank1_win_rate_pct": 36.2,
-      "rank1_hit5_rate_pct": 48.3,
-      "rank1_cum_return_pct": -53.4,
-      "top2_win_rate_pct": 37.1,
-      "top2_cum_return_pct": -74.14,
-      "top3_cum_return_pct": -42.06,
+      "rank1_win_rate_pct": 37.3,
+      "rank1_hit5_rate_pct": 49.2,
+      "rank1_cum_return_pct": -48.75,
+      "top2_win_rate_pct": 38.1,
+      "top2_cum_return_pct": -71.02,
+      "top3_cum_return_pct": -40.93,
       "top2_stop_losses": 58
     },
     "v1.6_QFE_Full (VolumeProfile VAH/VPIN + k-NN + Heston-Merton MC + VAL/ORB Filter)": {
-      "rank1_win_rate_pct": 41.5,
-      "rank1_hit5_rate_pct": 52.8,
-      "rank1_triggered_days": 53,
-      "rank1_cum_return_pct": 25.18,
-      "top2_win_rate_pct": 46.7,
-      "top2_cum_return_pct": 32.51,
-      "top3_cum_return_pct": 51.15,
+      "rank1_win_rate_pct": 42.6,
+      "rank1_hit5_rate_pct": 53.7,
+      "rank1_triggered_days": 54,
+      "rank1_cum_return_pct": 32.68,
+      "top2_win_rate_pct": 47.9,
+      "top2_cum_return_pct": 36.94,
+      "top3_cum_return_pct": 53.26,
       "top2_stop_losses": 47,
       "filtered_saved_stop_losses_count": 24,
       "filtered_saved_loss_pct": 134.54
@@ -1534,6 +1534,30 @@
         "raw_realized_pct": 4.65,
         "exec_state": "TRIGGERED (ORB +1.25% 돌파체결)",
         "exec_realized_pct": 4.4
+      }
+    },
+    "2026-12-29": {
+      "qfe_rank1": {
+        "name": "유니온",
+        "code": "000910",
+        "qfe_score": 73.5,
+        "v4_score": 77.1,
+        "notes": [],
+        "p_target": 27.9,
+        "ev_pct": 0.05,
+        "knn_win_rate": 13.7,
+        "high_pct": 10.21,
+        "raw_realized_pct": 4.65,
+        "exec_state": "TRIGGERED (TICK_UP +0.25% 돌파체결)",
+        "exec_realized_pct": 7.5
+      },
+      "qfe_rank2": {
+        "name": "쿠콘",
+        "code": "294570",
+        "qfe_score": 73.4,
+        "raw_realized_pct": 1.6,
+        "exec_state": "TRIGGERED (ORB +1.25% 돌파체결)",
+        "exec_realized_pct": 1.35
       }
     }
   }
