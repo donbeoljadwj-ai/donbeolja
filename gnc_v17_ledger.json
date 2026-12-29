@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-29 15:28:47",
+  "updated_at": "2026-12-29 20:13:53",
   "active_version": "v1.9-FROZEN",
   "frozen_winrate_gate": {
     "track": "v1",
     "engine_version": "v1.9-FROZEN",
     "engine_sha256": "a42c86dcaae6e937",
     "preopen_logged_days": 29,
-    "settled_preopen_days": 28,
+    "settled_preopen_days": 29,
     "min_required_days": 30,
     "win_rate_display_allowed": false,
-    "status_badge": "엔진 동결 전진검증 누적 중 (28/30일 · 30거래일 미만 승률 미표시)"
+    "status_badge": "엔진 동결 전진검증 누적 중 (29/30일 · 30거래일 미만 승률 미표시)"
   },
   "backtest_discipline_guard": {
     "track": "V1",
@@ -17,72 +17,72 @@
     "hypothesis_id": "KRX-V19-ATR20-AM-PULLBACK",
     "hypothesis_owner": "HUMAN_DOMAIN_HYPOTHESIS",
     "stage": "CIRCUIT_BREAKER_HALT",
-    "stage_badge": "🛑 CIRCUIT HALT (HALT_MAX_LOSS_EXCEEDED (29.22% >= 20.0%))",
+    "stage_badge": "🛑 CIRCUIT HALT (HALT_MAX_LOSS_EXCEEDED (30.70% >= 20.0%))",
     "live_trading_allowed": false,
     "max_position_alloc_pct": 0.0,
-    "settled_forward_days": 28,
+    "settled_forward_days": 29,
     "min_incubation_days": 30,
-    "empirical_win_rate": 0.5167,
-    "empirical_payoff_ratio": 1.22,
-    "empirical_mean_ev_pct": 0.698,
+    "empirical_win_rate": 0.5082,
+    "empirical_payoff_ratio": 1.208,
+    "empirical_mean_ev_pct": 0.605,
     "drawdown_state": {
-      "evaluated_sessions": 60,
-      "simple_cum_return_pct": 41.89,
-      "sized_cum_return_pct": 8.1,
+      "evaluated_sessions": 61,
+      "simple_cum_return_pct": 36.93,
+      "sized_cum_return_pct": 7.02,
       "raw_100pct_mdd_pct": 36.93,
-      "raw_100pct_current_dd_pct": 29.22,
+      "raw_100pct_current_dd_pct": 30.7,
       "account_mdd_pct": 8.43,
-      "account_current_dd_pct": 5.62,
-      "current_underwater_days": 30,
-      "max_underwater_days": 30,
+      "account_current_dd_pct": 6.02,
+      "current_underwater_days": 31,
+      "max_underwater_days": 31,
       "max_loss_limit_pct": 20.0,
       "max_underwater_limit_days": 60,
       "circuit_breaker_tripped": true,
       "underwater_warning": true,
-      "circuit_status": "HALT_MAX_LOSS_EXCEEDED (29.22% >= 20.0%)"
+      "circuit_status": "HALT_MAX_LOSS_EXCEEDED (30.70% >= 20.0%)"
     }
   },
-  "evaluated_days": 60,
+  "evaluated_days": 61,
   "honest_regular_bar_comparison": {
     "definition": "확정 KRX 정규장 일봉(09:00~15:30) · 왕복비용 0.35% 차감",
     "v1_before_original_rank1": {
-      "all_recommended_days": 60,
-      "active_traded_days": 60,
+      "all_recommended_days": 61,
+      "active_traded_days": 61,
       "round_trip_cost_pct": 0.35,
-      "rank1_hit35_count": 32,
-      "rank1_hit35_rate_pct": 53.3,
+      "rank1_hit35_count": 33,
+      "rank1_hit35_rate_pct": 54.1,
       "rank1_hit5_daily_count": 28,
-      "rank1_hit5_daily_rate_pct": 46.7,
+      "rank1_hit5_daily_rate_pct": 45.9,
       "rank1_net_wins": 24,
-      "rank1_net_win_rate_pct": 40.0,
-      "rank1_mean_net_pct": -0.71,
-      "rank1_cum_net_pct": -42.43
+      "rank1_net_win_rate_pct": 39.3,
+      "rank1_mean_net_pct": -0.73,
+      "rank1_cum_net_pct": -44.52
     },
     "v1_after_v19_atr_clean_rank1": {
-      "all_recommended_days": 60,
-      "active_traded_days": 60,
+      "all_recommended_days": 61,
+      "active_traded_days": 61,
       "round_trip_cost_pct": 0.35,
-      "rank1_hit35_count": 42,
-      "rank1_hit35_rate_pct": 70.0,
+      "rank1_hit35_count": 43,
+      "rank1_hit35_rate_pct": 70.5,
       "rank1_hit5_daily_count": 36,
-      "rank1_hit5_daily_rate_pct": 60.0,
+      "rank1_hit5_daily_rate_pct": 59.0,
       "rank1_net_wins": 31,
-      "rank1_net_win_rate_pct": 51.7,
-      "rank1_mean_net_pct": 0.7,
-      "rank1_cum_net_pct": 41.89
+      "rank1_net_win_rate_pct": 50.8,
+      "rank1_mean_net_pct": 0.61,
+      "rank1_cum_net_pct": 36.93
     },
     "v1_after_v20_gap_and_2stage_rank1": {
-      "all_recommended_days": 60,
-      "active_traded_days": 36,
+      "all_recommended_days": 61,
+      "active_traded_days": 37,
       "round_trip_cost_pct": 0.35,
       "rank1_hit35_count": 23,
-      "rank1_hit35_rate_pct": 63.9,
-      "rank1_hit5_daily_count": 18,
-      "rank1_hit5_daily_rate_pct": 50.0,
+      "rank1_hit35_rate_pct": 62.2,
+      "rank1_hit5_daily_count": 17,
+      "rank1_hit5_daily_rate_pct": 45.9,
       "rank1_net_wins": 14,
-      "rank1_net_win_rate_pct": 38.9,
-      "rank1_mean_net_pct": -0.1,
-      "rank1_cum_net_pct": -6.14
+      "rank1_net_win_rate_pct": 37.8,
+      "rank1_mean_net_pct": -0.16,
+      "rank1_cum_net_pct": -9.57
     },
     "v19_last10_summary": {
       "days": 10,
@@ -90,8 +90,8 @@
       "win_rate_pct": 50.0,
       "hit5_count": 4,
       "hit5_rate_pct": 40.0,
-      "cum_net_pct": -2.29,
-      "mean_net_pct": -0.23
+      "cum_net_pct": -2.83,
+      "mean_net_pct": -0.28
     },
     "note": "v1.9-FROZEN (ATR20 클린 엔진) 기준으로 즉시 복원 완료."
   },
@@ -108,7 +108,7 @@
       "after_v19_rank1": {
         "name": "성호전자",
         "code": "043260",
-        "atr20_pct": 7.662,
+        "atr20_pct": 7.691,
         "score": 0.0,
         "open_gap_pct": -2.56,
         "o2h_pct": 6.94,
@@ -118,7 +118,7 @@
       "after_v20_rank1": {
         "name": "성호전자",
         "code": "043260",
-        "atr20_pct": 7.662,
+        "atr20_pct": 7.691,
         "score": 0.0,
         "gap_band_ok": false,
         "open_gap_pct": -2.56,
@@ -170,25 +170,25 @@
         "hit_5pct_daily": true
       },
       "after_v19_rank1": {
-        "name": "코리아써키트",
-        "code": "007810",
-        "atr20_pct": 15.386,
-        "score": 99.8,
+        "name": "아이비젼웍스",
+        "code": "469750",
+        "atr20_pct": 10.62,
+        "score": 88.28,
         "open_gap_pct": 1.93,
-        "o2h_pct": 6.51,
-        "o2c_net_pct": 4.62,
+        "o2h_pct": 5.86,
+        "o2c_net_pct": 4.99,
         "hit_5pct_daily": true
       },
       "after_v20_rank1": {
-        "name": "코리아써키트",
-        "code": "007810",
-        "atr20_pct": 15.386,
-        "score": 99.8,
+        "name": "아이비젼웍스",
+        "code": "469750",
+        "atr20_pct": 10.62,
+        "score": 88.28,
         "gap_band_ok": true,
         "open_gap_pct": 1.93,
-        "o2h_pct": 6.51,
-        "o2c_net_pct": 4.62,
-        "two_stage_net_pct": 4.65,
+        "o2h_pct": 5.86,
+        "o2c_net_pct": 4.99,
+        "two_stage_net_pct": 4.07,
         "hit_35pct_daily": true,
         "hit_5pct_daily": true
       }
@@ -204,7 +204,7 @@
       "after_v19_rank1": {
         "name": "아톤",
         "code": "158430",
-        "atr20_pct": 15.284,
+        "atr20_pct": 17.19,
         "score": 99.8,
         "open_gap_pct": -2.1,
         "o2h_pct": 3.43,
@@ -214,7 +214,7 @@
       "after_v20_rank1": {
         "name": "아톤",
         "code": "158430",
-        "atr20_pct": 15.284,
+        "atr20_pct": 17.19,
         "score": 99.8,
         "gap_band_ok": true,
         "open_gap_pct": -2.1,
@@ -332,7 +332,7 @@
       "after_v19_rank1": {
         "name": "안랩",
         "code": "053800",
-        "atr20_pct": 16.919,
+        "atr20_pct": 30.449,
         "score": 99.8,
         "open_gap_pct": -2.51,
         "o2h_pct": 8.9,
@@ -342,7 +342,7 @@
       "after_v20_rank1": {
         "name": "안랩",
         "code": "053800",
-        "atr20_pct": 16.919,
+        "atr20_pct": 30.449,
         "score": 99.8,
         "gap_band_ok": false,
         "open_gap_pct": -2.51,
@@ -362,26 +362,26 @@
         "hit_5pct_daily": true
       },
       "after_v19_rank1": {
-        "name": "HT로보틱스",
-        "code": "396300",
-        "atr20_pct": 14.301,
-        "score": 99.8,
-        "open_gap_pct": -2.49,
-        "o2h_pct": 14.47,
-        "o2c_net_pct": 1.07,
+        "name": "동양고속",
+        "code": "084670",
+        "atr20_pct": 9.063,
+        "score": 83.13,
+        "open_gap_pct": 4.05,
+        "o2h_pct": 9.16,
+        "o2c_net_pct": -9.63,
         "hit_5pct_daily": true
       },
       "after_v20_rank1": {
-        "name": "HT로보틱스",
-        "code": "396300",
-        "atr20_pct": 14.301,
-        "score": 99.8,
-        "gap_band_ok": true,
-        "open_gap_pct": -2.49,
-        "o2h_pct": 14.47,
-        "o2c_net_pct": 1.07,
-        "two_stage_net_pct": 4.65,
-        "hit_35pct_daily": true,
+        "name": "동양고속",
+        "code": "084670",
+        "atr20_pct": 9.063,
+        "score": 83.13,
+        "gap_band_ok": false,
+        "open_gap_pct": 4.05,
+        "o2h_pct": 9.16,
+        "o2c_net_pct": -9.63,
+        "two_stage_net_pct": 0.0,
+        "hit_35pct_daily": false,
         "hit_5pct_daily": true
       }
     },
@@ -394,26 +394,26 @@
         "hit_5pct_daily": false
       },
       "after_v19_rank1": {
-        "name": "HT로보틱스",
-        "code": "396300",
-        "atr20_pct": 14.301,
-        "score": 99.8,
-        "open_gap_pct": 3.92,
-        "o2h_pct": 23.55,
-        "o2c_net_pct": 20.92,
+        "name": "큐리옥스바이오시스템즈",
+        "code": "445680",
+        "atr20_pct": 12.486,
+        "score": 97.07,
+        "open_gap_pct": 0.69,
+        "o2h_pct": 21.03,
+        "o2c_net_pct": 16.89,
         "hit_5pct_daily": true
       },
       "after_v20_rank1": {
-        "name": "HT로보틱스",
-        "code": "396300",
-        "atr20_pct": 14.301,
-        "score": 99.8,
-        "gap_band_ok": false,
-        "open_gap_pct": 3.92,
-        "o2h_pct": 23.55,
-        "o2c_net_pct": 20.92,
-        "two_stage_net_pct": 0.0,
-        "hit_35pct_daily": false,
+        "name": "큐리옥스바이오시스템즈",
+        "code": "445680",
+        "atr20_pct": 12.486,
+        "score": 97.07,
+        "gap_band_ok": true,
+        "open_gap_pct": 0.69,
+        "o2h_pct": 21.03,
+        "o2c_net_pct": 16.89,
+        "two_stage_net_pct": 4.65,
+        "hit_35pct_daily": true,
         "hit_5pct_daily": true
       }
     },
@@ -426,24 +426,24 @@
         "hit_5pct_daily": true
       },
       "after_v19_rank1": {
-        "name": "금호전기",
-        "code": "001210",
-        "atr20_pct": 16.131,
-        "score": 99.8,
-        "open_gap_pct": -5.56,
-        "o2h_pct": 7.89,
-        "o2c_net_pct": 1.98,
+        "name": "엑시콘",
+        "code": "092870",
+        "atr20_pct": 10.778,
+        "score": 96.36,
+        "open_gap_pct": -9.06,
+        "o2h_pct": 16.87,
+        "o2c_net_pct": 9.81,
         "hit_5pct_daily": true
       },
       "after_v20_rank1": {
-        "name": "금호전기",
-        "code": "001210",
-        "atr20_pct": 16.131,
-        "score": 99.8,
+        "name": "엑시콘",
+        "code": "092870",
+        "atr20_pct": 10.778,
+        "score": 96.36,
         "gap_band_ok": false,
-        "open_gap_pct": -5.56,
-        "o2h_pct": 7.89,
-        "o2c_net_pct": 1.98,
+        "open_gap_pct": -9.06,
+        "o2h_pct": 16.87,
+        "o2c_net_pct": 9.81,
         "two_stage_net_pct": 0.0,
         "hit_35pct_daily": false,
         "hit_5pct_daily": true
@@ -458,27 +458,27 @@
         "hit_5pct_daily": false
       },
       "after_v19_rank1": {
-        "name": "화성밸브",
-        "code": "039610",
-        "atr20_pct": 13.254,
+        "name": "알멕",
+        "code": "354320",
+        "atr20_pct": 12.214,
         "score": 99.8,
-        "open_gap_pct": -0.25,
-        "o2h_pct": 10.21,
-        "o2c_net_pct": -5.95,
-        "hit_5pct_daily": true
+        "open_gap_pct": -0.8,
+        "o2h_pct": 2.26,
+        "o2c_net_pct": -6.8,
+        "hit_5pct_daily": false
       },
       "after_v20_rank1": {
-        "name": "화성밸브",
-        "code": "039610",
-        "atr20_pct": 13.254,
+        "name": "알멕",
+        "code": "354320",
+        "atr20_pct": 12.214,
         "score": 99.8,
         "gap_band_ok": true,
-        "open_gap_pct": -0.25,
-        "o2h_pct": 10.21,
-        "o2c_net_pct": -5.95,
+        "open_gap_pct": -0.8,
+        "o2h_pct": 2.26,
+        "o2c_net_pct": -6.8,
         "two_stage_net_pct": -2.85,
-        "hit_35pct_daily": true,
-        "hit_5pct_daily": true
+        "hit_35pct_daily": false,
+        "hit_5pct_daily": false
       }
     },
     "2026-10-21": {
@@ -490,27 +490,27 @@
         "hit_5pct_daily": true
       },
       "after_v19_rank1": {
-        "name": "코리아써키트",
-        "code": "007810",
-        "atr20_pct": 15.386,
-        "score": 99.8,
-        "open_gap_pct": 3.68,
-        "o2h_pct": 0.41,
-        "o2c_net_pct": -1.85,
-        "hit_5pct_daily": false
+        "name": "쏘닉스",
+        "code": "088280",
+        "atr20_pct": 10.743,
+        "score": 88.28,
+        "open_gap_pct": 4.73,
+        "o2h_pct": 7.31,
+        "o2c_net_pct": 2.66,
+        "hit_5pct_daily": true
       },
       "after_v20_rank1": {
-        "name": "코리아써키트",
-        "code": "007810",
-        "atr20_pct": 15.386,
-        "score": 99.8,
+        "name": "쏘닉스",
+        "code": "088280",
+        "atr20_pct": 10.743,
+        "score": 88.28,
         "gap_band_ok": false,
-        "open_gap_pct": 3.68,
-        "o2h_pct": 0.41,
-        "o2c_net_pct": -1.85,
+        "open_gap_pct": 4.73,
+        "o2h_pct": 7.31,
+        "o2c_net_pct": 2.66,
         "two_stage_net_pct": 0.0,
         "hit_35pct_daily": false,
-        "hit_5pct_daily": false
+        "hit_5pct_daily": true
       }
     },
     "2026-10-22": {
@@ -2015,6 +2015,38 @@
         "two_stage_net_pct": 4.65,
         "hit_35pct_daily": true,
         "hit_5pct_daily": true
+      }
+    },
+    "2026-12-29": {
+      "before_orig_rank1": {
+        "name": "네오오토",
+        "code": "212560",
+        "o2h_pct": 4.15,
+        "o2c_net_pct": -2.09,
+        "hit_5pct_daily": false
+      },
+      "after_v19_rank1": {
+        "name": "네오오토",
+        "code": "212560",
+        "atr20_pct": 15.511,
+        "score": 99.8,
+        "open_gap_pct": -0.22,
+        "o2h_pct": 4.15,
+        "o2c_net_pct": -2.09,
+        "hit_5pct_daily": false
+      },
+      "after_v20_rank1": {
+        "name": "네오오토",
+        "code": "212560",
+        "atr20_pct": 15.511,
+        "score": 99.8,
+        "gap_band_ok": true,
+        "open_gap_pct": -0.22,
+        "o2h_pct": 4.15,
+        "o2c_net_pct": -2.09,
+        "two_stage_net_pct": -2.85,
+        "hit_35pct_daily": true,
+        "hit_5pct_daily": false
       }
     }
   }
