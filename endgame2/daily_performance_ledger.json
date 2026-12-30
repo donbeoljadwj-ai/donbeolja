@@ -2,19 +2,19 @@
   "metadata": {
     "system_name": "GEMINI ENDGAME 2 Closing Performance Ledger",
     "strategy": "정규장 15:00~15:30 종가 매수 ➜ 당일 AM +3% / 익일 +5.5% 급등 모멘텀 엔진",
-    "last_updated": "2026-12-30 15:21:41",
+    "last_updated": "2026-12-30 20:18:28",
     "engine_version": "v2.9-ARGON",
     "selector_subengine": "GAP10-V1V3-5PILLAR-85"
   },
   "summary": {
     "total_trades": 127,
-    "win_trades": 67,
-    "win_rate_pct": 52.8,
+    "win_trades": 68,
+    "win_rate_pct": 53.5,
     "hit_am_3pct_count": 29,
     "hit_am_3pct_rate": 22.8,
     "hit_next_5pct_rate": 47.2,
     "avg_realized_profit_pct": 0.52,
-    "stop_loss_rate": 45.7
+    "stop_loss_rate": 46.5
   },
   "days": {
     "2026-10-02": {
@@ -3050,11 +3050,11 @@
           "am_high_price": 86500,
           "am_high_gain_pct": 0.0,
           "am_hold_passed": false,
-          "next_open_price": 86900,
-          "next_open_gap_pct": 0.46,
-          "next_high_price": 89700,
-          "next_max_gain_pct": 3.7,
-          "next_low_price": 82600,
+          "next_open_price": 28998,
+          "next_open_gap_pct": -66.48,
+          "next_high_price": 29933,
+          "next_max_gain_pct": -65.4,
+          "next_low_price": 27563,
           "next_close_price": 86200,
           "next_close_gain_pct": -0.35,
           "hit_am_3pct": false,
@@ -3165,16 +3165,16 @@
           "next_high_price": 24850,
           "next_max_gain_pct": 4.85,
           "next_low_price": 21200,
-          "next_close_price": 23450,
-          "next_close_gain_pct": -1.05,
+          "next_close_price": 23200,
+          "next_close_gain_pct": -2.11,
           "hit_am_3pct": false,
           "hit_next_5pct": true,
           "hit_stoploss": false,
-          "realized_return_pct": -0.3,
-          "trade_result": "⚠️ 09:15 1분봉미수신·시가보수추정 (-0.30%)",
+          "realized_return_pct": -2.2,
+          "trade_result": "⏱️ 09:15 타임스탑 청산 (-2.20%)",
           "is_win": false,
           "catalyst": "[v2.9-ARGON·5Pillar 99.5점], 🔗 V1/V3공명(SNIPER_WL), ⚡ Gap10 DNA 9회, 3일외+기 +0.0억, 당일외+기 +42.7억(+7.3%), 👑 '지능형로봇/인공지능(AI)' 대장, 시총 3,455억 · 대금 588억(+20.6%)",
-          "settlement_tier": "UNVERIFIED_1M_FALLBACK_OPEN"
+          "settlement_tier": "VERIFIED_1M_CHRONO"
         },
         {
           "rank": 2,
@@ -3189,16 +3189,16 @@
           "next_high_price": 92300,
           "next_max_gain_pct": 4.41,
           "next_low_price": 87300,
-          "next_close_price": 90600,
-          "next_close_gain_pct": 2.49,
+          "next_close_price": 90700,
+          "next_close_gain_pct": 2.6,
           "hit_am_3pct": false,
           "hit_next_5pct": false,
           "hit_stoploss": false,
-          "realized_return_pct": -0.19,
-          "trade_result": "⚠️ 09:15 1분봉미수신·시가보수추정 (-0.19%)",
-          "is_win": false,
+          "realized_return_pct": 1.17,
+          "trade_result": "⏱️ 09:15 타임스탑 청산 (+1.17%)",
+          "is_win": true,
           "catalyst": "[v2.9-ARGON·5Pillar 99.5점], 🔗 V1/V3공명(SNIPER_WL), ⚡ Gap10 DNA 9회, 3일외+기 +0.0억, 당일외+기 +32.1억(+8.1%), 👑 '우주항공산업(누리호/인공위성 등)' 대장, 시총 7,850억 · 대금 399억(+17.7%)",
-          "settlement_tier": "UNVERIFIED_1M_FALLBACK_OPEN"
+          "settlement_tier": "VERIFIED_1M_CHRONO"
         }
       ]
     },
@@ -3245,23 +3245,23 @@
     "settled_forward_days": 16,
     "min_incubation_days": 30,
     "empirical_win_rate": 0.5556,
-    "empirical_payoff_ratio": 1.215,
-    "empirical_mean_ev_pct": 0.446,
+    "empirical_payoff_ratio": 1.207,
+    "empirical_mean_ev_pct": 0.44,
     "drawdown_state": {
       "evaluated_sessions": 45,
-      "simple_cum_return_pct": 20.06,
-      "sized_cum_return_pct": 4.03,
-      "raw_100pct_mdd_pct": 11.33,
-      "raw_100pct_current_dd_pct": 11.33,
-      "account_mdd_pct": 2.23,
-      "account_current_dd_pct": 2.23,
+      "simple_cum_return_pct": 19.79,
+      "sized_cum_return_pct": 3.98,
+      "raw_100pct_mdd_pct": 11.57,
+      "raw_100pct_current_dd_pct": 11.57,
+      "account_mdd_pct": 2.28,
+      "account_current_dd_pct": 2.28,
       "current_underwater_days": 34,
       "max_underwater_days": 34,
       "max_loss_limit_pct": 20.0,
       "max_underwater_limit_days": 60,
       "circuit_breaker_tripped": false,
       "underwater_warning": true,
-      "circuit_status": "THROTTLE_CAUTION (DD -11.33% · 수중 34일)"
+      "circuit_status": "THROTTLE_CAUTION (DD -11.57% · 수중 34일)"
     }
   }
 }
