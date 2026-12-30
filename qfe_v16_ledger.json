@@ -1,48 +1,48 @@
 {
-  "updated_at": "2026-12-29 23:26:18",
-  "evaluated_days": 59,
+  "updated_at": "2026-12-30 20:19:27",
+  "evaluated_days": 60,
   "four_version_scorecard": {
     "v1.2_Main (ARGON v4)": {
-      "rank1_win_rate_pct": 39.0,
-      "rank1_cum_return_pct": -60.6,
-      "top2_win_rate_pct": 40.7,
-      "top2_cum_return_pct": -45.81,
-      "top3_cum_return_pct": -45.46,
+      "rank1_win_rate_pct": 40.0,
+      "rank1_cum_return_pct": -59.0,
+      "top2_win_rate_pct": 41.7,
+      "top2_cum_return_pct": -44.34,
+      "top3_cum_return_pct": -45.43,
       "top2_stop_losses": 57
     },
     "v1.4_TA (TradingAgents Edition)": {
-      "rank1_win_rate_pct": 39.0,
-      "rank1_cum_return_pct": -62.51,
-      "top2_win_rate_pct": 39.0,
-      "top2_cum_return_pct": -53.99
+      "rank1_win_rate_pct": 40.0,
+      "rank1_cum_return_pct": -60.91,
+      "top2_win_rate_pct": 40.0,
+      "top2_cum_return_pct": -52.53
     },
     "v1.5_DT_MCv2 (TimeMachine + MC10K + ORB)": {
-      "rank1_win_rate_pct": 54.2,
-      "rank1_cum_return_pct": 58.21,
-      "top2_win_rate_pct": 49.5,
-      "top2_cum_return_pct": 40.92,
-      "top3_cum_return_pct": 42.09,
+      "rank1_win_rate_pct": 55.1,
+      "rank1_cum_return_pct": 59.71,
+      "top2_win_rate_pct": 50.5,
+      "top2_cum_return_pct": 42.06,
+      "top3_cum_return_pct": 42.02,
       "top2_stop_losses": 46,
       "expired_saved_stop_losses_count": 36,
       "expired_saved_loss_pct": 213.47
     },
     "v1.6_QFE_SelectionOnly (VolumeProfile VAH/VPIN + k-NN + Heston-Merton MC)": {
-      "rank1_win_rate_pct": 37.3,
-      "rank1_hit5_rate_pct": 49.2,
-      "rank1_cum_return_pct": -48.75,
-      "top2_win_rate_pct": 38.1,
-      "top2_cum_return_pct": -71.02,
-      "top3_cum_return_pct": -40.93,
+      "rank1_win_rate_pct": 38.3,
+      "rank1_hit5_rate_pct": 48.3,
+      "rank1_cum_return_pct": -47.15,
+      "top2_win_rate_pct": 39.2,
+      "top2_cum_return_pct": -69.55,
+      "top3_cum_return_pct": -38.4,
       "top2_stop_losses": 58
     },
     "v1.6_QFE_Full (VolumeProfile VAH/VPIN + k-NN + Heston-Merton MC + VAL/ORB Filter)": {
-      "rank1_win_rate_pct": 42.6,
-      "rank1_hit5_rate_pct": 53.7,
-      "rank1_triggered_days": 54,
-      "rank1_cum_return_pct": 32.68,
-      "top2_win_rate_pct": 47.9,
-      "top2_cum_return_pct": 36.94,
-      "top3_cum_return_pct": 53.26,
+      "rank1_win_rate_pct": 43.6,
+      "rank1_hit5_rate_pct": 52.7,
+      "rank1_triggered_days": 55,
+      "rank1_cum_return_pct": 34.28,
+      "top2_win_rate_pct": 49.0,
+      "top2_cum_return_pct": 38.1,
+      "top3_cum_return_pct": 56.44,
       "top2_stop_losses": 47,
       "filtered_saved_stop_losses_count": 24,
       "filtered_saved_loss_pct": 134.54
@@ -50,11 +50,11 @@
   },
   "upcoming_target_date": "2026-12-30",
   "upcoming_v16_qfe_top5": [
-    "1위 한화솔루션(009830) | QFE점수 103.5점(v4:98.6점) | k-NN승률 21.1% | MC10K(+5%확률 50.0% / 손절 31.8%, EV +2.41%, Sharpe 0.57, Kelly 15.5%) | 노트: 🐂강세테마확산(50%,+4.5)",
-    "2위 데스틴파워(273940) | QFE점수 73.3점(v4:69.7점) | k-NN승률 34.0% | MC10K(+5%확률 41.0% / 손절 41.3%, EV +1.43%, Sharpe 0.35, Kelly 8.3%) | 노트: 🐂강세테마확산(50%,+4.5)",
-    "3위 인터엑스(480200) | QFE점수 66.4점(v4:63.4점) | k-NN승률 30.7% | MC10K(+5%확률 40.0% / 손절 40.9%, EV +1.38%, Sharpe 0.34, Kelly 7.5%) | 노트: 🐂강세테마확산(50%,+4.5)",
-    "4위 삼성SDI(006400) | QFE점수 58.7점(v4:54.4점) | k-NN승률 38.4% | MC10K(+5%확률 48.1% / 손절 30.7%, EV +2.22%, Sharpe 0.55, Kelly 14.4%) | 노트: 🐂강세테마확산(50%,+4.5)",
-    "5위 엔키화이트햇(0091L0) | QFE점수 0.0점(v4:9.3점) | k-NN승률 54.1% | MC10K(+5%확률 14.1% / 손절 67.1%, EV -1.08%, Sharpe -0.45, Kelly 0.0%) | 노트: 🚨VPIN윗꼬리매물벽(usr:59%,동조:50%,-14.0)"
+    "1위 KH바텍(060720) | QFE점수 94.3점(v4:88.3점) | k-NN승률 57.0% | MC10K(+5%확률 52.4% / 손절 28.2%, EV +2.54%, Sharpe 0.63, Kelly 17.2%) | 노트: 🐂강세테마확산(50%,+4.5)",
+    "2위 한화솔루션(009830) | QFE점수 88.7점(v4:84.9점) | k-NN승률 22.2% | MC10K(+5%확률 44.1% / 손절 36.2%, EV +1.77%, Sharpe 0.44, Kelly 10.9%) | 노트: 🐂강세테마확산(50%,+4.5)",
+    "3위 데스틴파워(273940) | QFE점수 73.3점(v4:69.7점) | k-NN승률 34.0% | MC10K(+5%확률 41.0% / 손절 41.3%, EV +1.43%, Sharpe 0.35, Kelly 8.3%) | 노트: 🐂강세테마확산(50%,+4.5)",
+    "4위 인터엑스(480200) | QFE점수 66.4점(v4:63.4점) | k-NN승률 30.7% | MC10K(+5%확률 40.0% / 손절 40.9%, EV +1.38%, Sharpe 0.34, Kelly 7.5%) | 노트: 🐂강세테마확산(50%,+4.5)",
+    "5위 삼성SDI(006400) | QFE점수 59.0점(v4:54.4점) | k-NN승률 45.7% | MC10K(+5%확률 48.6% / 손절 30.6%, EV +2.26%, Sharpe 0.56, Kelly 14.9%) | 노트: 🐂강세테마확산(50%,+4.5)"
   ],
   "daily_comparison": {
     "2026-10-06": {
@@ -1558,6 +1558,32 @@
         "raw_realized_pct": 1.6,
         "exec_state": "TRIGGERED (ORB +1.25% 돌파체결)",
         "exec_realized_pct": 1.35
+      }
+    },
+    "2026-12-30": {
+      "qfe_rank1": {
+        "name": "KH바텍",
+        "code": "060720",
+        "qfe_score": 94.3,
+        "v4_score": 88.3,
+        "notes": [
+          "🐂강세테마확산(50%,+4.5)"
+        ],
+        "p_target": 52.4,
+        "ev_pct": 2.54,
+        "knn_win_rate": 57.0,
+        "high_pct": 4.68,
+        "raw_realized_pct": 1.6,
+        "exec_state": "TRIGGERED (TICK_UP +0.25% 돌파체결)",
+        "exec_realized_pct": 1.6
+      },
+      "qfe_rank2": {
+        "name": "한화솔루션",
+        "code": "009830",
+        "qfe_score": 88.7,
+        "raw_realized_pct": 1.33,
+        "exec_state": "TRIGGERED (VAL_RECOVERY_ORB +3.00% 돌파체결)",
+        "exec_realized_pct": 0.73
       }
     }
   }
