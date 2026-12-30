@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 11:24:42",
+  "updated_at": "2026-12-30 11:25:57",
   "cumulative_start_date": "2026-11-11",
   "latest_date": "2026-12-30",
   "cumulative": {
@@ -13,7 +13,7 @@
     "fail_count": 54,
     "win_rate_pct": 70.3,
     "hit_5pct_rate": 34.6,
-    "strategy_net_sum_pct": 77.22,
+    "strategy_net_sum_pct": 77.14,
     "algo5_count": 113,
     "algo5_hit5_count": 75,
     "algo10_count": 157,
@@ -691179,7 +691179,7 @@
     },
     "2026-12-30": {
       "date": "2026-12-30",
-      "regime": "혼조 보합장",
+      "regime": "강세 상승장",
       "card_count": 11,
       "wait_count": 8,
       "total_count": 3,
@@ -691190,7 +691190,7 @@
       "win_rate_pct": 0.0,
       "hit_5pct_rate": 0.0,
       "avg_peak_ret_pct": 1.04,
-      "strategy_net_sum_pct": -3.14,
+      "strategy_net_sum_pct": -3.22,
       "algo5_count": 0,
       "algo5_hit5_count": 0,
       "algo10_count": 3,
@@ -691201,7 +691201,7 @@
           "code": "042510",
           "name": "라온시큐어",
           "sent_rank_no": 0,
-          "regime": "혼조 보합장",
+          "regime": "강세 상승장",
           "setup": "S2선발대(주황5선50%)",
           "upper_score": 3,
           "scout_used": true,
@@ -691237,7 +691237,7 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 S2 분할 · ★3점",
-          "reason_line": "⚡ [혼조 보합장] S2선발대(주황5선50%) · 09:23 기준선손절 확정 (전략 세후 -1.95%)",
+          "reason_line": "⚡ [강세 상승장] S2선발대(주황5선50%) · 09:23 기준선손절 확정 (전략 세후 -1.95%)",
           "bar_count": 84,
           "bars_1m": [
             {
@@ -692087,7 +692087,7 @@
           "code": "006110",
           "name": "삼아알미늄",
           "sent_rank_no": 1,
-          "regime": "혼조 보합장",
+          "regime": "강세 상승장",
           "setup": "S2선발대(주황5선50%)",
           "upper_score": 2,
           "scout_used": true,
@@ -692123,7 +692123,7 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 S2 분할 · ★2점",
-          "reason_line": "⚡ [혼조 보합장] #1위 S2선발대(주황5선50%) · 기준선 통합손절 59,931원 · 1차목표 65,920원",
+          "reason_line": "⚡ [강세 상승장] #1위 S2선발대(주황5선50%) · 기준선 통합손절 59,931원 · 1차목표 65,920원",
           "bar_count": 124,
           "bars_1m": [
             {
@@ -693373,7 +693373,7 @@
           "code": "035900",
           "name": "JYP Ent.",
           "sent_rank_no": 0,
-          "regime": "혼조 보합장",
+          "regime": "강세 상승장",
           "setup": "S2선발대(주황5선50%)",
           "upper_score": 3,
           "scout_used": true,
@@ -693389,15 +693389,15 @@
           "day_open": 49150,
           "day_high": 54000,
           "day_low": 48300,
-          "close_px": 53100,
+          "close_px": 53000,
           "post_high": 53400,
           "peak_hm": "10:12",
           "post_low": 52100,
           "low_hm": "10:43",
           "max_ret_pct": 0.75,
           "min_ret_pct": -1.7,
-          "close_ret_pct": 0.19,
-          "strategy_net_pct": -0.04,
+          "close_ret_pct": 0.0,
+          "strategy_net_pct": -0.12,
           "exit_time": "",
           "exit_label": "",
           "hit_3pct_hm": null,
@@ -693409,8 +693409,8 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 S2 분할 · ★3점",
-          "reason_line": "⚡ [혼조 보합장] S2선발대(주황5선50%) · 기준선 통합손절 49,764원 · 1차목표 54,590원",
-          "bar_count": 145,
+          "reason_line": "⚡ [강세 상승장] S2선발대(주황5선50%) · 기준선 통합손절 49,764원 · 1차목표 54,590원",
+          "bar_count": 146,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -694856,11 +694856,21 @@
               "hm": "11:24",
               "o": 53200,
               "h": 53200,
-              "l": 53100,
-              "c": 53100,
-              "v": 431,
+              "l": 53000,
+              "c": 53000,
+              "v": 2947,
               "kj": 52200,
-              "e5": 52972
+              "e5": 52939
+            },
+            {
+              "hm": "11:25",
+              "o": 53100,
+              "h": 53100,
+              "l": 53000,
+              "c": 53000,
+              "v": 961,
+              "kj": 52350,
+              "e5": 52959
             }
           ]
         },
@@ -694869,7 +694879,7 @@
           "code": "450080",
           "name": "에코프로머티",
           "sent_rank_no": 0,
-          "regime": "혼조 보합장",
+          "regime": "강세 상승장",
           "setup": "S2선발대 분할대기",
           "upper_score": 5,
           "scout_used": true,
@@ -694885,14 +694895,14 @@
           "day_open": 33400,
           "day_high": 40700,
           "day_low": 33300,
-          "close_px": 39800,
+          "close_px": 39850,
           "post_high": 40700,
           "peak_hm": "10:48",
           "post_low": 37450,
           "low_hm": "09:22",
           "max_ret_pct": 0.0,
           "min_ret_pct": 0.0,
-          "close_ret_pct": 7.28,
+          "close_ret_pct": 7.41,
           "strategy_net_pct": null,
           "exit_time": "",
           "exit_label": "",
@@ -694905,8 +694915,8 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 S2 분할 · ★5점",
-          "reason_line": "📡 [혼조 보합장] S2선발대 분할대기 · 지정가 37,100원 미도달 미체결 (종가 39,800원, +7.3%)",
-          "bar_count": 145,
+          "reason_line": "📡 [강세 상승장] S2선발대 분할대기 · 지정가 37,100원 미도달 미체결 (종가 39,850원, +7.4%)",
+          "bar_count": 146,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -696351,12 +696361,22 @@
             {
               "hm": "11:24",
               "o": 39800,
-              "h": 39850,
+              "h": 39900,
               "l": 39800,
-              "c": 39800,
-              "v": 994,
+              "c": 39850,
+              "v": 1923,
               "kj": 38900,
-              "e5": 39981
+              "e5": 39998
+            },
+            {
+              "hm": "11:25",
+              "o": 39900,
+              "h": 39900,
+              "l": 39850,
+              "c": 39850,
+              "v": 1677,
+              "kj": 39075,
+              "e5": 39948
             }
           ]
         },
@@ -696365,7 +696385,7 @@
           "code": "0007C0",
           "name": "아크릴",
           "sent_rank_no": 0,
-          "regime": "혼조 보합장",
+          "regime": "강세 상승장",
           "setup": "S2선발대 분할대기",
           "upper_score": 4,
           "scout_used": true,
@@ -696401,8 +696421,8 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 S2 분할 · ★4점",
-          "reason_line": "📡 [혼조 보합장] S2선발대 분할대기 · 지정가 18,240원 미도달 미체결 (종가 18,760원, +2.9%)",
-          "bar_count": 145,
+          "reason_line": "📡 [강세 상승장] S2선발대 분할대기 · 지정가 18,240원 미도달 미체결 (종가 18,760원, +2.9%)",
+          "bar_count": 146,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -697848,11 +697868,21 @@
               "hm": "11:24",
               "o": 18760,
               "h": 18760,
-              "l": 18760,
+              "l": 18750,
               "c": 18760,
-              "v": 0,
+              "v": 184,
               "kj": 18745,
               "e5": 18746
+            },
+            {
+              "hm": "11:25",
+              "o": 18760,
+              "h": 18760,
+              "l": 18760,
+              "c": 18760,
+              "v": 6,
+              "kj": 18745,
+              "e5": 18750
             }
           ]
         },
@@ -697861,7 +697891,7 @@
           "code": "480200",
           "name": "인터엑스",
           "sent_rank_no": 0,
-          "regime": "혼조 보합장",
+          "regime": "강세 상승장",
           "setup": "5분기준선26절벽 대기",
           "upper_score": 5,
           "scout_used": false,
@@ -697877,14 +697907,14 @@
           "day_open": 15200,
           "day_high": 19200,
           "day_low": 15100,
-          "close_px": 18200,
+          "close_px": 18210,
           "post_high": 19200,
           "peak_hm": "09:39",
           "post_low": 16810,
           "low_hm": "09:16",
           "max_ret_pct": 0.0,
           "min_ret_pct": 0.0,
-          "close_ret_pct": 10.17,
+          "close_ret_pct": 10.23,
           "strategy_net_pct": null,
           "exit_time": "",
           "exit_label": "",
@@ -697897,8 +697927,8 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 대장주 ★5점",
-          "reason_line": "📡 [혼조 보합장] 5분기준선26절벽 대기 · 지정가 16,520원 미도달 미체결 (종가 18,200원, +10.2%)",
-          "bar_count": 145,
+          "reason_line": "📡 [강세 상승장] 5분기준선26절벽 대기 · 지정가 16,520원 미도달 미체결 (종가 18,210원, +10.2%)",
+          "bar_count": 146,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -699343,12 +699373,22 @@
             {
               "hm": "11:24",
               "o": 18180,
-              "h": 18220,
+              "h": 18260,
               "l": 18180,
-              "c": 18200,
-              "v": 2656,
+              "c": 18250,
+              "v": 6083,
               "kj": 18005,
-              "e5": 18190
+              "e5": 18207
+            },
+            {
+              "hm": "11:25",
+              "o": 18250,
+              "h": 18250,
+              "l": 18210,
+              "c": 18210,
+              "v": 2076,
+              "kj": 18215,
+              "e5": 18208
             }
           ]
         },
@@ -699357,7 +699397,7 @@
           "code": "053030",
           "name": "바이넥스",
           "sent_rank_no": 0,
-          "regime": "혼조 보합장",
+          "regime": "강세 상승장",
           "setup": "S2선발대 분할대기",
           "upper_score": 5,
           "scout_used": true,
@@ -699373,14 +699413,14 @@
           "day_open": 8820,
           "day_high": 10690,
           "day_low": 8820,
-          "close_px": 10500,
+          "close_px": 10550,
           "post_high": 10690,
           "peak_hm": "11:14",
           "post_low": 9700,
           "low_hm": "09:24",
           "max_ret_pct": 0.0,
           "min_ret_pct": 0.0,
-          "close_ret_pct": 8.7,
+          "close_ret_pct": 9.21,
           "strategy_net_pct": null,
           "exit_time": "",
           "exit_label": "",
@@ -699393,8 +699433,8 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 S2 분할 · ★5점",
-          "reason_line": "📡 [혼조 보합장] S2선발대 분할대기 · 지정가 9,660원 미도달 미체결 (종가 10,500원, +8.7%)",
-          "bar_count": 145,
+          "reason_line": "📡 [강세 상승장] S2선발대 분할대기 · 지정가 9,660원 미도달 미체결 (종가 10,550원, +9.2%)",
+          "bar_count": 146,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -700839,12 +700879,22 @@
             {
               "hm": "11:24",
               "o": 10510,
-              "h": 10540,
+              "h": 10590,
               "l": 10500,
-              "c": 10500,
-              "v": 2105,
+              "c": 10570,
+              "v": 6231,
               "kj": 10195,
-              "e5": 10514
+              "e5": 10537
+            },
+            {
+              "hm": "11:25",
+              "o": 10590,
+              "h": 10590,
+              "l": 10550,
+              "c": 10550,
+              "v": 842,
+              "kj": 10195,
+              "e5": 10541
             }
           ]
         },
@@ -700853,7 +700903,7 @@
           "code": "114190",
           "name": "강원에너지",
           "sent_rank_no": 0,
-          "regime": "혼조 보합장",
+          "regime": "강세 상승장",
           "setup": "S2선발대 분할대기",
           "upper_score": 5,
           "scout_used": true,
@@ -700889,8 +700939,8 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 S2 분할 · ★5점",
-          "reason_line": "📡 [혼조 보합장] S2선발대 분할대기 · 지정가 8,760원 미도달 미체결 (종가 10,330원, +17.9%)",
-          "bar_count": 145,
+          "reason_line": "📡 [강세 상승장] S2선발대 분할대기 · 지정가 8,760원 미도달 미체결 (종가 10,330원, +17.9%)",
+          "bar_count": 146,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -702335,12 +702385,22 @@
             {
               "hm": "11:24",
               "o": 10320,
-              "h": 10330,
+              "h": 10340,
+              "l": 10320,
+              "c": 10335,
+              "v": 3762,
+              "kj": 9375,
+              "e5": 10302
+            },
+            {
+              "hm": "11:25",
+              "o": 10335,
+              "h": 10340,
               "l": 10320,
               "c": 10330,
-              "v": 1967,
-              "kj": 9375,
-              "e5": 10300
+              "v": 3454,
+              "kj": 9595,
+              "e5": 10311
             }
           ]
         },
@@ -702349,7 +702409,7 @@
           "code": "411080",
           "name": "샌즈랩",
           "sent_rank_no": 0,
-          "regime": "혼조 보합장",
+          "regime": "강세 상승장",
           "setup": "5분기준선26절벽 대기",
           "upper_score": 4,
           "scout_used": false,
@@ -702385,7 +702445,7 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 대장주 ★4점",
-          "reason_line": "📡 [혼조 보합장] 5분기준선26절벽 대기 · 지정가 8,460원 미도달 미체결 (종가 8,780원, +3.8%)",
+          "reason_line": "📡 [강세 상승장] 5분기준선26절벽 대기 · 지정가 8,460원 미도달 미체결 (종가 8,780원, +3.8%)",
           "bar_count": 124,
           "bars_1m": [
             {
@@ -703635,7 +703695,7 @@
           "code": "001080",
           "name": "MH머트리얼즈",
           "sent_rank_no": 0,
-          "regime": "혼조 보합장",
+          "regime": "강세 상승장",
           "setup": "5분기준선26절벽 대기",
           "upper_score": 4,
           "scout_used": false,
@@ -703671,8 +703731,8 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 대장주 ★4점",
-          "reason_line": "📡 [혼조 보합장] 5분기준선26절벽 대기 · 지정가 6,810원 미도달 미체결 (종가 7,280원, +6.9%)",
-          "bar_count": 145,
+          "reason_line": "📡 [강세 상승장] 5분기준선26절벽 대기 · 지정가 6,810원 미도달 미체결 (종가 7,280원, +6.9%)",
+          "bar_count": 146,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -705118,11 +705178,21 @@
               "hm": "11:24",
               "o": 7280,
               "h": 7280,
-              "l": 7280,
+              "l": 7270,
               "c": 7280,
-              "v": 20,
+              "v": 914,
               "kj": 6830,
               "e5": 7231
+            },
+            {
+              "hm": "11:25",
+              "o": 7280,
+              "h": 7280,
+              "l": 7270,
+              "c": 7280,
+              "v": 265,
+              "kj": 6830,
+              "e5": 7247
             }
           ]
         },
@@ -705131,7 +705201,7 @@
           "code": "095500",
           "name": "미래나노텍",
           "sent_rank_no": 0,
-          "regime": "혼조 보합장",
+          "regime": "강세 상승장",
           "setup": "S2선발대 분할대기",
           "upper_score": 5,
           "scout_used": true,
@@ -705147,14 +705217,14 @@
           "day_open": 6210,
           "day_high": 7210,
           "day_low": 6130,
-          "close_px": 6950,
+          "close_px": 6960,
           "post_high": 7210,
           "peak_hm": "09:45",
           "post_low": 6520,
           "low_hm": "09:26",
           "max_ret_pct": 0.0,
           "min_ret_pct": 0.0,
-          "close_ret_pct": 7.59,
+          "close_ret_pct": 7.74,
           "strategy_net_pct": null,
           "exit_time": "",
           "exit_label": "",
@@ -705167,8 +705237,8 @@
           "pass_10pct_filter": true,
           "filter_tier": "TIER_10PCT",
           "filter_tier_label": "🚀 S2 분할 · ★5점",
-          "reason_line": "📡 [혼조 보합장] S2선발대 분할대기 · 지정가 6,460원 미도달 미체결 (종가 6,950원, +7.6%)",
-          "bar_count": 145,
+          "reason_line": "📡 [강세 상승장] S2선발대 분할대기 · 지정가 6,460원 미도달 미체결 (종가 6,960원, +7.7%)",
+          "bar_count": 146,
           "bars_1m": [
             {
               "hm": "09:00",
@@ -706613,12 +706683,22 @@
             {
               "hm": "11:24",
               "o": 6940,
-              "h": 6950,
+              "h": 6970,
               "l": 6940,
-              "c": 6950,
-              "v": 2742,
+              "c": 6970,
+              "v": 3460,
               "kj": 6695,
-              "e5": 6944
+              "e5": 6951
+            },
+            {
+              "hm": "11:25",
+              "o": 6960,
+              "h": 6970,
+              "l": 6950,
+              "c": 6960,
+              "v": 1960,
+              "kj": 6800,
+              "e5": 6954
             }
           ]
         }
