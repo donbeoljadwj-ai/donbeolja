@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 15:13:29",
+  "updated_at": "2027-01-01 20:12:59",
   "active_version": "v1.9-FROZEN",
   "frozen_winrate_gate": {
     "track": "v1",
@@ -22,31 +22,31 @@
     "max_position_alloc_pct": 20.0,
     "settled_forward_days": 30,
     "min_incubation_days": 30,
-    "empirical_win_rate": 0.5161,
+    "empirical_win_rate": 0.5079,
     "empirical_payoff_ratio": 1.293,
-    "empirical_mean_ev_pct": 0.908,
+    "empirical_mean_ev_pct": 0.894,
     "drawdown_state": {
-      "evaluated_sessions": 62,
+      "evaluated_sessions": 63,
       "simple_cum_return_pct": 56.32,
       "sized_cum_return_pct": 11.17,
       "raw_100pct_mdd_pct": 36.93,
       "raw_100pct_current_dd_pct": 17.26,
       "account_mdd_pct": 8.43,
       "account_current_dd_pct": 2.37,
-      "current_underwater_days": 32,
-      "max_underwater_days": 32,
+      "current_underwater_days": 33,
+      "max_underwater_days": 33,
       "max_loss_limit_pct": 20.0,
       "max_underwater_limit_days": 60,
       "circuit_breaker_tripped": false,
       "underwater_warning": true,
-      "circuit_status": "THROTTLE_CAUTION (DD -17.26% · 수중 32일)"
+      "circuit_status": "THROTTLE_CAUTION (DD -17.26% · 수중 33일)"
     }
   },
-  "evaluated_days": 62,
+  "evaluated_days": 63,
   "honest_regular_bar_comparison": {
     "definition": "확정 KRX 정규장 일봉(09:00~15:30) · 왕복비용 0.35% 차감",
     "v1_before_original_rank1": {
-      "all_recommended_days": 62,
+      "all_recommended_days": 63,
       "active_traded_days": 62,
       "round_trip_cost_pct": 0.35,
       "rank1_hit35_count": 34,
@@ -55,11 +55,11 @@
       "rank1_hit5_daily_rate_pct": 46.8,
       "rank1_net_wins": 25,
       "rank1_net_win_rate_pct": 40.3,
-      "rank1_mean_net_pct": -0.41,
+      "rank1_mean_net_pct": -0.4,
       "rank1_cum_net_pct": -25.13
     },
     "v1_after_v19_atr_clean_rank1": {
-      "all_recommended_days": 62,
+      "all_recommended_days": 63,
       "active_traded_days": 62,
       "round_trip_cost_pct": 0.35,
       "rank1_hit35_count": 44,
@@ -68,11 +68,11 @@
       "rank1_hit5_daily_rate_pct": 59.7,
       "rank1_net_wins": 32,
       "rank1_net_win_rate_pct": 51.6,
-      "rank1_mean_net_pct": 0.91,
+      "rank1_mean_net_pct": 0.89,
       "rank1_cum_net_pct": 56.32
     },
     "v1_after_v20_gap_and_2stage_rank1": {
-      "all_recommended_days": 62,
+      "all_recommended_days": 63,
       "active_traded_days": 38,
       "round_trip_cost_pct": 0.35,
       "rank1_hit35_count": 24,
@@ -86,12 +86,12 @@
     },
     "v19_last10_summary": {
       "days": 10,
-      "wins": 6,
-      "win_rate_pct": 60.0,
+      "wins": 5,
+      "win_rate_pct": 50.0,
       "hit5_count": 5,
       "hit5_rate_pct": 50.0,
-      "cum_net_pct": 21.72,
-      "mean_net_pct": 2.17
+      "cum_net_pct": 20.61,
+      "mean_net_pct": 2.06
     },
     "note": "v1.9-FROZEN (ATR20 클린 엔진) 기준으로 즉시 복원 완료."
   },
@@ -2079,6 +2079,38 @@
         "two_stage_net_pct": 4.65,
         "hit_35pct_daily": true,
         "hit_5pct_daily": true
+      }
+    },
+    "2027-01-01": {
+      "before_orig_rank1": {
+        "name": "인터엑스",
+        "code": "480200",
+        "o2h_pct": 0.0,
+        "o2c_net_pct": 0.0,
+        "hit_5pct_daily": false
+      },
+      "after_v19_rank1": {
+        "name": "인터엑스",
+        "code": "480200",
+        "atr20_pct": 26.386,
+        "score": 99.8,
+        "open_gap_pct": 0.0,
+        "o2h_pct": 0.0,
+        "o2c_net_pct": 0.0,
+        "hit_5pct_daily": false
+      },
+      "after_v20_rank1": {
+        "name": "인터엑스",
+        "code": "480200",
+        "atr20_pct": 26.386,
+        "score": 99.8,
+        "gap_band_ok": true,
+        "open_gap_pct": 0.0,
+        "o2h_pct": 0.0,
+        "o2c_net_pct": 0.0,
+        "two_stage_net_pct": 0.0,
+        "hit_35pct_daily": false,
+        "hit_5pct_daily": false
       }
     }
   }
